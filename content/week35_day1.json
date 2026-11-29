@@ -1,0 +1,711 @@
+{
+ "meta": {
+  "date_display": "Sunday, November 29, 2026",
+  "week": 35,
+  "day_name": "Week 35, Day 1 &mdash; Sunday (short day)",
+  "version": 1
+ },
+ "cover": {
+  "woman_name": "Katherine Johnson",
+  "woman_dates": "1918&ndash;2020",
+  "woman_country": "USA (West Virginia, Virginia)",
+  "woman_bio": "A mathematician at NASA&rsquo;s Langley Research Center for over 30 years, she calculated flight paths for the first American human spaceflights. Before John Glenn&rsquo;s 1962 orbit, he asked that she check the computer&rsquo;s numbers by hand. She received the Presidential Medal of Freedom in 2015.",
+  "quote": "Like what you do and then you will do your best.",
+  "quote_source": "Katherine Johnson, NASA interview (science.nasa.gov/people/katherine-johnson)",
+  "pomodoro_overview": [
+   "Journal check-in (10 min)",
+   "P1 Writing: who tells the story? (essay first) (25 min)",
+   "P2 Math: divide the right way round (25 min)",
+   "P3 Reading: meet <i>Things Fall Apart</i> (25 min)",
+   "P4 Chess (10 min): naming the squares (10 min)",
+   "P7 Reflection and Journal (15 min)"
+  ]
+ },
+ "pomodoros": [
+  {
+   "number": 0,
+   "subject": "Journal Check-in",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    },
+    {
+     "type": "rule",
+     "content": "There are no right or wrong answers here. Tap or type one answer for each. This is information, not a grade."
+    },
+    {
+     "type": "question_scale",
+     "number": 1,
+     "question": "How stressed do I feel right now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 2,
+     "question": "How is my energy right now?",
+     "low": "very low",
+     "high": "very high"
+    },
+    {
+     "type": "question_scale",
+     "number": 3,
+     "question": "How well can I focus right now?",
+     "low": "not at all",
+     "high": "very well"
+    },
+    {
+     "type": "question_scale",
+     "number": 4,
+     "question": "Is my workspace comfortable (noise, light, heat, seat)?",
+     "low": "not at all",
+     "high": "very comfortable"
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "Hours I slept last night (a number):",
+     "lines": 1
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "Minutes I spent on a screen in the last hour (a number):",
+     "lines": 1
+    },
+    {
+     "type": "question_open",
+     "number": 7,
+     "question": "The time I actually started today (for example 8:05):",
+     "lines": 1
+    },
+    {
+     "type": "question_mc",
+     "number": 8,
+     "question": "Have I eaten and had water?",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 9,
+     "question": "<b>Honesty check.</b> On Saturday&rsquo;s exam, which question type cost you the most points, and what will you do differently?",
+     "lines": 3
+    },
+    {
+     "type": "question_open",
+     "number": 10,
+     "question": "<b>Gratitude.</b> Write THREE complete sentences about things you are grateful for today. Each one needs a subject, a verb and a reason.",
+     "lines": 5
+    },
+    {
+     "type": "passage",
+     "content": "<b>Sankofa</b>: go back and fetch what you need. Katherine Johnson told her grandchildren to learn how to work the problem first, and only then use the computer."
+    },
+    {
+     "type": "question_open",
+     "number": 11,
+     "question": "Sankofa: what is one thing from last week you want to carry forward into this week? (1 or 2 complete sentences)",
+     "lines": 3
+    },
+    {
+     "type": "rule",
+     "content": "<b>A few questions about last week.</b> You are not in trouble. Honest answers help us plan your week and support you. Write in complete sentences."
+    },
+    {
+     "type": "question_mc",
+     "number": 12,
+     "question": "Last week you asked for a trusted adult to check in during 5 of your 6 sessions. Did an adult check in with you?",
+     "choices": [
+      "A) Yes, every time",
+      "B) Some of the time",
+      "C) No",
+      "D) I did not tell anyone I needed it"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 13,
+     "question": "On <b>Thursday</b>, during math (Part 2), the page shows you were away for about <b>27 minutes</b> (around 1:57 pm) and again for about <b>7 minutes</b> (around 2:25 pm). Write where you were and why. A meal, prayer, a break, feeling stuck or upset are all real reasons. What matters is that it is true.",
+     "lines": 4
+    },
+    {
+     "type": "question_open",
+     "number": 14,
+     "question": "On <b>Wednesday and Thursday</b> you pasted text into your math answers (Part 2). What did you paste, and where did it come from?",
+     "lines": 3
+    },
+    {
+     "type": "question_open",
+     "number": 15,
+     "question": "You rated your stress 4 or 5 on most days last week. What makes it go up during school, and what is ONE thing that would help it come down?",
+     "lines": 4
+    },
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    }
+   ]
+  },
+  {
+   "number": 1,
+   "subject": "Writing: who tells the story? (essay first)",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Read every sentence ALOUD.</b> A complete sentence has a subject, a verb, and makes sense by itself. Paragraph pattern: <b>main idea sentence</b> &rarr; example &rarr; a <b>because</b> sentence &rarr; closing that starts &ldquo;That is why&rdquo;."
+    },
+    {
+     "type": "passage",
+     "content": "<b>Prompt.</b> Last week you wrote that if a woman&rsquo;s life story &ldquo;was told by the people who rejected her&rdquo; it would be &ldquo;an entirely different story.&rdquo; This week you start a novel written to tell a people&rsquo;s story from the inside. Write ONE paragraph: <b>Why does it matter who tells a people&rsquo;s story?</b>"
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "<b>Main idea sentence.</b> One sentence that answers the question.",
+     "lines": 2,
+     "hints": [
+      "Start with: &ldquo;It matters who tells a people&rsquo;s story because ____.&rdquo;"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "<b>Your paragraph</b> (about 12 minutes): main idea sentence, one example (from history, your family, or your own life), a <b>because</b> sentence, and a &ldquo;That is why&rdquo; closing.",
+     "lines": 8
+    },
+    {
+     "type": "rule",
+     "content": "<b>Fix-it from your own Week 34 writing.</b> Each line below is a real sentence from last week. Rewrite it as a complete sentence. Read it aloud first."
+    },
+    {
+     "type": "question_open",
+     "number": 3,
+     "question": "Fragment: &ldquo;Allowing students to go to school more ready to learn.&rdquo;",
+     "lines": 2,
+     "hints": [
+      "Who is allowing? Add a subject and a verb at the front: &ldquo;A later start ____.&rdquo;"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 4,
+     "question": "Fragment: &ldquo;Such as childcare and work that flow on the regular 7:30 am start time.&rdquo; (Hint: join it to the sentence before it, or give it its own subject and verb.)",
+     "lines": 2,
+     "hints": [
+      "&ldquo;Such as&rdquo; lists examples. Join it to a full sentence with a comma: &ldquo;____ can disrupt other schedules, such as ____.&rdquo;"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "Comma splice: &ldquo;She became the Queen of Salsa, she sang around the world.&rdquo; Fix it TWO ways (a period; then , and).",
+     "lines": 3,
+     "hints": [
+      "Two complete thoughts are glued with only a comma. Use a period, or use &ldquo;, and&rdquo;."
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "Missing verb: &ldquo;One small moment that shaped me learning that it doesn&rsquo;t matter what others think about me.&rdquo; Add the missing word.",
+     "lines": 2,
+     "hints": [
+      "Read it aloud. &ldquo;One small moment that shaped me ___ learning...&rdquo; Which little verb fits the blank?"
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "subject": "Math: divide the right way round",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "video",
+     "title": "Dividing a decimal by a whole number",
+     "min": "2:06",
+     "url": "https://www.khanacademy.org/math/6th-engage-ny/engage-6th-module-2/6th-module-2-topic-c/v/dividing-a-decimal-by-a-whole-number",
+     "when": "Watch before you start"
+    },
+    {
+     "type": "rule",
+     "content": "<b>Method card: DIVISION.</b><br>1. <b>The FIRST number goes inside the house.</b> 15 &divide; 4 means &ldquo;15 shared into 4 groups.&rdquo; 15 goes inside, 4 waits outside.<br>2. <b>Estimate first.</b> First number BIGGER than the second &rarr; the answer is MORE than 1. First number SMALLER &rarr; the answer is LESS than 1.<br>3. <b>Keep going past the decimal point</b> (add .0, then 0s) until it stops.<br>4. <b>Check:</b> answer &times; the outside number = the inside number."
+    },
+    {
+     "type": "passage",
+     "content": "<b>Worked example.</b> 15 &divide; 4. Estimate: 15 is bigger than 4, so the answer is more than 1 (about 4). 4 goes into 15 three times (12), remainder 3. Write 15.00: bring down 0 &rarr; 30, 4 goes 7 times (28), remainder 2; bring down 0 &rarr; 20, 4 goes 5 times. Answer <b>3.75</b>. Check: 3.75 &times; 4 = 15. &#10003;<br><b>Trap:</b> typing 0.266 means you did 4 &divide; 15. Your estimate (more than 1) catches it."
+    },
+    {
+     "type": "question_num",
+     "number": 1,
+     "question": "15 &divide; 4 = ?",
+     "unit": "",
+     "hints": [
+      "Estimate: 15 is bigger than 4, so the answer is more than 1. 4 &times; 3 = 12, so start with 3.",
+      "15 &minus; 12 = 3 left. Write 15.00 and keep dividing: 30 &divide; 4, then 20 &divide; 4."
+     ],
+     "hvideo": {
+      "title": "Dividing a decimal by a whole number",
+      "url": "https://www.khanacademy.org/math/6th-engage-ny/engage-6th-module-2/6th-module-2-topic-c/v/dividing-a-decimal-by-a-whole-number"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 2,
+     "question": "9 &divide; 4 = ?",
+     "unit": "",
+     "hints": [
+      "Estimate: about 2. 4 &times; 2 = 8, remainder 1. Write 9.00 and keep going: 10 &divide; 4, then 20 &divide; 4."
+     ],
+     "hvideo": {
+      "title": "Dividing a decimal by a whole number",
+      "url": "https://www.khanacademy.org/math/6th-engage-ny/engage-6th-module-2/6th-module-2-topic-c/v/dividing-a-decimal-by-a-whole-number"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 3,
+     "question": "4 &divide; 16 = ? (Estimate first: more or less than 1?)",
+     "unit": "",
+     "hints": [
+      "4 is SMALLER than 16, so the answer is less than 1. 4 goes inside the house: 4.00 &divide; 16."
+     ],
+     "hvideo": {
+      "title": "Dividing a decimal by a whole number",
+      "url": "https://www.khanacademy.org/math/6th-engage-ny/engage-6th-module-2/6th-module-2-topic-c/v/dividing-a-decimal-by-a-whole-number"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 4,
+     "question": "7 &divide; 8 = ?",
+     "unit": "",
+     "hints": [
+      "7 is smaller than 8, so the answer is less than 1. Divide 7.000 by 8."
+     ],
+     "hvideo": {
+      "title": "Dividing a decimal by a whole number",
+      "url": "https://www.khanacademy.org/math/6th-engage-ny/engage-6th-module-2/6th-module-2-topic-c/v/dividing-a-decimal-by-a-whole-number"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 5,
+     "question": "45 &divide; 6 = ?",
+     "unit": "",
+     "hints": [
+      "6 &times; 7 = 42, remainder 3. Write 45.0 and keep going."
+     ],
+     "hvideo": {
+      "title": "Dividing a decimal by a whole number",
+      "url": "https://www.khanacademy.org/math/6th-engage-ny/engage-6th-module-2/6th-module-2-topic-c/v/dividing-a-decimal-by-a-whole-number"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 6,
+     "question": "3 &divide; 5 = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 7,
+     "question": "A 15 m rope is cut into 4 equal pieces. How long is each piece?",
+     "unit": "m",
+     "hints": [
+      "The rope (15) is shared into 4 pieces: 15 &divide; 4."
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 8,
+     "question": "4 friends share QAR 90 equally. How much does each get?",
+     "unit": "QAR",
+     "hints": [
+      "The money (90) is shared into 4: 90 &divide; 4."
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 9,
+     "question": "&ldquo;Divide 20 by 8&rdquo; means:",
+     "choices": [
+      "A) 20 &divide; 8 (20 inside the house)",
+      "B) 8 &divide; 20",
+      "C) 20 &times; 8",
+      "D) 8 &minus; 20"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 10,
+     "question": "Before you work out 15 &divide; 4, the estimate tells you the answer is:",
+     "choices": [
+      "A) More than 1",
+      "B) Less than 1",
+      "C) Exactly 1",
+      "D) Zero"
+     ]
+    },
+    {
+     "type": "rule",
+     "content": "<b>Retest from last week.</b> Same methods, new numbers."
+    },
+    {
+     "type": "question_num",
+     "number": 11,
+     "question": "Turn 18/25 into a percent. (Divide, then &times; 100.)",
+     "unit": "%",
+     "hints": [
+      "18 &divide; 25 first (18 inside the house). Then &times; 100."
+     ],
+     "hvideo": {
+      "title": "Converting decimals to percents: 1.501",
+      "url": "https://www.khanacademy.org/v/converting-decimals-to-percents-ex-2"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 12,
+     "question": "A triangle has base 14 m and height 9 m. Area? (Write &frac12; &times; first.)",
+     "unit": "m&sup2;",
+     "hints": [
+      "Write &frac12; &times; 14 &times; 9. Half of 14 is 7."
+     ],
+     "hvideo": {
+      "title": "Finding area of triangles (worked example)",
+      "url": "https://en.khanacademy.org/kmap/geometric-measurement-modeling-a/xdc332911e8ff8a5d:plane-figures/xdc332911e8ff8a5d:area-triangles/v/example-finding-area-of-triangle"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 13,
+     "question": "Range of 17, 4, 30, 11. (Put them in order first.)",
+     "unit": "",
+     "hints": [
+      "In order: 4, 11, 17, 30. Biggest minus smallest."
+     ],
+     "hvideo": {
+      "title": "Range and mid-range",
+      "url": "https://www.khanacademy.org/v/range-and-mid-range"
+     }
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "subject": "Reading: meet <i>Things Fall Apart</i>",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Your reading this week.</b> You will read <i>Things Fall Apart</i> by Chinua Achebe on your own: <b>at least one chapter a day</b>. Chapter 1 tonight or before Monday&rsquo;s session if you have the book. Each day&rsquo;s session gives you questions on that day&rsquo;s chapter, so keep the book open beside you."
+    },
+    {
+     "type": "passage",
+     "content": "<b>Background (read this first).</b> Chinua Achebe (1930&ndash;2013) was born in Ogidi, in southeastern Nigeria, and grew up Igbo. <i>Things Fall Apart</i> (1958) is set in a group of Igbo villages called Umuofia in the late 1800s, just before and as British missionaries and colonial officers arrive. The main character, Okonkwo, is a farmer and a famous wrestler who has built his name through hard work. Igbo villages had no king; people were governed by councils of elders, titled men, and shared customs. Nigeria became independent from Britain on October 1, 1960, two years after the novel came out.<br><br>The title comes from a 1920 poem by W. B. Yeats, &ldquo;The Second Coming&rdquo;: <i>&ldquo;Things fall apart; the centre cannot hold.&rdquo;</i>"
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "What is the background passage mainly about?",
+     "choices": [
+      "A) How to grow yams",
+      "B) Who Achebe was and the world his novel is set in",
+      "C) The life of W. B. Yeats",
+      "D) Why Nigeria has no elders"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 2,
+     "question": "According to the passage, how were Igbo villages governed?",
+     "choices": [
+      "A) By a single king",
+      "B) By councils of elders, titled men and shared customs",
+      "C) By British officers from the start",
+      "D) By no rules at all"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "&ldquo;Things fall apart; the centre cannot hold&rdquo; most likely warns that:",
+     "choices": [
+      "A) A building needs repair",
+      "B) A sports team is losing",
+      "C) The weather is changing",
+      "D) A way of life is breaking down"
+     ]
+    },
+    {
+     "type": "passage",
+     "content": "<b>Compare: an outsider&rsquo;s view.</b> In 1899 the Polish-British writer Joseph Conrad published <i>Heart of Darkness</i>, about a European sailing up a river in Central Africa. His narrator says:<br><i>&ldquo;Going up that river was like traveling back to the earliest beginnings of the world, when vegetation rioted on the earth and the big trees were kings. An empty stream, a great silence, an impenetrable forest.&rdquo;</i><br>In 1975 Achebe gave a famous lecture arguing that books like this one showed Africa only as a dark backdrop for Europeans, not as a home full of people with history, language and law. An African proverb Achebe often repeated says that until the lions have their own historians, the story of the hunt will always praise the hunter."
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "&ldquo;Impenetrable&rdquo; most nearly means:",
+     "choices": [
+      "A) Very beautiful",
+      "B) Full of water",
+      "C) Impossible to get through",
+      "D) Easy to see"
+     ],
+     "hints": [
+      "&ldquo;Penetrate&rdquo; means to go into or through. &ldquo;Im-&rdquo; means not."
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "In Conrad&rsquo;s description, what is missing?",
+     "choices": [
+      "A) Trees",
+      "B) A river",
+      "C) The people who live there",
+      "D) Silence"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "What does the lions-and-hunter proverb mean?",
+     "choices": [
+      "A) Lions are better hunters than people",
+      "B) Historians should study animals",
+      "C) Hunting is against the law",
+      "D) The side that tells the story makes itself look good"
+     ],
+     "hints": [
+      "Who tells the story of the hunt if only hunters write history?"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 7,
+     "question": "<b>Predict</b> (2 or 3 complete sentences). How might a story about an Igbo village told by an Igbo writer be different from Conrad&rsquo;s river description?",
+     "lines": 4
+    },
+    {
+     "type": "question_mc",
+     "number": 8,
+     "question": "Book check: do I have <i>Things Fall Apart</i> yet?",
+     "choices": [
+      "A) Yes, a paper copy",
+      "B) Yes, an e-book",
+      "C) Not yet",
+      "D) I am not sure"
+     ]
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "subject": "Chess (10 min): naming the squares",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Chess notes 1: every square has a name.</b> You already know how the pieces move. Now learn to <b>name</b> the squares so you can read and write games.<br>&bull; <b>Files</b> are the columns, lettered <b>a to h</b> from White&rsquo;s left to right.<br>&bull; <b>Ranks</b> are the rows, numbered <b>1 to 8</b> from White&rsquo;s side. White&rsquo;s pieces start on ranks 1 and 2; Black&rsquo;s on 7 and 8.<br>&bull; A square&rsquo;s name is <b>letter then number</b>: <b>e4</b> = file e, rank 4. That is like a graph point (x, y): across first, then up.<br>&bull; Set-up checks: <b>&ldquo;light on the right&rdquo;</b> (the corner square on each player&rsquo;s right is light), and <b>the queen goes on her own colour</b> (white queen on d1, a light square)."
+    },
+    {
+     "type": "passage",
+     "content": "<table style=\"border-collapse:collapse;margin:0 auto\"><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">8</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9818;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">7</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">6</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9822;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">5</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">4</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">3</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">2</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">1</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9813;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;outline:3px solid #1a6fd1;outline-offset:-3px;color:#000;\">&#9812;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9816;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td></tr><tr><td></td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">a</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">b</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">c</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">d</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">e</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">f</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">g</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">h</td></tr></table><div style=\"font-size:.85em;color:#555;margin-top:4px\">White pieces are the hollow (outlined) shapes; Black pieces are the solid shapes. White plays up the board.</div>"
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "The outlined square holds the white king. What is its name?",
+     "choices": [
+      "A) e1",
+      "B) d1",
+      "C) e8",
+      "D) 1e"
+     ],
+     "hints": [
+      "Read the letter under the column, then the number beside the row."
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 2,
+     "question": "Which square is the black knight on?",
+     "choices": [
+      "A) g6",
+      "B) f6",
+      "C) f3",
+      "D) 6f"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "The white pawn on e2 moves two squares forward. Which square does it land on?",
+     "choices": [
+      "A) e3",
+      "B) e4",
+      "C) d4",
+      "D) f4"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "The white knight on g1 can jump to which of these squares?",
+     "choices": [
+      "A) f3",
+      "B) g3",
+      "C) f2",
+      "D) g2"
+     ],
+     "hints": [
+      "A knight moves in an L: two squares one way, then one square to the side."
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "&ldquo;Light on the right&rdquo;: which corner must be a LIGHT square?",
+     "choices": [
+      "A) a1",
+      "B) h8 only",
+      "C) None of them",
+      "D) h1"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "On a graph, (5, 4) means 5 across and 4 up. Which chess square is 5 across and 4 up?",
+     "choices": [
+      "A) d4",
+      "B) e4",
+      "C) e5",
+      "D) f4"
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 7,
+     "question": "How many squares are on a chessboard? (8 files &times; 8 ranks)",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "subject": "Reflection and Journal",
+   "timer": "15 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>End-of-day check.</b> This is not a test and has no right answers."
+    },
+    {
+     "type": "question_scale",
+     "number": 1,
+     "question": "How stressed do I feel now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 2,
+     "question": "How hard did I try today?",
+     "low": "barely",
+     "high": "my best"
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "Which block was the hardest for me today?",
+     "choices": [
+      "A) Writing",
+      "B) Math",
+      "C) Science",
+      "D) Social Studies / Reading"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 4,
+     "question": "<b>Body signals I noticed today</b> (type any that fit, or &ldquo;none&rdquo;): blank staring, holding my breath, feeling irritated, sudden tiredness, harsh thoughts about myself. If you listed two or more: stop, stand up, drink water, and breathe in for 4, hold for 4, out for 6, five times. Then go back to the work.",
+     "lines": 2
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "What helped me focus today, and what got in the way?",
+     "lines": 3
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "One thing I did well today, and one thing I will do differently tomorrow:",
+     "lines": 3
+    },
+    {
+     "type": "question_scale",
+     "number": 7,
+     "question": "I asked for help or looked something up when I was stuck.",
+     "low": "never",
+     "high": "almost always"
+    },
+    {
+     "type": "question_mc",
+     "number": 8,
+     "question": "I would like a trusted adult to check in with me today.",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    },
+    {
+     "type": "question_mc",
+     "number": 9,
+     "question": "Sentence fragments I found AFTER finishing (reading each sentence aloud):",
+     "choices": [
+      "A) 0",
+      "B) 1",
+      "C) 2",
+      "D) 3 or more"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 10,
+     "question": "Today I estimated before dividing:",
+     "choices": [
+      "A) Every time",
+      "B) Most times",
+      "C) A few times",
+      "D) Not at all"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 11,
+     "question": "<b>Show your work.</b> Pick ONE math question from today. Write its part and question number, copy the steps you wrote, and say which step you checked and how. (Even a right answer counts.)",
+     "lines": 4
+    },
+    {
+     "type": "question_open",
+     "number": 12,
+     "question": "<b>Journal (5 minutes, free-write).</b> Katherine Johnson said: &ldquo;Like what you do and then you will do your best.&rdquo; Write about one part of school you like, and one you are learning to like. Nobody grades spelling or grammar here.",
+     "lines": 12
+    }
+   ]
+  }
+ ]
+}
