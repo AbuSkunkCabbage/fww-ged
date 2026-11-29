@@ -1,0 +1,721 @@
+{
+ "meta": {
+  "date_display": "Wednesday, December 2, 2026",
+  "week": 35,
+  "day_name": "Week 35, Day 4 &mdash; Wednesday",
+  "version": 1
+ },
+ "cover": {
+  "woman_name": "Dr. Mae C. Jemison",
+  "woman_dates": "born 1956",
+  "woman_country": "USA (Alabama, Illinois)",
+  "woman_bio": "Born in Decatur, Alabama, and raised in Chicago, she trained as a chemical engineer and a medical doctor and served as a doctor in the Peace Corps in Sierra Leone and Liberia. On September 12, 1992, aboard the space shuttle Endeavour, she became the first African American woman in space.",
+  "quote": "Never be limited by other people&rsquo;s limited imaginations.",
+  "quote_source": "Dr. Mae Jemison, widely quoted from her interviews and talks",
+  "pomodoro_overview": [
+   "Journal check-in (10 min)",
+   "P1 Writing: surviving a hard year (essay first) (25 min)",
+   "P2 Math: equations (part 2) &mdash; brackets and both sides (25 min)",
+   "P3 Science: variables in an experiment (25 min)",
+   "P4 Reading: <i>Things Fall Apart</i>, Chapter 3 (25 min)",
+   "P5 Chess (10 min): Opening 1 &mdash; the Italian Game (10 min)",
+   "P6 Fix-it: mixed retest (25 min)",
+   "P7 Reflection and Journal (15 min)"
+  ]
+ },
+ "pomodoros": [
+  {
+   "number": 0,
+   "subject": "Journal Check-in",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    },
+    {
+     "type": "rule",
+     "content": "There are no right or wrong answers here. Tap or type one answer for each. This is information, not a grade."
+    },
+    {
+     "type": "question_scale",
+     "number": 1,
+     "question": "How stressed do I feel right now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 2,
+     "question": "How is my energy right now?",
+     "low": "very low",
+     "high": "very high"
+    },
+    {
+     "type": "question_scale",
+     "number": 3,
+     "question": "How well can I focus right now?",
+     "low": "not at all",
+     "high": "very well"
+    },
+    {
+     "type": "question_scale",
+     "number": 4,
+     "question": "Is my workspace comfortable (noise, light, heat, seat)?",
+     "low": "not at all",
+     "high": "very comfortable"
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "Hours I slept last night (a number):",
+     "lines": 1
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "Minutes I spent on a screen in the last hour (a number):",
+     "lines": 1
+    },
+    {
+     "type": "question_open",
+     "number": 7,
+     "question": "The time I actually started today (for example 8:05):",
+     "lines": 1
+    },
+    {
+     "type": "question_mc",
+     "number": 8,
+     "question": "Have I eaten and had water?",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 9,
+     "question": "<b>Honesty check.</b> Tuesday&rsquo;s equations: which step was hardest (moving numbers, dividing, or checking)? Be specific.",
+     "lines": 3
+    },
+    {
+     "type": "question_open",
+     "number": 10,
+     "question": "<b>Gratitude.</b> Write THREE complete sentences about things you are grateful for today. Each one needs a subject, a verb and a reason.",
+     "lines": 5
+    },
+    {
+     "type": "passage",
+     "content": "<b>Sankofa</b>: Mae Jemison wanted to go to space from childhood. People told her it was not for girls like her. She went anyway."
+    },
+    {
+     "type": "question_open",
+     "number": 11,
+     "question": "Sankofa: what did you dream of doing when you were younger, and is any of that dream still in you? (1 or 2 complete sentences)",
+     "lines": 3
+    }
+   ]
+  },
+  {
+   "number": 1,
+   "subject": "Writing: surviving a hard year (essay first)",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Read every sentence ALOUD.</b> Main idea sentence &rarr; example &rarr; <b>because</b> &rarr; &ldquo;That is why&rdquo;. Check every sentence for a subject and a verb."
+    },
+    {
+     "type": "passage",
+     "content": "<b>Prompt.</b> In Chapter 3, Okonkwo&rsquo;s first harvest is ruined by bad weather, and he decides that if he survived that year, he can survive anything. Write ONE paragraph about <b>a hard time that taught you you were stronger than you thought</b> (or a hard time someone you admire got through). What happened, what did you or they do, and what was learned?"
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "<b>Main idea sentence.</b>",
+     "lines": 2
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "<b>Your paragraph</b> (about 12 minutes).",
+     "lines": 8
+    },
+    {
+     "type": "rule",
+     "content": "<b>Fragment hunt.</b> Each line is missing a subject, a verb, or a main clause. Rewrite it."
+    },
+    {
+     "type": "question_open",
+     "number": 3,
+     "question": "&ldquo;When the rains came too early and washed the yams away.&rdquo;",
+     "lines": 2,
+     "hints": [
+      "&ldquo;When...&rdquo; is only the first half. Add a comma and what happened: &ldquo;..., Okonkwo ____.&rdquo;"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 4,
+     "question": "&ldquo;A young man with no barn and no seed yams.&rdquo;",
+     "lines": 2
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "&ldquo;Working through the heat until the work was finished.&rdquo;",
+     "lines": 2
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "subject": "Math: equations (part 2) &mdash; brackets and both sides",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "video",
+     "title": "Equations with parentheses",
+     "min": "6:04",
+     "url": "https://www.khanacademy.org/v/solving-equations-with-the-distributive-property",
+     "when": "Watch before you start"
+    },
+    {
+     "type": "rule",
+     "content": "<b>Method card: EQUATION LADDER.</b> Climb one step at a time and write each step on a new line.<br>1. <b>Brackets</b>: either distribute (multiply the number into each term) OR divide both sides by the number outside.<br>2. <b>Move the x terms</b> to one side (subtract the smaller x term from BOTH sides).<br>3. <b>Move the plain numbers</b> to the other side.<br>4. <b>Divide</b> to get x alone.<br>5. <b>CHECK</b>: put x into the ORIGINAL equation. Left side = right side?"
+    },
+    {
+     "type": "passage",
+     "content": "<b>Your blank from last week, solved.</b> 4(x &minus; 3) = 20.<br>Way 1 (divide first): 20 &divide; 4 = 5, so x &minus; 3 = 5, so x = 8.<br>Way 2 (distribute): 4x &minus; 12 = 20 &rarr; add 12 to both sides &rarr; 4x = 32 &rarr; x = 8.<br>Check: 4(8 &minus; 3) = 4 &times; 5 = 20. &#10003;<br><br><b>Both sides example.</b> 5x + 3 = 2x + 18. Subtract 2x from both sides: 3x + 3 = 18. Subtract 3: 3x = 15. Divide by 3: x = 5. Check: 28 = 28. &#10003;"
+    },
+    {
+     "type": "question_num",
+     "number": 1,
+     "question": "4(x &minus; 3) = 20. x = ?",
+     "unit": "",
+     "hints": [
+      "Divide both sides by 4 first: x &minus; 3 = 5."
+     ],
+     "hvideo": {
+      "title": "Equations with parentheses",
+      "url": "https://www.khanacademy.org/v/solving-equations-with-the-distributive-property"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 2,
+     "question": "3(x + 2) = 24. x = ?",
+     "unit": "",
+     "hints": [
+      "24 &divide; 3 = 8, so x + 2 = 8."
+     ],
+     "hvideo": {
+      "title": "Equations with parentheses",
+      "url": "https://www.khanacademy.org/v/solving-equations-with-the-distributive-property"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 3,
+     "question": "2(x &minus; 5) = 14. x = ?",
+     "unit": "",
+     "hints": [
+      "14 &divide; 2 = 7, so x &minus; 5 = 7."
+     ],
+     "hvideo": {
+      "title": "Equations with parentheses",
+      "url": "https://www.khanacademy.org/v/solving-equations-with-the-distributive-property"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 4,
+     "question": "5x + 3 = 2x + 18. x = ?",
+     "unit": "",
+     "hints": [
+      "Subtract 2x from both sides: 3x + 3 = 18."
+     ],
+     "hvideo": {
+      "title": "Equations with parentheses",
+      "url": "https://www.khanacademy.org/v/solving-equations-with-the-distributive-property"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 5,
+     "question": "7x &minus; 4 = 3x + 12. x = ?",
+     "unit": "",
+     "hints": [
+      "Subtract 3x from both sides: 4x &minus; 4 = 12. Then add 4."
+     ],
+     "hvideo": {
+      "title": "Equations with parentheses",
+      "url": "https://www.khanacademy.org/v/solving-equations-with-the-distributive-property"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 6,
+     "question": "2x + 7 = 3x &minus; 2. x = ? (Move the 2x to the right this time.)",
+     "unit": "",
+     "hints": [
+      "Subtract 2x from both sides: 7 = x &minus; 2. Then add 2."
+     ],
+     "hvideo": {
+      "title": "Equations with parentheses",
+      "url": "https://www.khanacademy.org/v/solving-equations-with-the-distributive-property"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 7,
+     "question": "6(x + 1) = 4x + 20. x = ?",
+     "unit": "",
+     "hints": [
+      "Distribute: 6x + 6 = 4x + 20. Then subtract 4x from both sides."
+     ],
+     "hvideo": {
+      "title": "Equations with parentheses",
+      "url": "https://www.khanacademy.org/v/solving-equations-with-the-distributive-property"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 8,
+     "question": "Three times (a number minus 4) is 18. What is the number?",
+     "unit": "",
+     "hints": [
+      "Write it: 3(x &minus; 4) = 18. Divide both sides by 3."
+     ],
+     "hvideo": {
+      "title": "Writing expressions with variables",
+      "url": "https://www.khanacademy.org/v/writing-expressions-1"
+     }
+    },
+    {
+     "type": "question_mc",
+     "number": 9,
+     "question": "In 7x &minus; 4 = 3x + 12, what is a good FIRST step?",
+     "choices": [
+      "A) Subtract 3x from the left side only",
+      "B) Subtract 3x from both sides",
+      "C) Divide the left side by 7",
+      "D) Add 12 to both sides"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 10,
+     "question": "<b>Show your ladder</b> for Question 7, one step per line, and the check.",
+     "lines": 5
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "subject": "Science: variables in an experiment",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Independent variable</b>: the ONE thing the scientist changes on purpose (the cause).<br><b>Dependent variable</b>: what is measured to see the effect (the result). It &ldquo;depends&rdquo; on the independent one.<br><b>Controlled variables</b>: everything kept the SAME so the test is fair.<br>Trick: &ldquo;Does <b>[independent]</b> change <b>[dependent]</b>?&rdquo;"
+    },
+    {
+     "type": "passage",
+     "content": "<b>Experiment.</b> A farmer wants to know if more water gives bigger yams. She plants 15 yam pieces of the same size in the same soil and sun. Group A gets 1 litre of water a day, group B 2 litres, group C 3 litres. After four months she weighs each yam in kilograms."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "What is the independent variable?",
+     "choices": [
+      "A) The weight of the yams",
+      "B) The soil",
+      "C) The amount of sun",
+      "D) The amount of water each day"
+     ],
+     "hints": [
+      "Which thing does the farmer change on purpose?"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 2,
+     "question": "What is the dependent variable?",
+     "choices": [
+      "A) The amount of water",
+      "B) The weight of the yams",
+      "C) The number of groups",
+      "D) The type of soil"
+     ],
+     "hints": [
+      "What does she measure at the end?"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "Which is a controlled variable?",
+     "choices": [
+      "A) The amount of water",
+      "B) The weight of the yams",
+      "C) The type of soil",
+      "D) The farmer&rsquo;s opinion"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "Why does every group get the same sun?",
+     "choices": [
+      "A) Because yams do not need sun",
+      "B) So that only the water changes and the test is fair",
+      "C) To make the yams heavier",
+      "D) Because it is the dependent variable"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "In last week&rsquo;s exam: &ldquo;Does the number of practice sessions change a runner&rsquo;s time?&rdquo; The independent variable is:",
+     "choices": [
+      "A) The runner&rsquo;s time",
+      "B) Number of practice sessions",
+      "C) The track",
+      "D) The shoes"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "Write a hypothesis for the yam test in the form &ldquo;If ____, then ____.&rdquo;",
+     "lines": 2
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "subject": "Reading: <i>Things Fall Apart</i>, Chapter 3",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Read with the book open.</b> These questions are about the chapter you read. If you have not read it yet, read it now (about 15&ndash;20 minutes) before you answer. You may look back at the book for every question."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "Did I read Chapter 3?",
+     "choices": [
+      "A) Yes, all of it",
+      "B) Part of it",
+      "C) Not yet: I am reading it now",
+      "D) I do not have the book yet"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "<b>Reading log.</b> In ONE sentence of your own, what happens in Chapter 3?",
+     "lines": 2
+    },
+    {
+     "type": "question_open",
+     "number": 3,
+     "question": "<b>Find and copy.</b> Find the sentence where Okonkwo says what that terrible year taught him (it uses the word <i>survive</i>). Copy it exactly.",
+     "lines": 2
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "How did Okonkwo start his farm?",
+     "choices": [
+      "A) His father gave him a full barn",
+      "B) He bought land from the British",
+      "C) He won yams in a wrestling match",
+      "D) He borrowed seed yams because his father left him nothing"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "What went wrong in his first year?",
+     "choices": [
+      "A) The weather: drought, then rain that ruined the crop",
+      "B) His wives left him",
+      "C) A war burned the farm",
+      "D) He forgot to plant"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "When Unoka asked the Oracle why his harvests were poor, what was he told?",
+     "choices": [
+      "A) The problem was his own laziness",
+      "B) The gods hated him",
+      "C) His soil was cursed",
+      "D) His neighbours stole his yams"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 7,
+     "question": "What does Chapter 3 show about Okonkwo?",
+     "choices": [
+      "A) He gives up easily",
+      "B) He keeps going even when things go badly",
+      "C) He depends on his father",
+      "D) He dislikes farming"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 8,
+     "question": "In 2 complete sentences: Okonkwo had a very hard start but did not quit. What helped him keep going? Use evidence from Chapter 3.",
+     "lines": 3
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "subject": "Chess (10 min): Opening 1 &mdash; the Italian Game",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Chess notes 4: the Italian Game</b> (one of the oldest openings, played for over 400 years).<br><b>1. e4 e5</b> &mdash; both sides take the centre.<br><b>2. Nf3</b> &mdash; White develops a knight and attacks Black&rsquo;s e5 pawn. <b>2... Nc6</b> &mdash; Black defends it.<br><b>3. Bc4</b> &mdash; White&rsquo;s bishop aims at <b>f7</b>, the weakest square near Black&rsquo;s king (only the king guards it). <b>3... Bc5</b> &mdash; Black copies the idea.<br><b>4. c3</b> &mdash; White gets ready to play d4 and grab more of the centre. Next, White usually castles (O-O).<br><b>Practice:</b> set up a real board (or a free board app) and play these moves 3 times from memory."
+    },
+    {
+     "type": "passage",
+     "content": "<table style=\"border-collapse:collapse;margin:0 auto\"><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">8</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9820;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9821;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9819;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9818;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9822;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9820;&#xFE0E;</td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">7</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;outline:3px solid #1a6fd1;outline-offset:-3px;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9823;&#xFE0E;</td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">6</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9822;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">5</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9821;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">4</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;outline:3px solid #1a6fd1;outline-offset:-3px;color:#000;\">&#9815;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">3</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9816;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">2</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">1</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9814;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9816;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9815;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9813;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9812;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9814;&#xFE0E;</td></tr><tr><td></td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">a</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">b</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">c</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">d</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">e</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">f</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">g</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">h</td></tr></table><div style=\"font-size:.85em;color:#555;margin-top:4px\">After 1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5. White&rsquo;s bishop on c4 aims at f7 (outlined).</div>"
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "What does White&rsquo;s move <b>2. Nf3</b> attack?",
+     "choices": [
+      "A) Black&rsquo;s pawn on e5",
+      "B) Black&rsquo;s king",
+      "C) Black&rsquo;s queen",
+      "D) Nothing"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 2,
+     "question": "Why is f7 a target?",
+     "choices": [
+      "A) It is the centre of the board",
+      "B) Only Black&rsquo;s king protects it at the start",
+      "C) Black&rsquo;s queen sits there",
+      "D) It is a light square"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "What is the move order of the Italian Game?",
+     "choices": [
+      "A) 1. d4 d5 2. c4",
+      "B) 1. e4 e5 2. Bc4 Qh4",
+      "C) 1. e4 e5 2. Nf3 Nc6 3. Bc4",
+      "D) 1. Nf3 d5 2. g3"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "Why does White play <b>4. c3</b>?",
+     "choices": [
+      "A) To prepare d4 and take more of the centre",
+      "B) To attack the black queen",
+      "C) To castle",
+      "D) To trap the knight on c6"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "After the opening moves, what should White usually do soon?",
+     "choices": [
+      "A) Move the king to e2",
+      "B) Bring the rook to a3",
+      "C) Move the bishop back to f1",
+      "D) Castle (O-O)"
+     ]
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "subject": "Fix-it: mixed retest",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "Method cards: percent change, triangle, range, division."
+    },
+    {
+     "type": "question_num",
+     "number": 1,
+     "question": "A price falls from 200 to 150. Percent decrease?",
+     "unit": "%",
+     "hints": [
+      "whole = 200. change = 50."
+     ],
+     "hvideo": {
+      "title": "Finding the percent increase in pricing",
+      "url": "https://www.khanacademy.org/v/finding-the-percent-increase-in-pricing"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 2,
+     "question": "Triangle: base 20 m, height 9 m. Area?",
+     "unit": "m&sup2;"
+    },
+    {
+     "type": "question_num",
+     "number": 3,
+     "question": "Range of 33, 7, 21, 16.",
+     "unit": "",
+     "hints": [
+      "In order: 7, 16, 21, 33."
+     ],
+     "hvideo": {
+      "title": "Range and mid-range",
+      "url": "https://www.khanacademy.org/v/range-and-mid-range"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 4,
+     "question": "11 &divide; 8 = ?",
+     "unit": "",
+     "hints": [
+      "11 is bigger than 8, so more than 1. Keep dividing: 30 &divide; 8, 60 &divide; 8, 40 &divide; 8."
+     ],
+     "hvideo": {
+      "title": "Dividing a decimal by a whole number",
+      "url": "https://www.khanacademy.org/math/6th-engage-ny/engage-6th-module-2/6th-module-2-topic-c/v/dividing-a-decimal-by-a-whole-number"
+     }
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "Copy your ladder for Part 2 Question 1, one step per line, and your check.",
+     "lines": 3
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "subject": "Reflection and Journal",
+   "timer": "15 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>End-of-day check.</b> This is not a test and has no right answers."
+    },
+    {
+     "type": "question_scale",
+     "number": 1,
+     "question": "How stressed do I feel now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 2,
+     "question": "How hard did I try today?",
+     "low": "barely",
+     "high": "my best"
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "Which block was the hardest for me today?",
+     "choices": [
+      "A) Writing",
+      "B) Math",
+      "C) Science",
+      "D) Social Studies / Reading"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 4,
+     "question": "<b>Body signals I noticed today</b> (type any that fit, or &ldquo;none&rdquo;): blank staring, holding my breath, feeling irritated, sudden tiredness, harsh thoughts about myself. If you listed two or more: stop, stand up, drink water, and breathe in for 4, hold for 4, out for 6, five times. Then go back to the work.",
+     "lines": 2
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "What helped me focus today, and what got in the way?",
+     "lines": 3
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "One thing I did well today, and one thing I will do differently tomorrow:",
+     "lines": 3
+    },
+    {
+     "type": "question_scale",
+     "number": 7,
+     "question": "I asked for help or looked something up when I was stuck.",
+     "low": "never",
+     "high": "almost always"
+    },
+    {
+     "type": "question_mc",
+     "number": 8,
+     "question": "I would like a trusted adult to check in with me today.",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    },
+    {
+     "type": "question_mc",
+     "number": 9,
+     "question": "Sentence fragments I found AFTER finishing (reading each sentence aloud):",
+     "choices": [
+      "A) 0",
+      "B) 1",
+      "C) 2",
+      "D) 3 or more"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 10,
+     "question": "Equations where I checked my answer in the ORIGINAL equation:",
+     "choices": [
+      "A) All of them",
+      "B) Most",
+      "C) A few",
+      "D) None"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 11,
+     "question": "<b>Show your work.</b> Pick ONE math question from today. Write its part and question number, copy the steps you wrote, and say which step you checked and how. (Even a right answer counts.)",
+     "lines": 4
+    },
+    {
+     "type": "question_open",
+     "number": 12,
+     "question": "<b>Journal (5 minutes, free-write).</b> Mae Jemison said: never be limited by other people&rsquo;s limited imaginations. Write about something people expect you can&rsquo;t do, and what you think. Nobody grades spelling or grammar here.",
+     "lines": 12
+    }
+   ]
+  }
+ ]
+}

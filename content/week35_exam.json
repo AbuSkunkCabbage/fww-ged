@@ -1,0 +1,726 @@
+{
+ "meta": {
+  "date_display": "Saturday, December 5, 2026",
+  "week": 35,
+  "day_name": "Week 35 &mdash; Saturday Comprehensive Test",
+  "version": 1
+ },
+ "cover": {
+  "woman_name": "Bessie Coleman",
+  "woman_dates": "1892&ndash;1926",
+  "woman_country": "USA (Texas, Chicago); trained in France",
+  "woman_bio": "Born in Atlanta, Texas, she was turned away by American flight schools because she was Black and a woman, so she learned French and trained in France. In 1921 she became the first African American woman to earn a pilot&rsquo;s licence, and she performed as a stunt pilot, &ldquo;Queen Bess,&rdquo; while planning a flight school for Black students.",
+  "quote": "The air is the only place free from prejudice.",
+  "quote_source": "Bessie Coleman, to a reporter (Smithsonian National Air and Space Museum)",
+  "pomodoro_overview": [
+   "Journal check-in (10 min)",
+   "P1 Writing: Extended Response (timed, typed) (45 min)",
+   "P2 Math (aim for 40 minutes) (40 min)",
+   "P3 Science (15 min)",
+   "P4 Social Studies (15 min)",
+   "P5 Reading: <i>Things Fall Apart</i>, Chapters 1&ndash;5 (20 min)",
+   "P6 Chess notation (10 min)",
+   "P7 Reflection and Journal (15 min)"
+  ]
+ },
+ "pomodoros": [
+  {
+   "number": 0,
+   "subject": "Journal Check-in",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    },
+    {
+     "type": "rule",
+     "content": "There are no right or wrong answers here. Tap or type one answer for each. This is information, not a grade."
+    },
+    {
+     "type": "question_scale",
+     "number": 1,
+     "question": "How stressed do I feel right now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 2,
+     "question": "How is my energy right now?",
+     "low": "very low",
+     "high": "very high"
+    },
+    {
+     "type": "question_scale",
+     "number": 3,
+     "question": "How well can I focus right now?",
+     "low": "not at all",
+     "high": "very well"
+    },
+    {
+     "type": "question_scale",
+     "number": 4,
+     "question": "Is my workspace comfortable (noise, light, heat, seat)?",
+     "low": "not at all",
+     "high": "very comfortable"
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "Hours I slept last night (a number):",
+     "lines": 1
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "Minutes I spent on a screen in the last hour (a number):",
+     "lines": 1
+    },
+    {
+     "type": "question_open",
+     "number": 7,
+     "question": "The time I actually started today (for example 8:05):",
+     "lines": 1
+    },
+    {
+     "type": "question_mc",
+     "number": 8,
+     "question": "Have I eaten and had water?",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 9,
+     "question": "<b>Honesty check.</b> Think about this week. Which method card did you use most, and which one did you skip when you were tired?",
+     "lines": 3
+    },
+    {
+     "type": "question_open",
+     "number": 10,
+     "question": "<b>Gratitude.</b> Write THREE complete sentences about things you are grateful for today. Each one needs a subject, a verb and a reason.",
+     "lines": 5
+    },
+    {
+     "type": "passage",
+     "content": "<b>Sankofa</b>: Bessie Coleman could not find a flight school in the U.S. that would teach her, so she learned French and went to France."
+    },
+    {
+     "type": "question_open",
+     "number": 11,
+     "question": "Sankofa: who or what helped you this week, and how? (1 or 2 complete sentences)",
+     "lines": 3
+    }
+   ]
+  },
+  {
+   "number": 1,
+   "subject": "Writing: Extended Response (timed, typed)",
+   "timer": "45 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Exam conditions.</b> Start your timer for 45 minutes: 5 to read and plan, 35 to write, 5 to read aloud and fix. <b>Type your essay.</b> First paragraph: a <b>main idea sentence that picks a side</b>. Use at least one number from EACH passage. Answer the other side once. Complete sentences; no comma splices."
+    },
+    {
+     "type": "passage",
+     "content": "<b>Practice passages (invented for this exercise; the numbers are NOT from real studies).</b> Should every school teach chess?<br><br><b>Passage A.</b> In a study of 600 students, those who had one chess lesson a week for a school year raised their math test scores by 12% on average, compared with 4% for students who did not play. In a survey, 78% of their teachers said these students concentrated better in class.<br><br><b>Passage B.</b> A district estimates that one weekly chess lesson in every school would cost QAR 250,000 a year for trained teachers and chess sets. It would also take 40 minutes a week away from other subjects. Some parents say students already spend too much of the school day sitting still and need more physical activity, not less."
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "<b>Plan (5 minutes).</b> Main idea sentence, the number you will use from A, the number from B, and the other side&rsquo;s best point with your reply.",
+     "lines": 4
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "<b>Write your essay here.</b> Should every school teach chess? Explain your choice with evidence from both passages.",
+     "lines": 20
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "Does my FIRST paragraph contain a main idea sentence that picks a side?",
+     "choices": [
+      "A) Yes",
+      "B) No",
+      "C) I am not sure",
+      "D) I ran out of time"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "How many numbers from the passages did I use?",
+     "choices": [
+      "A) 0",
+      "B) 1",
+      "C) 2",
+      "D) 3 or more"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "How many fragments or comma splices did I find when I read my essay aloud?",
+     "choices": [
+      "A) 0",
+      "B) 1",
+      "C) 2",
+      "D) 3 or more"
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "subject": "Math (aim for 40 minutes)",
+   "timer": "40 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Exam conditions.</b> No help button, no videos, no looking things up. Use your method cards from memory and write your working on paper."
+    },
+    {
+     "type": "question_num",
+     "number": 1,
+     "question": "15 &divide; 8 = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 2,
+     "question": "6 &divide; 24 = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 3,
+     "question": "A price goes from 90 to 117. Percent increase?",
+     "unit": "%"
+    },
+    {
+     "type": "question_num",
+     "number": 4,
+     "question": "A price drops from 250 to 200. Percent decrease?",
+     "unit": "%"
+    },
+    {
+     "type": "question_num",
+     "number": 5,
+     "question": "Visitors grow from 60 to 150. Percent increase?",
+     "unit": "%"
+    },
+    {
+     "type": "question_num",
+     "number": 6,
+     "question": "Triangle: base 14 m, height 11 m. Area?",
+     "unit": "m&sup2;"
+    },
+    {
+     "type": "question_num",
+     "number": 7,
+     "question": "Range of 36, 8, 25, 19, 41.",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 8,
+     "question": "3(x &minus; 5) = 24. x = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 9,
+     "question": "4x + 9 = x + 27. x = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 10,
+     "question": "11/16 as a percent.",
+     "unit": "%"
+    },
+    {
+     "type": "question_num",
+     "number": 11,
+     "question": "7/20 as a percent.",
+     "unit": "%"
+    },
+    {
+     "type": "question_num",
+     "number": 12,
+     "question": "Bessie Coleman was born January 26, 1892, and earned her pilot&rsquo;s licence on June 15, 1921. How old was she?",
+     "unit": "years"
+    },
+    {
+     "type": "question_num",
+     "number": 13,
+     "question": "Katherine Johnson was born August 26, 1918. How old was she when John Glenn orbited Earth on February 20, 1962?",
+     "unit": "years"
+    },
+    {
+     "type": "question_num",
+     "number": 14,
+     "question": "A yard is 32 m by 18 m. Fencing costs QAR 22 per metre. Cost to fence the whole yard?",
+     "unit": "QAR"
+    },
+    {
+     "type": "question_num",
+     "number": 15,
+     "question": "64 &times; 27 = ? (exact answer)",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 16,
+     "question": "A car travels 360 km in 4.5 hours. Speed?",
+     "unit": "km/h"
+    },
+    {
+     "type": "question_num",
+     "number": 17,
+     "question": "A cyclist rides at 18 m/s for 25 seconds. Distance?",
+     "unit": "m"
+    },
+    {
+     "type": "question_num",
+     "number": 18,
+     "question": "Mean of 12, 15, 9, 20, 14.",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 19,
+     "question": "Median of 7, 3, 12, 9, 5, 10.",
+     "unit": ""
+    },
+    {
+     "type": "question_open",
+     "number": 20,
+     "question": "<b>Show your steps</b> for Question 3 (the four percent-change lines) and Question 9 (one ladder step per line, then the check).",
+     "lines": 6
+    },
+    {
+     "type": "question_open",
+     "number": 21,
+     "question": "Stuck? Type the question numbers you skipped, or &ldquo;none&rdquo;.",
+     "lines": 1
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "subject": "Science",
+   "timer": "15 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Exam conditions.</b> No help button, no videos, no looking things up. Use your method cards from memory and write your working on paper."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "Which is a CHEMICAL change?",
+     "choices": [
+      "A) Ice melting",
+      "B) Salt dissolving in water",
+      "C) A glass breaking",
+      "D) A candle burning"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 2,
+     "question": "Which is a PHYSICAL change?",
+     "choices": [
+      "A) Bread toasting",
+      "B) A bike chain rusting",
+      "C) Milk going sour",
+      "D) Chopping an onion"
+     ]
+    },
+    {
+     "type": "passage",
+     "content": "A student asks: does the amount of fertiliser change how many tomatoes a plant grows? She gives 0 g, 5 g and 10 g of fertiliser to three groups of plants, with the same soil, water and sun, and counts the tomatoes."
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "The independent variable is:",
+     "choices": [
+      "A) The number of tomatoes",
+      "B) The soil",
+      "C) The amount of fertiliser",
+      "D) The water"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "The dependent variable is:",
+     "choices": [
+      "A) The number of tomatoes",
+      "B) The amount of fertiliser",
+      "C) The sun",
+      "D) The pots"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "Photosynthesis releases which gas?",
+     "choices": [
+      "A) Carbon dioxide",
+      "B) Nitrogen",
+      "C) Hydrogen",
+      "D) Oxygen"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "A yam tuber stores energy as:",
+     "choices": [
+      "A) Starch",
+      "B) Oxygen",
+      "C) Sunlight",
+      "D) Salt"
+     ]
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "subject": "Social Studies",
+   "timer": "15 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Exam conditions.</b> No help button, no videos, no looking things up. Use your method cards from memory and write your working on paper."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "What was the Berlin Conference (1884&ndash;1885)?",
+     "choices": [
+      "A) A meeting where European countries set rules for claiming Africa",
+      "B) A meeting of African kings",
+      "C) A peace treaty ending slavery",
+      "D) An Olympic games"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 2,
+     "question": "Which two African countries stayed independent by 1914?",
+     "choices": [
+      "A) Nigeria and Kenya",
+      "B) Egypt and Ghana",
+      "C) Chad and Niger",
+      "D) Ethiopia and Liberia"
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 3,
+     "question": "In what year did Nigeria become independent?",
+     "unit": ""
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "Which branch of the U.S. government carries out the laws?",
+     "choices": [
+      "A) Legislative (Congress)",
+      "B) Judicial (the courts)",
+      "C) The states",
+      "D) Executive (the President)"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "When each branch of government can limit the others, this is called:",
+     "choices": [
+      "A) Checks and balances",
+      "B) A monarchy",
+      "C) Direct democracy",
+      "D) The Scramble"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "In 2 complete sentences: give one way colonial rule could change daily life in a village like Umuofia. Use <b>because</b>.",
+     "lines": 3
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "subject": "Reading: <i>Things Fall Apart</i>, Chapters 1&ndash;5",
+   "timer": "20 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Exam conditions:</b> answer from memory first. You may NOT look back at the book for the multiple-choice questions."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "Why was Okonkwo famous as a young man?",
+     "choices": [
+      "A) He was the richest farmer",
+      "B) He was a priest",
+      "C) He threw Amalinze the Cat in wrestling",
+      "D) He spoke for the British"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 2,
+     "question": "What is Okonkwo&rsquo;s greatest fear?",
+     "choices": [
+      "A) Being weak and a failure, like his father",
+      "B) Losing a wrestling match to his son",
+      "C) The Oracle",
+      "D) Snakes"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "Why does Ikemefuna come to live with Okonkwo&rsquo;s family?",
+     "choices": [
+      "A) He is Okonkwo&rsquo;s nephew",
+      "B) He wants to learn wrestling",
+      "C) His parents sent him to school",
+      "D) His village gave him to Umuofia to avoid war"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "What happens when Okonkwo breaks the Week of Peace?",
+     "choices": [
+      "A) He becomes a chief",
+      "B) Nothing at all",
+      "C) The priest of the earth goddess punishes him",
+      "D) He is sent to Mbaino"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "How does Okonkwo feel about feasts like the New Yam festival?",
+     "choices": [
+      "A) He loves them most of all",
+      "B) He would rather be working",
+      "C) He is not allowed to attend",
+      "D) He organises every one"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "&ldquo;Proverbs are the palm-oil with which words are eaten&rdquo; means proverbs:",
+     "choices": [
+      "A) Are a kind of food",
+      "B) Should be avoided",
+      "C) Are only used at funerals",
+      "D) Make speech richer and easier to take in"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 7,
+     "question": "In 3 complete sentences: Conrad described Africa as an empty, silent forest. How is Achebe&rsquo;s Umuofia different? Use one detail from Chapters 1&ndash;5.",
+     "lines": 5
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "subject": "Chess notation",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Exam conditions.</b> No help button, no videos, no looking things up. Use your method cards from memory and write your working on paper."
+    },
+    {
+     "type": "passage",
+     "content": "<table style=\"border-collapse:collapse;margin:0 auto\"><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">8</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9820;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9822;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9821;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9819;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9818;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9821;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9822;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9820;&#xFE0E;</td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">7</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9823;&#xFE0E;</td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">6</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">5</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">4</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;outline:3px solid #1a6fd1;outline-offset:-3px;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">3</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">2</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">1</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9814;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9816;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9815;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9813;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9812;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9815;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9816;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9814;&#xFE0E;</td></tr><tr><td></td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">a</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">b</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">c</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">d</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">e</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">f</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">g</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">h</td></tr></table><div style=\"font-size:.85em;color:#555;margin-top:4px\">One square is outlined.</div>"
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "Which square is outlined?",
+     "choices": [
+      "A) c5",
+      "B) d4",
+      "C) b4",
+      "D) c4"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 2,
+     "question": "What does <b>Bxe5</b> mean?",
+     "choices": [
+      "A) A bishop captures a piece on e5",
+      "B) A bishop moves quietly to e5",
+      "C) A pawn captures on e5",
+      "D) Black castles"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "1. d4 d5 2. c4 is called:",
+     "choices": [
+      "A) The Queen&rsquo;s Gambit",
+      "B) The Italian Game",
+      "C) The Opera Game",
+      "D) Castling"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "1. e4 e5 2. Nf3 Nc6 3. Bc4 is called:",
+     "choices": [
+      "A) The Queen&rsquo;s Gambit",
+      "B) Checkmate",
+      "C) The Italian Game",
+      "D) The Berlin Conference"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "What does <b>O-O-O</b> mean?",
+     "choices": [
+      "A) Castling on the king&rsquo;s side",
+      "B) Three checks",
+      "C) Castling on the queen&rsquo;s side",
+      "D) A draw"
+     ]
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "subject": "Reflection and Journal",
+   "timer": "15 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>End-of-day check.</b> This is not a test and has no right answers."
+    },
+    {
+     "type": "question_scale",
+     "number": 1,
+     "question": "How stressed do I feel now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 2,
+     "question": "How hard did I try today?",
+     "low": "barely",
+     "high": "my best"
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "Which block was the hardest for me today?",
+     "choices": [
+      "A) Writing",
+      "B) Math",
+      "C) Science",
+      "D) Social Studies / Reading"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 4,
+     "question": "<b>Body signals I noticed today</b> (type any that fit, or &ldquo;none&rdquo;): blank staring, holding my breath, feeling irritated, sudden tiredness, harsh thoughts about myself. If you listed two or more: stop, stand up, drink water, and breathe in for 4, hold for 4, out for 6, five times. Then go back to the work.",
+     "lines": 2
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "What helped me focus today, and what got in the way?",
+     "lines": 3
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "One thing I did well today, and one thing I will do differently tomorrow:",
+     "lines": 3
+    },
+    {
+     "type": "question_scale",
+     "number": 7,
+     "question": "I asked for help or looked something up when I was stuck.",
+     "low": "never",
+     "high": "almost always"
+    },
+    {
+     "type": "question_mc",
+     "number": 8,
+     "question": "I would like a trusted adult to check in with me today.",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    },
+    {
+     "type": "question_mc",
+     "number": 9,
+     "question": "Sentence fragments I found AFTER finishing (reading each sentence aloud):",
+     "choices": [
+      "A) 0",
+      "B) 1",
+      "C) 2",
+      "D) 3 or more"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 10,
+     "question": "On this test, the method cards I used from memory:",
+     "choices": [
+      "A) All of them",
+      "B) Most",
+      "C) A few",
+      "D) None"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 11,
+     "question": "<b>Show your work.</b> Pick ONE math question from today. Write its part and question number, copy the steps you wrote, and say which step you checked and how. (Even a right answer counts.)",
+     "lines": 4
+    },
+    {
+     "type": "question_open",
+     "number": 12,
+     "question": "<b>Journal (5 minutes, free-write).</b> Bessie Coleman said the air was the only place free from prejudice. Write about a place, activity or moment where you feel most free to be yourself. Nobody grades spelling or grammar here.",
+     "lines": 12
+    }
+   ]
+  }
+ ]
+}

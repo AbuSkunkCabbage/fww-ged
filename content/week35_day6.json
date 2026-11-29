@@ -1,0 +1,711 @@
+{
+ "meta": {
+  "date_display": "Friday, December 4, 2026",
+  "week": 35,
+  "day_name": "Week 35, Day 6 &mdash; Friday",
+  "version": 1
+ },
+ "cover": {
+  "woman_name": "Phiona Mutesi",
+  "woman_dates": "born 1996",
+  "woman_country": "Uganda",
+  "woman_bio": "Growing up in Katwe, a poor area of Kampala, she found a chess programme run by coach Robert Katende when she was about nine. At the 2012 Chess Olympiad in Istanbul she became the first Ugandan woman to earn a chess title (Woman Candidate Master). Her story became the 2016 film <i>Queen of Katwe</i>.",
+  "quote": "Chess has changed my life.",
+  "quote_source": "Phiona Mutesi, interview with AFP, Kampala, January 2013",
+  "pomodoro_overview": [
+   "Journal check-in (10 min)",
+   "P1 Writing: celebration and work (essay first) (25 min)",
+   "P2 Math: estimate vs. final answer, and speed (25 min)",
+   "P3 Science: how a yam stores energy (25 min)",
+   "P4 Reading: <i>Things Fall Apart</i>, Chapter 5 (25 min)",
+   "P5 Chess (10 min): read a real game (10 min)",
+   "P6 Fix-it: the week&rsquo;s review (25 min)",
+   "P7 Reflection and Journal (15 min)"
+  ]
+ },
+ "pomodoros": [
+  {
+   "number": 0,
+   "subject": "Journal Check-in",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    },
+    {
+     "type": "rule",
+     "content": "There are no right or wrong answers here. Tap or type one answer for each. This is information, not a grade."
+    },
+    {
+     "type": "question_scale",
+     "number": 1,
+     "question": "How stressed do I feel right now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 2,
+     "question": "How is my energy right now?",
+     "low": "very low",
+     "high": "very high"
+    },
+    {
+     "type": "question_scale",
+     "number": 3,
+     "question": "How well can I focus right now?",
+     "low": "not at all",
+     "high": "very well"
+    },
+    {
+     "type": "question_scale",
+     "number": 4,
+     "question": "Is my workspace comfortable (noise, light, heat, seat)?",
+     "low": "not at all",
+     "high": "very comfortable"
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "Hours I slept last night (a number):",
+     "lines": 1
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "Minutes I spent on a screen in the last hour (a number):",
+     "lines": 1
+    },
+    {
+     "type": "question_open",
+     "number": 7,
+     "question": "The time I actually started today (for example 8:05):",
+     "lines": 1
+    },
+    {
+     "type": "question_mc",
+     "number": 8,
+     "question": "Have I eaten and had water?",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 9,
+     "question": "<b>Honesty check.</b> Thursday&rsquo;s age questions: did you write &ldquo;birthday: yes/no&rdquo; every time? Which one tricked you, if any?",
+     "lines": 3
+    },
+    {
+     "type": "question_open",
+     "number": 10,
+     "question": "<b>Gratitude.</b> Write THREE complete sentences about things you are grateful for today. Each one needs a subject, a verb and a reason.",
+     "lines": 5
+    },
+    {
+     "type": "passage",
+     "content": "<b>Sankofa</b>: Phiona Mutesi first went to a chess club in a Kampala slum because she was hungry and they served porridge. She stayed because of the game."
+    },
+    {
+     "type": "question_open",
+     "number": 11,
+     "question": "Sankofa: think of something you started for one reason and kept doing for another. What was it? (1 or 2 complete sentences)",
+     "lines": 3
+    }
+   ]
+  },
+  {
+   "number": 1,
+   "subject": "Writing: celebration and work (essay first)",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Read every sentence ALOUD.</b> Main idea sentence &rarr; evidence &rarr; <b>because</b> &rarr; &ldquo;That is why&rdquo;. Look for fragments and comma splices before you move on."
+    },
+    {
+     "type": "passage",
+     "content": "<b>Prompt.</b> In Chapter 5, the whole village celebrates the Feast of the New Yam, but Okonkwo would rather be working on his farm. Write ONE paragraph: <b>Is rest and celebration as important as hard work?</b> Pick a side. Use one detail from Chapter 5 and one from your own life (a holiday, Eid, a family gathering)."
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "<b>Main idea sentence</b> that picks a side.",
+     "lines": 2
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "<b>Your paragraph</b> (about 12 minutes).",
+     "lines": 8
+    },
+    {
+     "type": "question_open",
+     "number": 3,
+     "question": "Fragment: &ldquo;Such as dancing, wrestling and sharing food with neighbours.&rdquo; Join it to a complete sentence.",
+     "lines": 2,
+     "hints": [
+      "&ldquo;Such as&rdquo; adds examples to a sentence. Start with a complete sentence, then a comma."
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 4,
+     "question": "Comma splice: &ldquo;Ekwefi loved wrestling, she went to every match.&rdquo; Fix it two ways.",
+     "lines": 3
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "subject": "Math: estimate vs. final answer, and speed",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "video",
+     "title": "Estimating 2-digit multiplication",
+     "min": "2:44",
+     "url": "https://www.khanacademy.org/math/cc-fourth-grade-math/multiplying-by-2-digit-numbers/estimate-products-2-digit-numbers/v/estimating-2-digit-multiplication-example",
+     "when": "Watch before you start"
+    },
+    {
+     "type": "rule",
+     "content": "<b>Method card: ESTIMATE, THEN WORK IT OUT.</b> 1. Round each number and multiply in your head: 47 &times; 36 &asymp; 50 &times; 40 = 2,000. Write that in your working ONLY. 2. Work out the exact answer. 3. Is the exact answer close to the estimate? If yes, <b>type the EXACT answer</b> in the box. The estimate is a check, never the answer."
+    },
+    {
+     "type": "question_num",
+     "number": 1,
+     "question": "47 &times; 36 = ? (exact)",
+     "unit": "",
+     "hints": [
+      "Estimate 50 &times; 40 = 2,000 in your working. Exact: 47 &times; 36 = 47 &times; 30 + 47 &times; 6."
+     ],
+     "hvideo": {
+      "title": "Multiplying 2-digit numbers",
+      "url": "https://www.khanacademy.org/math/arithmetic/arith-review-multiply-divide/arith-review-multi-digit-mult/v/multiplying-2-digit-numbers"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 2,
+     "question": "58 &times; 23 = ? (exact)",
+     "unit": "",
+     "hints": [
+      "58 &times; 20 + 58 &times; 3."
+     ],
+     "hvideo": {
+      "title": "Multiplying 2-digit numbers",
+      "url": "https://www.khanacademy.org/math/arithmetic/arith-review-multiply-divide/arith-review-multi-digit-mult/v/multiplying-2-digit-numbers"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 3,
+     "question": "39 &times; 41 = ? (exact)",
+     "unit": "",
+     "hints": [
+      "39 &times; 40 + 39 &times; 1."
+     ],
+     "hvideo": {
+      "title": "Multiplying 2-digit numbers",
+      "url": "https://www.khanacademy.org/math/arithmetic/arith-review-multiply-divide/arith-review-multi-digit-mult/v/multiplying-2-digit-numbers"
+     }
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "You estimate 58 &times; 23 as 60 &times; 20 = 1,200. What goes in the answer box?",
+     "choices": [
+      "A) 1,200",
+      "B) 60 &times; 20",
+      "C) The exact answer you worked out",
+      "D) Nothing; estimates are enough"
+     ]
+    },
+    {
+     "type": "rule",
+     "content": "<b>Method card: SPEED.</b> speed = distance &divide; time. distance = speed &times; time. time = distance &divide; speed.<br>Say it with units: &ldquo;240 m in 5 s = 240 &divide; 5 = 48 m per second.&rdquo; If your answer is BIGGER than the distance, you multiplied instead of dividing."
+    },
+    {
+     "type": "question_num",
+     "number": 5,
+     "question": "A runner covers 240 m in 5 seconds. Speed?",
+     "unit": "m/s",
+     "hints": [
+      "Distance &divide; time: 240 &divide; 5."
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 6,
+     "question": "A bus travels 180 km in 3 hours. Speed?",
+     "unit": "km/h"
+    },
+    {
+     "type": "question_num",
+     "number": 7,
+     "question": "A train travels 420 km in 6 hours. Speed?",
+     "unit": "km/h"
+    },
+    {
+     "type": "question_num",
+     "number": 8,
+     "question": "A sprinter runs 100 m in 12.5 seconds. Speed?",
+     "unit": "m/s",
+     "hints": [
+      "100 &divide; 12.5. Hint: 12.5 &times; 8 = ?"
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 9,
+     "question": "A car goes 65 km/h for 4 hours. Distance?",
+     "unit": "km",
+     "hints": [
+      "Distance = speed &times; time."
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 10,
+     "question": "How long does it take to drive 300 km at 75 km/h?",
+     "unit": "hours",
+     "hints": [
+      "Time = distance &divide; speed."
+     ]
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "subject": "Science: how a yam stores energy",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "passage",
+     "content": "<b>Reading.</b> In <i>Things Fall Apart</i>, the yam is the &ldquo;king of crops.&rdquo; A yam is a <b>tuber</b>: a swollen underground part of the plant that stores food. The leaves use <b>photosynthesis</b>: with energy from <b>sunlight</b>, they turn <b>water</b> (from the roots) and <b>carbon dioxide</b> (from the air) into <b>glucose</b>, a sugar, and release <b>oxygen</b>. The plant turns extra glucose into <b>starch</b> and stores it in the tuber. When people eat the yam, their bodies break the starch down for energy. Farmers plant seed yams (pieces of yam) at the start of the rainy season so the plants have water while they grow."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "Where does photosynthesis mainly happen?",
+     "choices": [
+      "A) In the tuber underground",
+      "B) In the soil",
+      "C) In the flowers only",
+      "D) In the leaves"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 2,
+     "question": "Which gas does photosynthesis release?",
+     "choices": [
+      "A) Carbon dioxide",
+      "B) Nitrogen",
+      "C) Smoke",
+      "D) Oxygen"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "What does the yam tuber store?",
+     "choices": [
+      "A) Oxygen",
+      "B) Sunlight",
+      "C) Rainwater only",
+      "D) Starch made from glucose"
+     ],
+     "hints": [
+      "What does the plant turn extra glucose into?"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "Why plant at the start of the rainy season?",
+     "choices": [
+      "A) Because yams grow best with no water",
+      "B) So the growing plants get the water they need",
+      "C) To avoid sunlight",
+      "D) Because the soil is frozen"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "Review: roasting a yam until it browns is a:",
+     "choices": [
+      "A) Physical change",
+      "B) Change of state only",
+      "C) No change",
+      "D) Chemical change"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "Review: in a test of fertiliser on yam size, the dependent variable is:",
+     "choices": [
+      "A) The size of the yams",
+      "B) The amount of fertiliser",
+      "C) The type of soil",
+      "D) The amount of rain"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 7,
+     "question": "In 2 complete sentences, explain how energy from the sun ends up in your body when you eat a yam.",
+     "lines": 3
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "subject": "Reading: <i>Things Fall Apart</i>, Chapter 5",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Read with the book open.</b> These questions are about the chapter you read. If you have not read it yet, read it now (about 15&ndash;20 minutes) before you answer. You may look back at the book for every question."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "Did I read Chapter 5?",
+     "choices": [
+      "A) Yes, all of it",
+      "B) Part of it",
+      "C) Not yet: I am reading it now",
+      "D) I do not have the book yet"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "<b>Reading log.</b> In ONE sentence of your own, what happens in Chapter 5?",
+     "lines": 2
+    },
+    {
+     "type": "question_open",
+     "number": 3,
+     "question": "<b>Find and copy.</b> Find one sentence in Chapter 5 that shows Okonkwo did not enjoy feast days. Copy it exactly.",
+     "lines": 2
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "What is the Feast of the New Yam?",
+     "choices": [
+      "A) A wrestling school",
+      "B) A thanksgiving before the new harvest",
+      "C) A funeral",
+      "D) A market day only"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "Why doesn&rsquo;t Okonkwo enjoy the feast?",
+     "choices": [
+      "A) He is sick",
+      "B) He would rather be working on his farm",
+      "C) He is not invited",
+      "D) He dislikes yams"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "Who is Ezinma?",
+     "choices": [
+      "A) Ekwefi&rsquo;s daughter, her only living child",
+      "B) Okonkwo&rsquo;s mother",
+      "C) The priestess of the Oracle",
+      "D) Ikemefuna&rsquo;s sister"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 7,
+     "question": "What part of the festival does Ekwefi love most?",
+     "choices": [
+      "A) The cooking",
+      "B) The cleaning",
+      "C) The wrestling",
+      "D) The market"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 8,
+     "question": "In 2 complete sentences: Chapters 1&ndash;5 show Okonkwo&rsquo;s strengths and his faults. Name one of each, with a detail.",
+     "lines": 3
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "subject": "Chess (10 min): read a real game",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Chess notes 6: the Opera Game (Paris, 1858).</b> The American player Paul Morphy played this game against two opponents working together, during an opera. It is famous because Morphy develops fast, gives up pieces to keep attacking, and finishes with checkmate in 17 moves.<br><b>Play it through</b> on a real board or a free board app, reading the notation:<br>1. e4 e5 2. Nf3 d6 3. d4 Bg4 4. dxe5 Bxf3 5. Qxf3 dxe5 6. Bc4 Nf6 7. Qb3 Qe7 8. Nc3 c6 9. Bg5 b5 10. Nxb5 cxb5 11. Bxb5+ Nbd7 12. O-O-O Rd8 13. Rxd7 Rxd7 14. Rd1 Qe6 15. Bxd7+ Nxd7 16. Qb8+ Nxb8 17. Rd8#"
+    },
+    {
+     "type": "passage",
+     "content": "<table style=\"border-collapse:collapse;margin:0 auto\"><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">8</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9820;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9818;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9821;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9820;&#xFE0E;</td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">7</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9822;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9819;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9823;&#xFE0E;</td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">6</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9822;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">5</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9815;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9815;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">4</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">3</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9813;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">2</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">1</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;outline:3px solid #1a6fd1;outline-offset:-3px;color:#000;\">&#9812;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;outline:3px solid #1a6fd1;outline-offset:-3px;color:#000;\">&#9814;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9814;&#xFE0E;</td></tr><tr><td></td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">a</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">b</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">c</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">d</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">e</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">f</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">g</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">h</td></tr></table><div style=\"font-size:.85em;color:#555;margin-top:4px\">After 12. O-O-O Rd8: White has castled long; the white king is on c1.</div>"
+    },
+    {
+     "type": "passage",
+     "content": "<table style=\"border-collapse:collapse;margin:0 auto\"><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">8</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9822;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;outline:3px solid #1a6fd1;outline-offset:-3px;color:#000;\">&#9814;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;outline:3px solid #1a6fd1;outline-offset:-3px;color:#000;\">&#9818;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9821;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9820;&#xFE0E;</td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">7</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9823;&#xFE0E;</td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">6</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9819;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">5</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9815;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">4</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">3</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">2</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">1</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9812;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td></tr><tr><td></td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">a</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">b</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">c</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">d</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">e</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">f</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">g</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">h</td></tr></table><div style=\"font-size:.85em;color:#555;margin-top:4px\">Final position after 17. Rd8#. The white rook on d8 gives checkmate.</div>"
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "On move 12 White plays <b>O-O-O</b>. What is that?",
+     "choices": [
+      "A) Castling on the king&rsquo;s side",
+      "B) Three captures in a row",
+      "C) Castling on the queen&rsquo;s side",
+      "D) A draw offer"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 2,
+     "question": "What does <b>11. Bxb5+</b> mean?",
+     "choices": [
+      "A) The bishop moves to b5 quietly",
+      "B) A pawn captures on b5",
+      "C) Black is checkmated",
+      "D) The bishop captures on b5 and gives check"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "What does the <b>#</b> in 17. Rd8# mean?",
+     "choices": [
+      "A) Check only",
+      "B) Castling",
+      "C) Checkmate: the game is over",
+      "D) A capture"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "Who won the Opera Game?",
+     "choices": [
+      "A) Black",
+      "B) White (Morphy)",
+      "C) It was a draw",
+      "D) Nobody finished it"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "What lesson does this game teach about the opening?",
+     "choices": [
+      "A) Move only pawns for the first 10 moves",
+      "B) Never capture anything",
+      "C) Bring the king out early",
+      "D) Develop your pieces quickly and keep your king safe"
+     ]
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "subject": "Fix-it: the week&rsquo;s review",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "All your method cards. This is practice for Saturday."
+    },
+    {
+     "type": "question_num",
+     "number": 1,
+     "question": "A price goes from 120 to 150. Percent increase?",
+     "unit": "%",
+     "hints": [
+      "whole = 120. change = 30."
+     ],
+     "hvideo": {
+      "title": "Finding the percent increase in pricing",
+      "url": "https://www.khanacademy.org/v/finding-the-percent-increase-in-pricing"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 2,
+     "question": "Triangle: base 13 m, height 6 m. Area?",
+     "unit": "m&sup2;"
+    },
+    {
+     "type": "question_num",
+     "number": 3,
+     "question": "Range of 40, 18, 52, 27.",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 4,
+     "question": "5/16 as a percent.",
+     "unit": "%",
+     "hints": [
+      "5 &divide; 16 = 0.3125. &times; 100. Keep all digits."
+     ],
+     "hvideo": {
+      "title": "Converting decimals to percents: 1.501",
+      "url": "https://www.khanacademy.org/v/converting-decimals-to-percents-ex-2"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 5,
+     "question": "5(x &minus; 2) = 35. x = ?",
+     "unit": "",
+     "hints": [
+      "Divide both sides by 5: x &minus; 2 = 7."
+     ],
+     "hvideo": {
+      "title": "Equations with parentheses",
+      "url": "https://www.khanacademy.org/v/solving-equations-with-the-distributive-property"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 6,
+     "question": "Phiona Mutesi was born March 28, 1996. How old was she in September 2012, when she earned her first chess title?",
+     "unit": "years",
+     "hints": [
+      "2012 &minus; 1996. Birthday March 28: had it happened by September?"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 7,
+     "question": "Which method card do you trust most now, and which one still needs practice? Say why in 2 complete sentences.",
+     "lines": 3
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "subject": "Reflection and Journal",
+   "timer": "15 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>End-of-day check.</b> This is not a test and has no right answers."
+    },
+    {
+     "type": "question_scale",
+     "number": 1,
+     "question": "How stressed do I feel now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 2,
+     "question": "How hard did I try today?",
+     "low": "barely",
+     "high": "my best"
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "Which block was the hardest for me today?",
+     "choices": [
+      "A) Writing",
+      "B) Math",
+      "C) Science",
+      "D) Social Studies / Reading"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 4,
+     "question": "<b>Body signals I noticed today</b> (type any that fit, or &ldquo;none&rdquo;): blank staring, holding my breath, feeling irritated, sudden tiredness, harsh thoughts about myself. If you listed two or more: stop, stand up, drink water, and breathe in for 4, hold for 4, out for 6, five times. Then go back to the work.",
+     "lines": 2
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "What helped me focus today, and what got in the way?",
+     "lines": 3
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "One thing I did well today, and one thing I will do differently tomorrow:",
+     "lines": 3
+    },
+    {
+     "type": "question_scale",
+     "number": 7,
+     "question": "I asked for help or looked something up when I was stuck.",
+     "low": "never",
+     "high": "almost always"
+    },
+    {
+     "type": "question_mc",
+     "number": 8,
+     "question": "I would like a trusted adult to check in with me today.",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    },
+    {
+     "type": "question_mc",
+     "number": 9,
+     "question": "Sentence fragments I found AFTER finishing (reading each sentence aloud):",
+     "choices": [
+      "A) 0",
+      "B) 1",
+      "C) 2",
+      "D) 3 or more"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 10,
+     "question": "Speed questions where I wrote the units sentence (&ldquo;__ in __ = __ per __&rdquo;):",
+     "choices": [
+      "A) All of them",
+      "B) Most",
+      "C) A few",
+      "D) None"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 11,
+     "question": "<b>Show your work.</b> Pick ONE math question from today. Write its part and question number, copy the steps you wrote, and say which step you checked and how. (Even a right answer counts.)",
+     "lines": 4
+    },
+    {
+     "type": "question_open",
+     "number": 12,
+     "question": "<b>Journal (5 minutes, free-write).</b> Phiona Mutesi said chess changed her life. Write about one thing that is slowly changing your life, and how. Nobody grades spelling or grammar here.",
+     "lines": 12
+    }
+   ]
+  }
+ ]
+}

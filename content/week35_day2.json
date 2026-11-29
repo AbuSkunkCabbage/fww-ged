@@ -1,0 +1,807 @@
+{
+ "meta": {
+  "date_display": "Monday, November 30, 2026",
+  "week": 35,
+  "day_name": "Week 35, Day 2 &mdash; Monday",
+  "version": 1
+ },
+ "cover": {
+  "woman_name": "Septima Poinsette Clark",
+  "woman_dates": "1898&ndash;1987",
+  "woman_country": "USA (South Carolina)",
+  "woman_bio": "A teacher from Charleston, she built Citizenship Schools that taught adults to read and write so they could pass the literacy tests used to block Black voters. Thousands learned in these classes, which became a foundation of the voting-rights movement.",
+  "quote": "Literacy means liberation.",
+  "quote_source": "Septima P. Clark, &ldquo;Literacy and Liberation,&rdquo; <i>Freedomways</i>, 1964",
+  "pomodoro_overview": [
+   "Journal check-in (10 min)",
+   "P1 Writing: compare two people (essay first) (25 min)",
+   "P2 Math: percent change and triangles (25 min)",
+   "P3 Science: physical or chemical change? (25 min)",
+   "P4 Reading: <i>Things Fall Apart</i>, Chapter 1 (25 min)",
+   "P5 Chess (10 min): writing the moves (10 min)",
+   "P6 Fix-it: mixed retest (25 min)",
+   "P7 Reflection and Journal (15 min)"
+  ]
+ },
+ "pomodoros": [
+  {
+   "number": 0,
+   "subject": "Journal Check-in",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    },
+    {
+     "type": "rule",
+     "content": "There are no right or wrong answers here. Tap or type one answer for each. This is information, not a grade."
+    },
+    {
+     "type": "question_scale",
+     "number": 1,
+     "question": "How stressed do I feel right now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 2,
+     "question": "How is my energy right now?",
+     "low": "very low",
+     "high": "very high"
+    },
+    {
+     "type": "question_scale",
+     "number": 3,
+     "question": "How well can I focus right now?",
+     "low": "not at all",
+     "high": "very well"
+    },
+    {
+     "type": "question_scale",
+     "number": 4,
+     "question": "Is my workspace comfortable (noise, light, heat, seat)?",
+     "low": "not at all",
+     "high": "very comfortable"
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "Hours I slept last night (a number):",
+     "lines": 1
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "Minutes I spent on a screen in the last hour (a number):",
+     "lines": 1
+    },
+    {
+     "type": "question_open",
+     "number": 7,
+     "question": "The time I actually started today (for example 8:05):",
+     "lines": 1
+    },
+    {
+     "type": "question_mc",
+     "number": 8,
+     "question": "Have I eaten and had water?",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 9,
+     "question": "<b>Honesty check.</b> Think about Sunday. Which math question took you longest, and what made it hard?",
+     "lines": 3
+    },
+    {
+     "type": "question_open",
+     "number": 10,
+     "question": "<b>Gratitude.</b> Write THREE complete sentences about things you are grateful for today. Each one needs a subject, a verb and a reason.",
+     "lines": 5
+    },
+    {
+     "type": "passage",
+     "content": "<b>Sankofa</b>: go back and fetch it. Septima Clark taught adults to read so they could register to vote. She knew that learning to read is a door, not a decoration."
+    },
+    {
+     "type": "question_open",
+     "number": 11,
+     "question": "Sankofa: who first taught you to read, or what is the first book you remember? (1 or 2 complete sentences)",
+     "lines": 3
+    }
+   ]
+  },
+  {
+   "number": 1,
+   "subject": "Writing: compare two people (essay first)",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Read every sentence ALOUD.</b> Paragraph pattern: <b>main idea sentence</b> &rarr; evidence (a detail from the book) &rarr; a <b>because</b> sentence &rarr; closing that starts &ldquo;That is why&rdquo;. One complete thought per sentence: no comma splices."
+    },
+    {
+     "type": "passage",
+     "content": "<b>Prompt.</b> In Chapter 1 of <i>Things Fall Apart</i>, Okonkwo and his father Unoka are almost opposites. Write ONE paragraph: <b>How is Okonkwo different from his father, and why does he work so hard to be different?</b> Use at least one detail from Chapter 1."
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "<b>Main idea sentence</b> that answers the whole question.",
+     "lines": 2,
+     "hints": [
+      "Frame: &ldquo;Okonkwo is ____ while his father was ____, because Okonkwo is afraid of ____.&rdquo;"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "<b>Your paragraph</b> (about 12 minutes).",
+     "lines": 8
+    },
+    {
+     "type": "rule",
+     "content": "<b>Comma splice repair.</b> Two complete sentences joined only by a comma is a comma splice. Fix it with a period, or with <b>, and</b> / <b>, but</b> / <b>, so</b>."
+    },
+    {
+     "type": "question_open",
+     "number": 3,
+     "question": "&ldquo;Okonkwo was a great wrestler, he threw Amalinze the Cat.&rdquo;",
+     "lines": 2,
+     "hints": [
+      "Two complete thoughts. Put a period after &ldquo;wrestler&rdquo; and start a new sentence."
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 4,
+     "question": "&ldquo;Unoka loved music, he did not like hard work.&rdquo; (Use , but.)",
+     "lines": 2
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "Fragment: &ldquo;Because his father owed money to many people.&rdquo; Make it a complete sentence.",
+     "lines": 2,
+     "hints": [
+      "Who or what was affected? Add a main clause before &ldquo;because&rdquo;."
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "subject": "Math: percent change and triangles",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "video",
+     "title": "Finding the percent increase in pricing",
+     "min": "1:28",
+     "url": "https://www.khanacademy.org/v/finding-the-percent-increase-in-pricing",
+     "when": "Watch before you start"
+    },
+    {
+     "type": "rule",
+     "content": "<b>Method card: PERCENT CHANGE. Write all four lines every time.</b><br>1. <b>whole = the ORIGINAL</b> (the number you started with, the &ldquo;from&rdquo; number).<br>2. <b>change</b> = bigger &minus; smaller.<br>3. change &divide; ORIGINAL.<br>4. &times; 100, then say it: &ldquo;It went UP (or DOWN) by __%.&rdquo;<br><b>Check:</b> if a price goes from 50 to 110, it more than doubled, so the answer must be MORE than 100%. If you get 45%, you divided by the new number."
+    },
+    {
+     "type": "passage",
+     "content": "<b>Worked example.</b> 80 &rarr; 100. (1) whole = 80. (2) change = 100 &minus; 80 = 20. (3) 20 &divide; 80 = 0.25. (4) 0.25 &times; 100 = <b>25%</b> up. You did exactly this on Saturday and got it right."
+    },
+    {
+     "type": "question_num",
+     "number": 1,
+     "question": "A price goes from 80 to 100. Percent increase?",
+     "unit": "%",
+     "hints": [
+      "whole = 80. change = 20. 20 &divide; 80, then &times; 100."
+     ],
+     "hvideo": {
+      "title": "Finding the percent increase in pricing",
+      "url": "https://www.khanacademy.org/v/finding-the-percent-increase-in-pricing"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 2,
+     "question": "A price drops from 125 to 100. Percent decrease? (whole = 125)",
+     "unit": "%",
+     "hints": [
+      "whole = 125 (the FROM number). change = 125 &minus; 100 = 25. 25 &divide; 125 = ?"
+     ],
+     "hvideo": {
+      "title": "Finding the percent increase in pricing",
+      "url": "https://www.khanacademy.org/v/finding-the-percent-increase-in-pricing"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 3,
+     "question": "A heart rate goes from 50 to 110 beats a minute. Percent increase?",
+     "unit": "%",
+     "hints": [
+      "It more than doubled, so the answer is over 100%. whole = 50. change = 60. 60 &divide; 50."
+     ],
+     "hvideo": {
+      "title": "Finding the percent increase in pricing",
+      "url": "https://www.khanacademy.org/v/finding-the-percent-increase-in-pricing"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 4,
+     "question": "Sales fall from 40 to 30. Percent decrease?",
+     "unit": "%",
+     "hints": [
+      "whole = 40. change = 10."
+     ],
+     "hvideo": {
+      "title": "Finding the percent increase in pricing",
+      "url": "https://www.khanacademy.org/v/finding-the-percent-increase-in-pricing"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 5,
+     "question": "A plant grows from 60 cm to 78 cm. Percent increase?",
+     "unit": "%",
+     "hints": [
+      "whole = 60. change = 18."
+     ],
+     "hvideo": {
+      "title": "Finding the percent increase in pricing",
+      "url": "https://www.khanacademy.org/v/finding-the-percent-increase-in-pricing"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 6,
+     "question": "Rent goes down from QAR 200 to QAR 170 a week. Percent decrease?",
+     "unit": "%",
+     "hints": [
+      "whole = 200. change = 30."
+     ],
+     "hvideo": {
+      "title": "Finding the percent increase in pricing",
+      "url": "https://www.khanacademy.org/v/finding-the-percent-increase-in-pricing"
+     }
+    },
+    {
+     "type": "question_mc",
+     "number": 7,
+     "question": "A price goes from 125 to 100. What is the WHOLE?",
+     "choices": [
+      "A) 125 (the original)",
+      "B) 100 (the new price)",
+      "C) 25 (the change)",
+      "D) 225 (the total)"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 8,
+     "question": "<b>Show the four lines</b> for Question 3 (50 &rarr; 110). Write each line.",
+     "lines": 4
+    },
+    {
+     "type": "rule",
+     "content": "<b>Method card: TRIANGLE AREA.</b> Write <b>&frac12; &times;</b> FIRST, before any number: Area = &frac12; &times; base &times; height. A triangle is half of a rectangle."
+    },
+    {
+     "type": "question_num",
+     "number": 9,
+     "question": "Triangle: base 12 m, height 7 m. Area?",
+     "unit": "m&sup2;",
+     "hints": [
+      "Write &frac12; &times; 12 &times; 7. Half of 12 is 6."
+     ],
+     "hvideo": {
+      "title": "Finding area of triangles (worked example)",
+      "url": "https://en.khanacademy.org/kmap/geometric-measurement-modeling-a/xdc332911e8ff8a5d:plane-figures/xdc332911e8ff8a5d:area-triangles/v/example-finding-area-of-triangle"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 10,
+     "question": "Triangle: base 18 m, height 5 m. Area?",
+     "unit": "m&sup2;",
+     "hints": [
+      "&frac12; &times; 18 &times; 5. Half of 18 is 9."
+     ],
+     "hvideo": {
+      "title": "Finding area of triangles (worked example)",
+      "url": "https://en.khanacademy.org/kmap/geometric-measurement-modeling-a/xdc332911e8ff8a5d:plane-figures/xdc332911e8ff8a5d:area-triangles/v/example-finding-area-of-triangle"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 11,
+     "question": "Triangle: base 9 cm, height 8 cm. Area?",
+     "unit": "cm&sup2;",
+     "hints": [
+      "&frac12; &times; 9 &times; 8. Half of 8 is 4."
+     ],
+     "hvideo": {
+      "title": "Finding area of triangles (worked example)",
+      "url": "https://en.khanacademy.org/kmap/geometric-measurement-modeling-a/xdc332911e8ff8a5d:plane-figures/xdc332911e8ff8a5d:area-triangles/v/example-finding-area-of-triangle"
+     }
+    },
+    {
+     "type": "question_mc",
+     "number": 12,
+     "question": "A student found a triangle&rsquo;s area as 12 &times; 7 = 84. What did she forget?",
+     "choices": [
+      "A) To take half (&frac12; &times;)",
+      "B) To add the sides",
+      "C) To square the base",
+      "D) To divide by 7"
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 13,
+     "question": "Retest: 13 &divide; 4 = ? (Estimate first.)",
+     "unit": "",
+     "hints": [
+      "13 is bigger than 4, so more than 1. 4 &times; 3 = 12, remainder 1. Keep going: 10 &divide; 4, 20 &divide; 4."
+     ],
+     "hvideo": {
+      "title": "Dividing a decimal by a whole number",
+      "url": "https://www.khanacademy.org/math/6th-engage-ny/engage-6th-module-2/6th-module-2-topic-c/v/dividing-a-decimal-by-a-whole-number"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 14,
+     "question": "Retest: 5 &divide; 8 = ?",
+     "unit": "",
+     "hints": [
+      "5 is smaller than 8: less than 1. Divide 5.000 by 8."
+     ],
+     "hvideo": {
+      "title": "Dividing a decimal by a whole number",
+      "url": "https://www.khanacademy.org/math/6th-engage-ny/engage-6th-module-2/6th-module-2-topic-c/v/dividing-a-decimal-by-a-whole-number"
+     }
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "subject": "Science: physical or chemical change?",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Physical change</b>: the substance looks different (shape, size, state) but it is still the SAME stuff. Melting, freezing, boiling, cutting, tearing, dissolving sugar in tea.<br><b>Chemical change</b>: a NEW substance forms. Signs: new colour, gas bubbles, heat or light, a new smell, it cannot easily be undone. Burning, rusting, cooking an egg, baking bread, milk going sour."
+    },
+    {
+     "type": "passage",
+     "content": "<b>Last week&rsquo;s misses.</b> A nail rusting is CHEMICAL: iron + oxygen + water make a new substance, rust (iron oxide). Wood burning is CHEMICAL: it turns into ash, smoke and gases and gives off heat and light. You cannot turn ash back into wood."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "Which is a CHEMICAL change?",
+     "choices": [
+      "A) Ice melting",
+      "B) Paper cut into strips",
+      "C) Wood burning in a fire",
+      "D) Sugar dissolving in tea"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 2,
+     "question": "Which is a PHYSICAL change?",
+     "choices": [
+      "A) An iron gate rusting",
+      "B) Water boiling into steam",
+      "C) An egg being fried",
+      "D) Bread being baked"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "A nail left outside turns orange-brown. This is:",
+     "choices": [
+      "A) A chemical change: rust is a new substance",
+      "B) A physical change: only the colour changed",
+      "C) Not a change at all",
+      "D) A physical change: the nail got wet"
+     ],
+     "hints": [
+      "Is rust the same stuff as iron, or something new?"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "Which is the BEST sign that a chemical change happened?",
+     "choices": [
+      "A) A glass breaks",
+      "B) Butter softens in the sun",
+      "C) Clay is pressed into a new shape",
+      "D) Gas bubbles and a new smell appear when two liquids are mixed"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "Milk goes sour in the fridge. This is:",
+     "choices": [
+      "A) Physical",
+      "B) Both at once, always",
+      "C) Chemical",
+      "D) Neither"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "Okonkwo&rsquo;s family roasts yams in the fire. The yam turns brown and smells different. This is:",
+     "choices": [
+      "A) A physical change",
+      "B) No change",
+      "C) A change of state only",
+      "D) A chemical change"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 7,
+     "question": "Name one physical change and one chemical change you could see in a kitchen. Write a complete sentence for each and say HOW you know.",
+     "lines": 3
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "subject": "Reading: <i>Things Fall Apart</i>, Chapter 1",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Read with the book open.</b> These questions are about the chapter you read. If you have not read it yet, read it now (about 15&ndash;20 minutes) before you answer. You may look back at the book for every question."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "Did I read Chapter 1?",
+     "choices": [
+      "A) Yes, all of it",
+      "B) Part of it",
+      "C) Not yet: I am reading it now",
+      "D) I do not have the book yet"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "<b>Reading log.</b> In ONE sentence of your own, what happens in Chapter 1?",
+     "lines": 2
+    },
+    {
+     "type": "question_open",
+     "number": 3,
+     "question": "<b>Find and copy.</b> Find the sentence in Chapter 1 that says what proverbs are to words (it mentions palm-oil). Copy it exactly, with the quotation marks.",
+     "lines": 2
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "Why was Okonkwo famous across the nine villages?",
+     "choices": [
+      "A) He was the richest man in the world",
+      "B) He threw Amalinze the Cat in a wrestling match",
+      "C) He was the best flute player",
+      "D) He wrote the village laws"
+     ],
+     "hints": [
+      "Look at the very first paragraph of Chapter 1."
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "How does Okonkwo feel about his father, Unoka?",
+     "choices": [
+      "A) Proud of his wealth",
+      "B) Afraid of his strength",
+      "C) Ashamed of him",
+      "D) Jealous of his titles"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "What did Unoka love most?",
+     "choices": [
+      "A) Hard work on the farm",
+      "B) Music and good times with friends",
+      "C) Wrestling",
+      "D) War"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 7,
+     "question": "&ldquo;Proverbs are the palm-oil with which words are eaten&rdquo; means that proverbs:",
+     "choices": [
+      "A) Are a kind of food",
+      "B) Make what people say richer and easier to take in",
+      "C) Should never be used",
+      "D) Are only for children"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 8,
+     "question": "In 2 complete sentences: Unoka was a gentle man who loved music. Is it fair that the village judged him only by his debts and his harvest? Use <b>because</b>.",
+     "lines": 3
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "subject": "Chess (10 min): writing the moves",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Chess notes 2: algebraic notation.</b> Each move = <b>piece letter + the square it moves to</b>.<br>K = king, Q = queen, R = rook, B = bishop, <b>N = knight</b> (K is taken by the king). <b>Pawns have no letter</b>: just the square (e4).<br><b>x</b> = captures (Bxf7: bishop takes on f7). A pawn capture starts with its file: exd5.<br><b>+</b> = check. <b>#</b> = checkmate. <b>O-O</b> = castle kingside (short). <b>O-O-O</b> = castle queenside (long).<br>Moves are numbered: <b>1. e4 e5</b> means White played e4, then Black played e5."
+    },
+    {
+     "type": "passage",
+     "content": "<table style=\"border-collapse:collapse;margin:0 auto\"><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">8</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9820;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9821;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9819;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9818;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9821;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9822;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9820;&#xFE0E;</td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">7</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9823;&#xFE0E;</td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">6</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9822;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">5</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;outline:3px solid #1a6fd1;outline-offset:-3px;color:#000;\">&#9815;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">4</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">3</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9816;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">2</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">1</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9814;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9816;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9815;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9813;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9812;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9814;&#xFE0E;</td></tr><tr><td></td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">a</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">b</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">c</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">d</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">e</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">f</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">g</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">h</td></tr></table><div style=\"font-size:.85em;color:#555;margin-top:4px\">After 1. e4 e5 2. Nf3 Nc6 3. Bb5. The outlined square is the bishop that just moved.</div>"
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "What does <b>Nf3</b> mean?",
+     "choices": [
+      "A) A pawn moves to f3",
+      "B) The king moves to f3",
+      "C) A knight is captured on f3",
+      "D) A knight moves to f3"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 2,
+     "question": "What does <b>exd5</b> mean?",
+     "choices": [
+      "A) The king moves to e5",
+      "B) A pawn moves from d5 to e5",
+      "C) Black castles",
+      "D) The pawn on the e-file captures on d5"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "What does <b>Qh5+</b> mean?",
+     "choices": [
+      "A) The queen is captured on h5",
+      "B) The queen moves to h5 and wins the game",
+      "C) The queen moves to h5 and gives check",
+      "D) Castling"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "Which piece has NO letter in notation?",
+     "choices": [
+      "A) The knight",
+      "B) The king",
+      "C) The pawn",
+      "D) The bishop"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "In the board above, White&rsquo;s last move was the bishop to b5. How is it written?",
+     "choices": [
+      "A) b5",
+      "B) Bb5",
+      "C) Nb5",
+      "D) B5b"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "What does <b>O-O</b> mean?",
+     "choices": [
+      "A) Castle on the queen&rsquo;s side",
+      "B) A draw",
+      "C) Castle on the king&rsquo;s side",
+      "D) Checkmate"
+     ]
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "subject": "Fix-it: mixed retest",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "Use your method cards: division (first number inside, estimate), percent change (whole = original, 4 lines), triangle (&frac12; first), range (order first)."
+    },
+    {
+     "type": "question_num",
+     "number": 1,
+     "question": "Turn 17/20 into a percent.",
+     "unit": "%",
+     "hints": [
+      "17 &divide; 20 first, then &times; 100."
+     ],
+     "hvideo": {
+      "title": "Converting decimals to percents: 1.501",
+      "url": "https://www.khanacademy.org/v/converting-decimals-to-percents-ex-2"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 2,
+     "question": "Triangle: base 6 m, height 11 m. Area?",
+     "unit": "m&sup2;"
+    },
+    {
+     "type": "question_num",
+     "number": 3,
+     "question": "Range of 8, 23, 15, 4.",
+     "unit": "",
+     "hints": [
+      "In order: 4, 8, 15, 23. Biggest minus smallest."
+     ],
+     "hvideo": {
+      "title": "Range and mid-range",
+      "url": "https://www.khanacademy.org/v/range-and-mid-range"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 4,
+     "question": "21 &divide; 4 = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "Which steps are in the right order for percent change?",
+     "choices": [
+      "A) Divide by the new &rarr; &times; 100 &rarr; change",
+      "B) Change &rarr; divide by the original &rarr; &times; 100",
+      "C) &times; 100 &rarr; add &rarr; divide",
+      "D) Original &divide; new &rarr; &times; 100"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "Copy your four lines for Part 2 Question 2 (125 &rarr; 100).",
+     "lines": 3
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "subject": "Reflection and Journal",
+   "timer": "15 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>End-of-day check.</b> This is not a test and has no right answers."
+    },
+    {
+     "type": "question_scale",
+     "number": 1,
+     "question": "How stressed do I feel now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 2,
+     "question": "How hard did I try today?",
+     "low": "barely",
+     "high": "my best"
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "Which block was the hardest for me today?",
+     "choices": [
+      "A) Writing",
+      "B) Math",
+      "C) Science",
+      "D) Social Studies / Reading"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 4,
+     "question": "<b>Body signals I noticed today</b> (type any that fit, or &ldquo;none&rdquo;): blank staring, holding my breath, feeling irritated, sudden tiredness, harsh thoughts about myself. If you listed two or more: stop, stand up, drink water, and breathe in for 4, hold for 4, out for 6, five times. Then go back to the work.",
+     "lines": 2
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "What helped me focus today, and what got in the way?",
+     "lines": 3
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "One thing I did well today, and one thing I will do differently tomorrow:",
+     "lines": 3
+    },
+    {
+     "type": "question_scale",
+     "number": 7,
+     "question": "I asked for help or looked something up when I was stuck.",
+     "low": "never",
+     "high": "almost always"
+    },
+    {
+     "type": "question_mc",
+     "number": 8,
+     "question": "I would like a trusted adult to check in with me today.",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    },
+    {
+     "type": "question_mc",
+     "number": 9,
+     "question": "Sentence fragments I found AFTER finishing (reading each sentence aloud):",
+     "choices": [
+      "A) 0",
+      "B) 1",
+      "C) 2",
+      "D) 3 or more"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 10,
+     "question": "Percent-change questions where I wrote all four lines:",
+     "choices": [
+      "A) All of them",
+      "B) Most",
+      "C) A few",
+      "D) None"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 11,
+     "question": "<b>Show your work.</b> Pick ONE math question from today. Write its part and question number, copy the steps you wrote, and say which step you checked and how. (Even a right answer counts.)",
+     "lines": 4
+    },
+    {
+     "type": "question_open",
+     "number": 12,
+     "question": "<b>Journal (5 minutes, free-write).</b> Septima Clark said literacy means liberation. Write about one thing that reading has opened up for you, or could open up. Nobody grades spelling or grammar here.",
+     "lines": 12
+    }
+   ]
+  }
+ ]
+}

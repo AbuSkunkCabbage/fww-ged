@@ -1,0 +1,740 @@
+{
+ "meta": {
+  "date_display": "Tuesday, December 1, 2026",
+  "week": 35,
+  "day_name": "Week 35, Day 3 &mdash; Tuesday",
+  "version": 1
+ },
+ "cover": {
+  "woman_name": "Mary McLeod Bethune",
+  "woman_dates": "1875&ndash;1955",
+  "woman_country": "USA (South Carolina, Florida)",
+  "woman_bio": "The child of formerly enslaved parents, she opened a school for Black girls in Daytona Beach, Florida, in 1904 with $1.50 and five students. It grew into Bethune-Cookman University. She advised President Franklin D. Roosevelt and was at the founding of the United Nations in 1945.",
+  "quote": "I leave you a thirst for education.",
+  "quote_source": "Mary McLeod Bethune, &ldquo;My Last Will and Testament,&rdquo; <i>Ebony</i>, August 1955",
+  "pomodoro_overview": [
+   "Journal check-in (10 min)",
+   "P1 Writing: a main idea sentence about fear (essay first) (25 min)",
+   "P2 Math: range, then equations (part 1) (25 min)",
+   "P3 Social Studies: who governs? (25 min)",
+   "P4 Reading: <i>Things Fall Apart</i>, Chapter 2 (25 min)",
+   "P5 Chess (10 min): how to start a game (10 min)",
+   "P6 Fix-it: mixed retest (25 min)",
+   "P7 Reflection and Journal (15 min)"
+  ]
+ },
+ "pomodoros": [
+  {
+   "number": 0,
+   "subject": "Journal Check-in",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    },
+    {
+     "type": "rule",
+     "content": "There are no right or wrong answers here. Tap or type one answer for each. This is information, not a grade."
+    },
+    {
+     "type": "question_scale",
+     "number": 1,
+     "question": "How stressed do I feel right now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 2,
+     "question": "How is my energy right now?",
+     "low": "very low",
+     "high": "very high"
+    },
+    {
+     "type": "question_scale",
+     "number": 3,
+     "question": "How well can I focus right now?",
+     "low": "not at all",
+     "high": "very well"
+    },
+    {
+     "type": "question_scale",
+     "number": 4,
+     "question": "Is my workspace comfortable (noise, light, heat, seat)?",
+     "low": "not at all",
+     "high": "very comfortable"
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "Hours I slept last night (a number):",
+     "lines": 1
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "Minutes I spent on a screen in the last hour (a number):",
+     "lines": 1
+    },
+    {
+     "type": "question_open",
+     "number": 7,
+     "question": "The time I actually started today (for example 8:05):",
+     "lines": 1
+    },
+    {
+     "type": "question_mc",
+     "number": 8,
+     "question": "Have I eaten and had water?",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 9,
+     "question": "<b>Honesty check.</b> Monday&rsquo;s percent questions: did you write all four lines each time? If not, which line did you skip?",
+     "lines": 3
+    },
+    {
+     "type": "question_open",
+     "number": 10,
+     "question": "<b>Gratitude.</b> Write THREE complete sentences about things you are grateful for today. Each one needs a subject, a verb and a reason.",
+     "lines": 5
+    },
+    {
+     "type": "passage",
+     "content": "<b>Sankofa</b>: Mary McLeod Bethune opened a school in 1904 with $1.50 and five girls. She started with what she had."
+    },
+    {
+     "type": "question_open",
+     "number": 11,
+     "question": "Sankofa: what is one thing you have now that you could start something with? (1 or 2 complete sentences)",
+     "lines": 3
+    }
+   ]
+  },
+  {
+   "number": 1,
+   "subject": "Writing: a main idea sentence about fear (essay first)",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Read every sentence ALOUD.</b> Main idea sentence &rarr; evidence &rarr; <b>because</b> &rarr; &ldquo;That is why&rdquo;."
+    },
+    {
+     "type": "passage",
+     "content": "<b>Prompt.</b> In Chapter 2, Achebe tells us that Okonkwo&rsquo;s whole life was ruled by one fear. Write ONE paragraph: <b>Can fear push a person to do good work, or does it do more harm than good?</b> Pick a side. Use one example from the book AND one from life (your own, or someone you know)."
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "<b>Main idea sentence</b> that picks a side.",
+     "lines": 2,
+     "hints": [
+      "Start: &ldquo;Fear can ____ because ____.&rdquo; Pick: helps OR harms."
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "<b>Your paragraph</b> (about 12 minutes).",
+     "lines": 8
+    },
+    {
+     "type": "rule",
+     "content": "<b>Joining sentences.</b> Use <b>, and</b> (adds), <b>, but</b> (contrasts), <b>, so</b> (result), or <b>because</b> (reason). No comma before because."
+    },
+    {
+     "type": "question_open",
+     "number": 3,
+     "question": "Join with <b>, so</b>: &ldquo;Okonkwo feared failure. He worked from dawn to dusk.&rdquo;",
+     "lines": 2
+    },
+    {
+     "type": "question_open",
+     "number": 4,
+     "question": "Join with <b>because</b>: &ldquo;Okonkwo was hard on his son. He was afraid Nwoye would be lazy.&rdquo;",
+     "lines": 2
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "Comma splice: &ldquo;The town crier beat his gong, everyone listened.&rdquo; Fix it.",
+     "lines": 2
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "subject": "Math: range, then equations (part 1)",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "video",
+     "title": "Range and mid-range",
+     "min": "2:03",
+     "url": "https://www.khanacademy.org/v/range-and-mid-range",
+     "when": "Watch before you start"
+    },
+    {
+     "type": "rule",
+     "content": "<b>Method card: RANGE.</b> 1. Write the numbers <b>in order</b>, smallest to biggest. 2. <b>Circle the two ends.</b> 3. Range = biggest &minus; smallest. <b>Never use the last number in the list</b> unless you put the list in order first."
+    },
+    {
+     "type": "passage",
+     "content": "<b>Your miss, fixed.</b> Range of 21, 5, 13, 9. In order: <b>5</b>, 9, 13, <b>21</b>. 21 &minus; 5 = <b>16</b>. (Last week 21 &minus; 9 = 12 used the last number in the list, which was not the smallest.)"
+    },
+    {
+     "type": "question_num",
+     "number": 1,
+     "question": "Range of 21, 5, 13, 9.",
+     "unit": "",
+     "hints": [
+      "In order: 5, 9, 13, 21."
+     ],
+     "hvideo": {
+      "title": "Range and mid-range",
+      "url": "https://www.khanacademy.org/v/range-and-mid-range"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 2,
+     "question": "Range of 31, 9, 18.",
+     "unit": "",
+     "hints": [
+      "In order: 9, 18, 31."
+     ],
+     "hvideo": {
+      "title": "Range and mid-range",
+      "url": "https://www.khanacademy.org/v/range-and-mid-range"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 3,
+     "question": "Range of 45, 12, 38, 27, 19.",
+     "unit": "",
+     "hints": [
+      "In order: 12, 19, 27, 38, 45."
+     ],
+     "hvideo": {
+      "title": "Range and mid-range",
+      "url": "https://www.khanacademy.org/v/range-and-mid-range"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 4,
+     "question": "Range of 7.5, 3.2, 9.1.",
+     "unit": "",
+     "hints": [
+      "Biggest 9.1, smallest 3.2. Line up the decimal points."
+     ],
+     "hvideo": {
+      "title": "Range and mid-range",
+      "url": "https://www.khanacademy.org/v/range-and-mid-range"
+     }
+    },
+    {
+     "type": "rule",
+     "content": "<b>Word list for equations.</b><br>&bull; <b>Equation</b>: two sides that are equal, joined by =. Like a balance scale.<br>&bull; <b>Both sides</b>: whatever you do to the left of =, you MUST do to the right.<br>&bull; <b>Undo</b>: use the opposite. + is undone by &minus;; &times; is undone by &divide;.<br>&bull; <b>Solve</b>: get x alone on one side.<br>&bull; <b>Check</b>: put your answer back in the ORIGINAL equation. Both sides must match.<br><b>Order:</b> undo + and &minus; first, then undo &times; and &divide;."
+    },
+    {
+     "type": "passage",
+     "content": "<b>Worked example.</b> 2x + 5 = 17. Undo +5: subtract 5 from BOTH sides &rarr; 2x = 12. Undo &times;2: divide BOTH sides by 2 &rarr; x = 6. Check: 2(6) + 5 = 17. &#10003;"
+    },
+    {
+     "type": "question_num",
+     "number": 5,
+     "question": "x + 7 = 15. x = ?",
+     "unit": "",
+     "hints": [
+      "Undo + 7: subtract 7 from both sides."
+     ],
+     "hvideo": {
+      "title": "Writing expressions with variables",
+      "url": "https://www.khanacademy.org/v/writing-expressions-1"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 6,
+     "question": "3x = 21. x = ?",
+     "unit": "",
+     "hints": [
+      "Undo &times; 3: divide both sides by 3."
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 7,
+     "question": "2x + 5 = 17. x = ?",
+     "unit": "",
+     "hints": [
+      "Subtract 5 from both sides first. Then divide by 2."
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 8,
+     "question": "4x &minus; 3 = 29. x = ?",
+     "unit": "",
+     "hints": [
+      "Add 3 to both sides: 4x = 32. Then divide both sides by 4."
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 9,
+     "question": "x/3 + 2 = 6. x = ?",
+     "unit": "",
+     "hints": [
+      "Subtract 2 from both sides: x/3 = 4. Undo &divide; 3 by multiplying by 3."
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 10,
+     "question": "In 4x &minus; 3 = 29, what do you do FIRST?",
+     "choices": [
+      "A) Add 3 to both sides",
+      "B) Divide only the left side by 4",
+      "C) Subtract 3 from both sides",
+      "D) Multiply both sides by 29"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 11,
+     "question": "<b>Check</b> your answer to Question 8: put it into 4x &minus; 3 and show that you get 29.",
+     "lines": 2
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "subject": "Social Studies: who governs?",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "passage",
+     "content": "<b>Reading.</b> The Igbo villages in <i>Things Fall Apart</i> had no king. Decisions were made in meetings where men gathered and spoke, guided by elders, men who had earned titles, and shared customs and religion. In Chapter 2, when a daughter of Umuofia is killed, the town crier calls everyone to a meeting, and the men decide together what to do.<br><br>In the United States, power is split among three branches. The <b>legislative</b> branch (Congress) makes laws. The <b>executive</b> branch (the President) carries out laws. The <b>judicial</b> branch (the courts) decides what laws mean. This split is called <b>separation of powers</b>, and each branch can check the others (<b>checks and balances</b>). In a <b>direct democracy</b>, citizens vote on decisions themselves; in a <b>representative democracy</b>, citizens elect people to decide for them."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "Who made big decisions in the Igbo villages of the novel?",
+     "choices": [
+      "A) A single king",
+      "B) British officers",
+      "C) Meetings of men guided by elders and titled men",
+      "D) Nobody; there were no decisions"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 2,
+     "question": "Which branch of the U.S. government makes laws?",
+     "choices": [
+      "A) Executive (the President)",
+      "B) Judicial (the courts)",
+      "C) Legislative (Congress)",
+      "D) The military"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "Which branch decides what a law means?",
+     "choices": [
+      "A) Legislative",
+      "B) Judicial (the courts)",
+      "C) Executive",
+      "D) The states only"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "The U.S. system where each branch can limit the others is called:",
+     "choices": [
+      "A) Checks and balances",
+      "B) Direct democracy",
+      "C) Monarchy",
+      "D) Colonialism"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "Umuofia&rsquo;s men meet and decide together. That is most like:",
+     "choices": [
+      "A) A dictatorship",
+      "B) A direct democracy",
+      "C) A monarchy",
+      "D) A representative democracy only"
+     ],
+     "hints": [
+      "In which system do people decide for themselves instead of electing someone?"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "Which is an OPINION?",
+     "choices": [
+      "A) The U.S. has three branches.",
+      "B) Congress makes laws.",
+      "C) Umuofia had no king.",
+      "D) Village meetings are the best way to govern."
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 7,
+     "question": "In 2 complete sentences: what is ONE strength of deciding things in a big meeting, and ONE weakness?",
+     "lines": 3
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "subject": "Reading: <i>Things Fall Apart</i>, Chapter 2",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Read with the book open.</b> These questions are about the chapter you read. If you have not read it yet, read it now (about 15&ndash;20 minutes) before you answer. You may look back at the book for every question."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "Did I read Chapter 2?",
+     "choices": [
+      "A) Yes, all of it",
+      "B) Part of it",
+      "C) Not yet: I am reading it now",
+      "D) I do not have the book yet"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "<b>Reading log.</b> In ONE sentence of your own, what happens in Chapter 2?",
+     "lines": 2
+    },
+    {
+     "type": "question_open",
+     "number": 3,
+     "question": "<b>Find and copy.</b> Find the sentence in Chapter 2 that says what Okonkwo&rsquo;s whole life was dominated by. Copy it exactly.",
+     "lines": 2
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "Why does the town crier call a meeting?",
+     "choices": [
+      "A) A daughter of Umuofia was killed in a neighbouring village",
+      "B) A great wrestling match is coming",
+      "C) The harvest is ready",
+      "D) A new king has been chosen"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "To avoid war, what does the other village give Umuofia?",
+     "choices": [
+      "A) Ten cows",
+      "B) A bag of cowries only",
+      "C) Their best wrestler",
+      "D) A young man and a young woman"
+     ],
+     "hints": [
+      "Read the part of Chapter 2 about what Okonkwo brings back from the other village."
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "What is Okonkwo most afraid of?",
+     "choices": [
+      "A) Snakes",
+      "B) The British",
+      "C) His wives",
+      "D) Failure and weakness, being like his father"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 7,
+     "question": "Who is sent to live in Okonkwo&rsquo;s household?",
+     "choices": [
+      "A) Unoka",
+      "B) Ikemefuna",
+      "C) Amalinze",
+      "D) Ekwefi"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 8,
+     "question": "In 2 complete sentences: Okonkwo is afraid of looking weak, so he never shows gentle feelings. What does this fear cost him or his family? Use <b>because</b>.",
+     "lines": 3
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "subject": "Chess (10 min): how to start a game",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Chess notes 3: opening rules.</b> The opening is the first 10 or so moves. Strong players follow four rules:<br>1. <b>Control the centre</b> (the squares d4, e4, d5, e5). Pieces in the centre reach more squares.<br>2. <b>Develop</b>: bring out knights and bishops early. Knights before bishops is a good habit.<br>3. <b>Castle early</b> to keep your king safe and connect your rooks.<br>4. <b>Don&rsquo;t move the same piece twice</b> and <b>don&rsquo;t bring the queen out early</b>: she gets chased and you lose time."
+    },
+    {
+     "type": "passage",
+     "content": "<table style=\"border-collapse:collapse;margin:0 auto\"><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">8</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9820;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9822;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9821;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9819;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9818;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9821;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9822;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9820;&#xFE0E;</td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">7</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9823;&#xFE0E;</td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">6</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">5</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;outline:3px solid #1a6fd1;outline-offset:-3px;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;outline:3px solid #1a6fd1;outline-offset:-3px;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">4</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;outline:3px solid #1a6fd1;outline-offset:-3px;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;outline:3px solid #1a6fd1;outline-offset:-3px;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">3</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">2</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">1</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9814;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9816;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9815;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9813;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9812;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9815;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9816;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9814;&#xFE0E;</td></tr><tr><td></td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">a</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">b</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">c</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">d</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">e</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">f</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">g</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">h</td></tr></table><div style=\"font-size:.85em;color:#555;margin-top:4px\">The starting position. The four centre squares are outlined.</div>"
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "Which four squares are the centre?",
+     "choices": [
+      "A) a1, h1, a8, h8",
+      "B) d4, e4, d5, e5",
+      "C) c3, c6, f3, f6",
+      "D) e1, e8, d1, d8"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 2,
+     "question": "Which first move follows the opening rules best?",
+     "choices": [
+      "A) 1. h4",
+      "B) 1. Na3 (knight to the edge)",
+      "C) 1. a3",
+      "D) 1. e4"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "Why castle early?",
+     "choices": [
+      "A) To keep the king safe and connect the rooks",
+      "B) To win the opponent&rsquo;s queen",
+      "C) Because it is required on move 1",
+      "D) To move a pawn two squares"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "Which pieces should usually come out first?",
+     "choices": [
+      "A) The queen and the king",
+      "B) Knights and bishops",
+      "C) The rooks",
+      "D) Only pawns on the edge"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "Why is bringing the queen out early often a mistake?",
+     "choices": [
+      "A) The queen cannot move in the opening",
+      "B) Smaller pieces can attack her and you lose time moving her away",
+      "C) It is against the rules",
+      "D) The queen is the weakest piece"
+     ]
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "subject": "Fix-it: mixed retest",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "Method cards: percent change (whole = original), triangle (&frac12; first), division (first number inside), range (order first)."
+    },
+    {
+     "type": "question_num",
+     "number": 1,
+     "question": "A price goes from 72 to 90. Percent increase?",
+     "unit": "%",
+     "hints": [
+      "whole = 72. change = 18."
+     ],
+     "hvideo": {
+      "title": "Finding the percent increase in pricing",
+      "url": "https://www.khanacademy.org/v/finding-the-percent-increase-in-pricing"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 2,
+     "question": "Triangle: base 16 m, height 5 m. Area?",
+     "unit": "m&sup2;",
+     "hints": [
+      "&frac12; &times; 16 &times; 5."
+     ],
+     "hvideo": {
+      "title": "Finding area of triangles (worked example)",
+      "url": "https://en.khanacademy.org/kmap/geometric-measurement-modeling-a/xdc332911e8ff8a5d:plane-figures/xdc332911e8ff8a5d:area-triangles/v/example-finding-area-of-triangle"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 3,
+     "question": "7 &divide; 4 = ?",
+     "unit": "",
+     "hints": [
+      "7 is bigger than 4, so more than 1. 4 goes once, remainder 3. Keep going: 30 &divide; 4, 20 &divide; 4."
+     ],
+     "hvideo": {
+      "title": "Dividing a decimal by a whole number",
+      "url": "https://www.khanacademy.org/math/6th-engage-ny/engage-6th-module-2/6th-module-2-topic-c/v/dividing-a-decimal-by-a-whole-number"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 4,
+     "question": "Range of 14, 2, 9, 30, 11.",
+     "unit": "",
+     "hints": [
+      "In order: 2, 9, 11, 14, 30."
+     ],
+     "hvideo": {
+      "title": "Range and mid-range",
+      "url": "https://www.khanacademy.org/v/range-and-mid-range"
+     }
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "Copy your steps for Part 2 Question 3 (the five numbers in order, then the subtraction).",
+     "lines": 2
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "subject": "Reflection and Journal",
+   "timer": "15 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>End-of-day check.</b> This is not a test and has no right answers."
+    },
+    {
+     "type": "question_scale",
+     "number": 1,
+     "question": "How stressed do I feel now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 2,
+     "question": "How hard did I try today?",
+     "low": "barely",
+     "high": "my best"
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "Which block was the hardest for me today?",
+     "choices": [
+      "A) Writing",
+      "B) Math",
+      "C) Science",
+      "D) Social Studies / Reading"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 4,
+     "question": "<b>Body signals I noticed today</b> (type any that fit, or &ldquo;none&rdquo;): blank staring, holding my breath, feeling irritated, sudden tiredness, harsh thoughts about myself. If you listed two or more: stop, stand up, drink water, and breathe in for 4, hold for 4, out for 6, five times. Then go back to the work.",
+     "lines": 2
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "What helped me focus today, and what got in the way?",
+     "lines": 3
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "One thing I did well today, and one thing I will do differently tomorrow:",
+     "lines": 3
+    },
+    {
+     "type": "question_scale",
+     "number": 7,
+     "question": "I asked for help or looked something up when I was stuck.",
+     "low": "never",
+     "high": "almost always"
+    },
+    {
+     "type": "question_mc",
+     "number": 8,
+     "question": "I would like a trusted adult to check in with me today.",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    },
+    {
+     "type": "question_mc",
+     "number": 9,
+     "question": "Sentence fragments I found AFTER finishing (reading each sentence aloud):",
+     "choices": [
+      "A) 0",
+      "B) 1",
+      "C) 2",
+      "D) 3 or more"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 10,
+     "question": "Range questions where I put the numbers in order first:",
+     "choices": [
+      "A) All of them",
+      "B) Most",
+      "C) A few",
+      "D) None"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 11,
+     "question": "<b>Show your work.</b> Pick ONE math question from today. Write its part and question number, copy the steps you wrote, and say which step you checked and how. (Even a right answer counts.)",
+     "lines": 4
+    },
+    {
+     "type": "question_open",
+     "number": 12,
+     "question": "<b>Journal (5 minutes, free-write).</b> Mary McLeod Bethune wrote, &ldquo;I leave you a thirst for education.&rdquo; Write about what YOU are thirsty to learn, in school or out of it. Nobody grades spelling or grammar here.",
+     "lines": 12
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,724 @@
+{
+ "meta": {
+  "date_display": "Thursday, December 3, 2026",
+  "week": 35,
+  "day_name": "Week 35, Day 5 &mdash; Thursday",
+  "version": 1
+ },
+ "cover": {
+  "woman_name": "Phillis Wheatley",
+  "woman_dates": "c. 1753&ndash;1784",
+  "woman_country": "West Africa; USA (Boston)",
+  "woman_bio": "Kidnapped from West Africa as a child and enslaved in Boston from 1761, she learned English, Latin and Greek. Her <i>Poems on Various Subjects, Religious and Moral</i> (London, 1773) was the first book of poetry published by an African American woman. She was freed soon after and wrote against slavery.",
+  "quote": "In every human Breast, God has implanted a Principle, which we call Love of Freedom.",
+  "quote_source": "Phillis Wheatley, letter to Rev. Samson Occom, 1774 (National Constitution Center)",
+  "pomodoro_overview": [
+   "Journal check-in (10 min)",
+   "P1 Writing: a letter about freedom (essay first) (25 min)",
+   "P2 Math: keep every decimal, check the birthday, copy carefully (25 min)",
+   "P3 Social Studies: the Scramble for Africa (25 min)",
+   "P4 Reading: <i>Things Fall Apart</i>, Chapter 4 (25 min)",
+   "P5 Chess (10 min): Opening 2 &mdash; the Queen&rsquo;s Gambit (10 min)",
+   "P6 Fix-it: mixed retest (25 min)",
+   "P7 Reflection and Journal (15 min)"
+  ]
+ },
+ "pomodoros": [
+  {
+   "number": 0,
+   "subject": "Journal Check-in",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    },
+    {
+     "type": "rule",
+     "content": "There are no right or wrong answers here. Tap or type one answer for each. This is information, not a grade."
+    },
+    {
+     "type": "question_scale",
+     "number": 1,
+     "question": "How stressed do I feel right now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 2,
+     "question": "How is my energy right now?",
+     "low": "very low",
+     "high": "very high"
+    },
+    {
+     "type": "question_scale",
+     "number": 3,
+     "question": "How well can I focus right now?",
+     "low": "not at all",
+     "high": "very well"
+    },
+    {
+     "type": "question_scale",
+     "number": 4,
+     "question": "Is my workspace comfortable (noise, light, heat, seat)?",
+     "low": "not at all",
+     "high": "very comfortable"
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "Hours I slept last night (a number):",
+     "lines": 1
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "Minutes I spent on a screen in the last hour (a number):",
+     "lines": 1
+    },
+    {
+     "type": "question_open",
+     "number": 7,
+     "question": "The time I actually started today (for example 8:05):",
+     "lines": 1
+    },
+    {
+     "type": "question_mc",
+     "number": 8,
+     "question": "Have I eaten and had water?",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 9,
+     "question": "<b>Honesty check.</b> Wednesday&rsquo;s equations: did you check each answer in the ORIGINAL equation? Which one did not check out?",
+     "lines": 3
+    },
+    {
+     "type": "question_open",
+     "number": 10,
+     "question": "<b>Gratitude.</b> Write THREE complete sentences about things you are grateful for today. Each one needs a subject, a verb and a reason.",
+     "lines": 5
+    },
+    {
+     "type": "passage",
+     "content": "<b>Sankofa</b>: Phillis Wheatley was taken from West Africa as a small child. She still became the first African American woman to publish a book of poems, in 1773."
+    },
+    {
+     "type": "question_open",
+     "number": 11,
+     "question": "Sankofa: what is one thing from your family&rsquo;s past that you carry with you with pride? (1 or 2 complete sentences)",
+     "lines": 3
+    }
+   ]
+  },
+  {
+   "number": 1,
+   "subject": "Writing: a letter about freedom (essay first)",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Read every sentence ALOUD.</b> Main idea sentence &rarr; evidence (quote a few words) &rarr; <b>because</b> &rarr; &ldquo;That is why&rdquo;."
+    },
+    {
+     "type": "passage",
+     "content": "<b>Reading (public-domain letter, 1774).</b> Phillis Wheatley, a poet who had been kidnapped from West Africa as a child and enslaved in Boston, wrote to her friend Reverend Samson Occom, a Mohegan minister. She agreed with him that enslaved Africans had natural rights, and wrote that &ldquo;in every human Breast, God has implanted a Principle, which we call Love of Freedom; it is impatient of Oppression, and pants for Deliverance.&rdquo; The letter was printed in newspapers in Connecticut that spring, two years before the Declaration of Independence."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "What is Wheatley&rsquo;s main idea?",
+     "choices": [
+      "A) Only poets love freedom",
+      "B) Newspapers should not print letters",
+      "C) Ministers should stop writing",
+      "D) Every human being naturally loves freedom"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 2,
+     "question": "&ldquo;Impatient of oppression&rdquo; means the love of freedom:",
+     "choices": [
+      "A) Is very patient",
+      "B) Likes to wait",
+      "C) Is afraid of freedom",
+      "D) Will not calmly put up with being held down"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 3,
+     "question": "<b>Paragraph</b> (about 12 minutes): Why was it powerful for an enslaved woman to write this letter in 1774? Main idea sentence, a few quoted words from the letter, a <b>because</b> sentence, and a &ldquo;That is why&rdquo; closing.",
+     "lines": 8,
+     "hints": [
+      "Frame: &ldquo;Wheatley&rsquo;s letter was powerful because ____.&rdquo; Then quote a few words, such as &ldquo;Love of Freedom&rdquo;."
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 4,
+     "question": "Fragment: &ldquo;Which was printed in newspapers two years before 1776.&rdquo; Rewrite as a complete sentence.",
+     "lines": 2
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "Comma splice: &ldquo;Wheatley wrote poems, she became famous in London.&rdquo; Fix it with , and.",
+     "lines": 2
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "subject": "Math: keep every decimal, check the birthday, copy carefully",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "video",
+     "title": "Converting decimals to percents: 1.501",
+     "min": "1:48",
+     "url": "https://www.khanacademy.org/v/converting-decimals-to-percents-ex-2",
+     "when": "Watch before you start"
+    },
+    {
+     "type": "rule",
+     "content": "<b>Method card: FRACTION &rarr; PERCENT.</b> 1. Divide top &divide; bottom (top number inside the house). 2. &times; 100 (move the decimal point 2 places right). 3. <b>Keep EVERY digit</b>: 18.75% is not 18.7%. Never round unless the question says so."
+    },
+    {
+     "type": "question_num",
+     "number": 1,
+     "question": "3/16 as a percent.",
+     "unit": "%",
+     "hints": [
+      "3 &divide; 16 = 0.1875. Now &times; 100. Keep all the digits."
+     ],
+     "hvideo": {
+      "title": "Converting decimals to percents: 1.501",
+      "url": "https://www.khanacademy.org/v/converting-decimals-to-percents-ex-2"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 2,
+     "question": "7/8 as a percent.",
+     "unit": "%"
+    },
+    {
+     "type": "question_num",
+     "number": 3,
+     "question": "0.0625 as a percent.",
+     "unit": "%",
+     "hints": [
+      "Move the decimal point two places right."
+     ],
+     "hvideo": {
+      "title": "Converting decimals to percents: 1.501",
+      "url": "https://www.khanacademy.org/v/converting-decimals-to-percents-ex-2"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 4,
+     "question": "9/40 as a percent.",
+     "unit": "%",
+     "hints": [
+      "9 &divide; 40 first (9 inside the house)."
+     ],
+     "hvideo": {
+      "title": "Rewriting tricky fractions to decimals",
+      "url": "https://www.khanacademy.org/v/converting-fractions-to-decimals"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 5,
+     "question": "0.375 as a percent.",
+     "unit": "%"
+    },
+    {
+     "type": "question_num",
+     "number": 6,
+     "question": "18/25 as a percent.",
+     "unit": "%"
+    },
+    {
+     "type": "rule",
+     "content": "<b>Method card: AGE.</b> 1. Subtract the years. 2. <b>Birthday check</b>: had the birthday happened yet in the last year? If NOT, subtract 1. Write &ldquo;birthday: yes/no&rdquo; before you answer."
+    },
+    {
+     "type": "passage",
+     "content": "<b>Example.</b> Born July 15, 1864; died December 15, 1934. 1934 &minus; 1864 = 70. Was July 15 before December 15? Yes, so the birthday had happened: <b>70</b>. If she had died in March 1934, the birthday had NOT happened: 69."
+    },
+    {
+     "type": "question_num",
+     "number": 7,
+     "question": "Septima Clark: born May 3, 1898; died December 15, 1987. Age at death?",
+     "unit": "years",
+     "hints": [
+      "1987 &minus; 1898. Birthday May 3: before December 15?"
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 8,
+     "question": "Mary McLeod Bethune: born July 10, 1875; died May 18, 1955. Age at death?",
+     "unit": "years",
+     "hints": [
+      "1955 &minus; 1875 = 80. Birthday July 10: before May 18? No."
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 9,
+     "question": "Bessie Coleman: born January 26, 1892; died April 30, 1926. Age at death?",
+     "unit": "years"
+    },
+    {
+     "type": "question_num",
+     "number": 10,
+     "question": "Mae Jemison: born October 17, 1956. How old was she on her space flight, September 12, 1992?",
+     "unit": "years",
+     "hints": [
+      "1992 &minus; 1956 = 36. Birthday October 17: had it happened by September 12?"
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 11,
+     "question": "Chinua Achebe: born November 16, 1930; died March 21, 2013. Age at death?",
+     "unit": "years",
+     "hints": [
+      "2013 &minus; 1930 = 83. Birthday November 16: before March 21?"
+     ]
+    },
+    {
+     "type": "rule",
+     "content": "<b>Copy check.</b> Before you answer, RE-TYPE the numbers from the question into your working. Last week 96 became 81 and the last step of a fence problem was missing."
+    },
+    {
+     "type": "question_num",
+     "number": 12,
+     "question": "A yard is 24 m by 15 m. Fencing costs QAR 17 per metre. Cost to fence the whole yard? (Perimeter first, then &times; 17.)",
+     "unit": "QAR",
+     "hints": [
+      "Perimeter = 2 &times; (24 + 15). Then multiply by 17. Two steps!"
+     ],
+     "hvideo": {
+      "title": "Perimeter & area",
+      "url": "https://www.khanacademy.org/math/geometry/area-and-perimeter"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 13,
+     "question": "She walks 7.2 km a day for 12 days. Total distance?",
+     "unit": "km"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "subject": "Social Studies: the Scramble for Africa",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "passage",
+     "content": "<b>Reading.</b> In the late 1800s, European countries raced to take control of African land, trade and resources. Historians call this the <b>Scramble for Africa</b>. At the <b>Berlin Conference</b> (November 1884 to February 1885), European governments met to set rules for claiming African territory. No African rulers were invited. By 1914, almost all of Africa was ruled by Europeans; only <b>Ethiopia</b> and <b>Liberia</b> stayed independent.<br><br>Britain took control of the lands that became <b>Nigeria</b>, including Igboland, the setting of <i>Things Fall Apart</i>. Missionaries often arrived first, then traders, then government officers and soldiers. In 1914 Britain joined its northern and southern territories into one colony, Nigeria. Nigeria became independent on <b>October 1, 1960</b>.<br><br><b>Map facts.</b> Nigeria is in <b>West Africa</b> on the Gulf of Guinea. Its neighbours are Benin (west), Niger (north), Chad (northeast) and Cameroon (east). The Niger and Benue rivers meet in the middle of the country. The Igbo live mainly in the southeast."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "What was the Scramble for Africa?",
+     "choices": [
+      "A) African kingdoms trading with each other",
+      "B) European countries racing to take control of African land",
+      "C) A war between Ethiopia and Liberia",
+      "D) A famous wrestling contest"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 2,
+     "question": "Who was NOT invited to the Berlin Conference?",
+     "choices": [
+      "A) Britain",
+      "B) Germany",
+      "C) African rulers",
+      "D) France"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "Which two African countries stayed independent?",
+     "choices": [
+      "A) Ethiopia and Liberia",
+      "B) Nigeria and Ghana",
+      "C) Egypt and Kenya",
+      "D) Benin and Chad"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "Which European country ruled Nigeria?",
+     "choices": [
+      "A) France",
+      "B) Britain",
+      "C) Portugal",
+      "D) Belgium"
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 5,
+     "question": "Nigeria became one colony in 1914 and independent in 1960. How many years apart is that?",
+     "unit": "years",
+     "hints": [
+      "1960 &minus; 1914."
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "Nigeria is in which part of Africa?",
+     "choices": [
+      "A) East Africa",
+      "B) West Africa",
+      "C) North Africa",
+      "D) Southern Africa"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 7,
+     "question": "In 2 complete sentences: how might Igbo people have felt about decisions made about their land in a meeting in Berlin they were not invited to? Use <b>because</b>.",
+     "lines": 3
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "subject": "Reading: <i>Things Fall Apart</i>, Chapter 4",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Read with the book open.</b> These questions are about the chapter you read. If you have not read it yet, read it now (about 15&ndash;20 minutes) before you answer. You may look back at the book for every question."
+    },
+    {
+     "type": "rule",
+     "content": "<b>Before you read: a heads-up.</b> In Chapters 4 and 5, Okonkwo hits his wives. The book does not hide this, and in Chapter 4 his own village punishes him for it. Hitting someone you live with is wrong, in any week and in any culture. If reading this part brings up feelings or memories, stop reading and go and talk to your dad or another trusted adult <b>in person</b>."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "Did I read Chapter 4?",
+     "choices": [
+      "A) Yes, all of it",
+      "B) Part of it",
+      "C) Not yet: I am reading it now",
+      "D) I do not have the book yet"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "<b>Reading log.</b> In ONE sentence of your own, what happens in Chapter 4?",
+     "lines": 2
+    },
+    {
+     "type": "question_open",
+     "number": 3,
+     "question": "<b>Find and copy.</b> Chapter 4 opens with a proverb about a king&rsquo;s mouth. Copy it exactly.",
+     "lines": 2
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "What does the king&rsquo;s-mouth proverb say about Okonkwo?",
+     "choices": [
+      "A) He is a real king",
+      "B) He talks too quietly",
+      "C) He has forgotten how hard his own start was",
+      "D) He was born rich"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "What rule does Okonkwo break during the Week of Peace?",
+     "choices": [
+      "A) He beats his youngest wife, which is forbidden that week",
+      "B) He plants yams too early",
+      "C) He sings at night",
+      "D) He leaves the village"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "How do Ikemefuna and Nwoye get along?",
+     "choices": [
+      "A) They become close, like brothers",
+      "B) They fight every day",
+      "C) They never speak",
+      "D) Ikemefuna runs away"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 7,
+     "question": "Inside, Okonkwo is sorry for breaking the peace, but he does not show it. Why?",
+     "choices": [
+      "A) He is not allowed to speak",
+      "B) He has forgotten what he did",
+      "C) He thinks showing feelings is a sign of weakness",
+      "D) The priest told him to stay quiet"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 8,
+     "question": "In 2 complete sentences: what is the cost of hiding what you feel? Use one detail from Chapter 4.",
+     "lines": 3
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "subject": "Chess (10 min): Opening 2 &mdash; the Queen&rsquo;s Gambit",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Chess notes 5: the Queen&rsquo;s Gambit.</b> A <b>gambit</b> is an opening where you offer a pawn to gain time or the centre.<br><b>1. d4 d5 2. c4</b> &mdash; White offers the c4 pawn to pull Black&rsquo;s d5 pawn away from the centre.<br><b>Queen&rsquo;s Gambit Declined: 2... e6</b> &mdash; Black says &ldquo;no thanks&rdquo; and holds d5 firmly.<br><b>Queen&rsquo;s Gambit Accepted: 2... dxc4</b> &mdash; Black takes the pawn. White usually wins it back later and gets a strong centre with e4.<br>It is not a real sacrifice, because White can usually win the pawn back."
+    },
+    {
+     "type": "passage",
+     "content": "<table style=\"border-collapse:collapse;margin:0 auto\"><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">8</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9820;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9822;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9821;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9819;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9818;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9821;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9822;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9820;&#xFE0E;</td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">7</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9823;&#xFE0E;</td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">6</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">5</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;outline:3px solid #1a6fd1;outline-offset:-3px;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">4</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;outline:3px solid #1a6fd1;outline-offset:-3px;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">3</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">2</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">1</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9814;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9816;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9815;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9813;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9812;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9815;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9816;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9814;&#xFE0E;</td></tr><tr><td></td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">a</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">b</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">c</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">d</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">e</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">f</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">g</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">h</td></tr></table><div style=\"font-size:.85em;color:#555;margin-top:4px\">After 1. d4 d5 2. c4: the gambit pawn (c4) and Black&rsquo;s centre pawn (d5) are outlined.</div>"
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "What are the first moves of the Queen&rsquo;s Gambit?",
+     "choices": [
+      "A) 1. e4 e5 2. Nf3",
+      "B) 1. d4 d5 2. c4",
+      "C) 1. d4 Nf6 2. Bg5",
+      "D) 1. c4 e5 2. g3"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 2,
+     "question": "What is a gambit?",
+     "choices": [
+      "A) Losing on purpose",
+      "B) Offering a pawn to gain time or the centre",
+      "C) A way to castle",
+      "D) A draw"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "Black plays <b>2... dxc4</b>. What happened?",
+     "choices": [
+      "A) Black&rsquo;s d-pawn captured White&rsquo;s pawn on c4: the gambit is accepted",
+      "B) Black castled",
+      "C) Black moved the king to c4",
+      "D) White captured on c4"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "Black plays <b>2... e6</b>. This is called:",
+     "choices": [
+      "A) The Queen&rsquo;s Gambit Declined",
+      "B) The Queen&rsquo;s Gambit Accepted",
+      "C) The Italian Game",
+      "D) Checkmate"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "Why is the Queen&rsquo;s Gambit not a true sacrifice?",
+     "choices": [
+      "A) The pawn has no value",
+      "B) Black is not allowed to take it",
+      "C) White can usually win the pawn back",
+      "D) The queen protects c4 forever"
+     ]
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "subject": "Fix-it: mixed retest",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "Method cards: percent change, triangle, equations (check in the original), division."
+    },
+    {
+     "type": "question_num",
+     "number": 1,
+     "question": "A price falls from 80 to 64. Percent decrease?",
+     "unit": "%",
+     "hints": [
+      "whole = 80. change = 16."
+     ],
+     "hvideo": {
+      "title": "Finding the percent increase in pricing",
+      "url": "https://www.khanacademy.org/v/finding-the-percent-increase-in-pricing"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 2,
+     "question": "Triangle: base 15 m, height 8 m. Area?",
+     "unit": "m&sup2;"
+    },
+    {
+     "type": "question_num",
+     "number": 3,
+     "question": "3x + 2 = 26. x = ?",
+     "unit": "",
+     "hints": [
+      "Subtract 2 from both sides, then divide by 3."
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 4,
+     "question": "19 &divide; 4 = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "Copy your working for Part 2 Question 9 (Bessie Coleman), including your &ldquo;birthday: yes/no&rdquo; line.",
+     "lines": 2
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "subject": "Reflection and Journal",
+   "timer": "15 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>End-of-day check.</b> This is not a test and has no right answers."
+    },
+    {
+     "type": "question_scale",
+     "number": 1,
+     "question": "How stressed do I feel now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 2,
+     "question": "How hard did I try today?",
+     "low": "barely",
+     "high": "my best"
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "Which block was the hardest for me today?",
+     "choices": [
+      "A) Writing",
+      "B) Math",
+      "C) Science",
+      "D) Social Studies / Reading"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 4,
+     "question": "<b>Body signals I noticed today</b> (type any that fit, or &ldquo;none&rdquo;): blank staring, holding my breath, feeling irritated, sudden tiredness, harsh thoughts about myself. If you listed two or more: stop, stand up, drink water, and breathe in for 4, hold for 4, out for 6, five times. Then go back to the work.",
+     "lines": 2
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "What helped me focus today, and what got in the way?",
+     "lines": 3
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "One thing I did well today, and one thing I will do differently tomorrow:",
+     "lines": 3
+    },
+    {
+     "type": "question_scale",
+     "number": 7,
+     "question": "I asked for help or looked something up when I was stuck.",
+     "low": "never",
+     "high": "almost always"
+    },
+    {
+     "type": "question_mc",
+     "number": 8,
+     "question": "I would like a trusted adult to check in with me today.",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    },
+    {
+     "type": "question_mc",
+     "number": 9,
+     "question": "Sentence fragments I found AFTER finishing (reading each sentence aloud):",
+     "choices": [
+      "A) 0",
+      "B) 1",
+      "C) 2",
+      "D) 3 or more"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 10,
+     "question": "Age questions where I wrote &ldquo;birthday: yes/no&rdquo; before answering:",
+     "choices": [
+      "A) All of them",
+      "B) Most",
+      "C) A few",
+      "D) None"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 11,
+     "question": "<b>Show your work.</b> Pick ONE math question from today. Write its part and question number, copy the steps you wrote, and say which step you checked and how. (Even a right answer counts.)",
+     "lines": 4
+    },
+    {
+     "type": "question_open",
+     "number": 12,
+     "question": "<b>Journal (5 minutes, free-write).</b> Wheatley wrote that every human heart loves freedom. Write about what freedom means to you at this point in your life. Nobody grades spelling or grammar here.",
+     "lines": 12
+    }
+   ]
+  }
+ ]
+}
