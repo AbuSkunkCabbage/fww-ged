@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My GED Plan – Fatimah</title>
+<link rel="stylesheet" href="player.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F7F6F3;color:#222;font-family:Georgia,'Times New Roman',serif;font-size:17px;line-height:1.5}
+.wrap{max-width:760px;margin:0 auto;padding:18px 16px 90px}
+h1{font-size:1.45em;margin:0 0 4px}
+.sub{color:#555;margin:0 0 12px}
+.card{background:#fff;border:1px solid #E0DCD3;border-radius:10px;padding:14px 18px;margin:14px 0}
+.card h2{font-size:1.1em;margin:0 0 2px}
+.when{color:#8a6d3b;font-size:.9em;margin:0 0 8px}
+.goal{background:#F2EFE8;border-left:4px solid #8a6d3b;padding:6px 12px;margin:8px 0;font-size:.95em}
+label.item{display:flex;gap:12px;align-items:flex-start;padding:9px 4px;border-top:1px solid #F0ECE4;cursor:pointer}
+label.item:first-of-type{border-top:0}
+label.item input{width:24px;height:24px;flex:none;margin-top:2px;accent-color:#5a7d3a}
+label.item.done span{color:#888;text-decoration:line-through}
+.tag{display:inline-block;font-size:.75em;border:1px solid #cbbfa6;border-radius:6px;padding:0 6px;margin-left:6px;color:#6b5a36;text-decoration:none}
+.bar{height:12px;background:#ECE7DC;border-radius:6px;overflow:hidden;margin:6px 0}
+.bar i{display:block;height:100%;background:#5a7d3a;width:0;transition:width .3s}
+.prog{font-size:.9em;color:#555}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #E0DCD3;padding:10px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:.9em}
+button{font:inherit;padding:8px 14px;border-radius:8px;border:1px solid #8a6d3b;background:#FBF8F2;cursor:pointer}
+details{margin-top:8px}summary{cursor:pointer;color:#6b5a36}
+.score{display:grid;grid-template-columns:1fr auto;gap:6px 10px;align-items:center;margin-top:6px}
+.score input{width:5.5em;font:inherit;padding:4px 6px;border:1px solid #cbbfa6;border-radius:6px}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1>My GED Plan</h1>
+  <p class="sub">Two subjects at a time. First sitting before Ramadan, second before May. Tick each step when it is done; your ticks are saved on this iPad and sent to Dad.</p>
+  <div class="card" aria-live="polite">
+    <div class="bar"><i id="bar"></i></div>
+    <div class="prog" id="prog">0 of 0 steps done</div>
+  </div>
+  <div id="plan"></div>
+
+  <div class="card">
+    <h2>My GED Ready scores</h2>
+    <p class="when">Type each score when you get it. 145 or more (green) = likely to pass.</p>
+    <div class="score" id="scores"></div>
+  </div>
+</main>
+<div class="sticky"><span id="sync">Saved on this iPad.</span><button id="send" type="button">Send to Dad now</button></div>
+
+<script src="config.js"></script>
+<script>
+const PLAN=[
+ {t:"Step 1 · Get set up",w:"6 – 20 December",g:"Goal: know exactly where you stand in each subject.",i:[
+  "Make my GED.com account (with Dad)",
+  "Dad confirms the Doha test centre, dates and price",
+  "Watch the GED.com calculator video and open the calculator reference sheet",
+  "Save the GED math formula sheet and read it once",
+  "Take GED Ready: Social Studies",
+  "Take GED Ready: Science",
+  "Take GED Ready: Reasoning Through Language Arts (RLA)",
+  "Take GED Ready: Math",
+  "Type my four scores below and tell Dad"]},
+ {t:"Calculator skills (TI-30XS)",w:"Two short lessons a week, December – March",g:"Most of the GED math test lets you use the on-screen TI-30XS. Let the calculator do the arithmetic; you do the thinking.",i:[
+  "Lesson 1: clear, order of operations, brackets",
+  "Lesson 2: negative numbers with the (−) key, not the minus key",
+  "Lesson 3: fractions key and switching a fraction to a decimal",
+  "Lesson 4: percent problems: part ÷ whole × 100, and percent change",
+  "Lesson 5: squares and square roots (Pythagoras: finish with the root)",
+  "Lesson 6: powers and scientific notation",
+  "Lesson 7: mean: add the list, divide by how many",
+  "Practise the first math questions WITHOUT a calculator (the GED's no-calculator part)",
+  "Do one full practice set using the calculator for every step"]},
+ {t:"Step 2 · Sitting 1: Social Studies + Science",w:"21 December – 28 January",g:"Book only if both GED Ready scores are green by about 3 January.",i:[
+  "Science: physical vs chemical change (10 examples)",
+  "Science: independent, dependent and control variables",
+  "Science: reading graphs and tables (5 practice sets)",
+  "Social Studies: branches of government, veto and override",
+  "Social Studies: data questions with percent",
+  "Retake any GED Ready that was yellow",
+  "Dad books Sitting 1 (target: 17 – 28 January)",
+  "Test day: Social Studies",
+  "Test day: Science"]},
+ {t:"Step 3 · Math + RLA build-up",w:"January – early March (lighter during Ramadan)",g:"Math: calculator + formulas. RLA: one timed 45-minute essay every week.",i:[
+  "Math: equations and inequalities (flip the sign when you × or ÷ by a negative)",
+  "Math: area, perimeter, circles, volume using the formula sheet",
+  "Math: mean, median, mode, range",
+  "Math: word problems: write the whole before you divide",
+  "RLA: timed essay 1 (5 min plan / 35 min write / 5 min check)",
+  "RLA: timed essay 2",
+  "RLA: timed essay 3",
+  "RLA: timed essay 4",
+  "RLA: fragment check on my own essay every time (Because… / Which… / Such as…)",
+  "GED Ready: Math (early March)",
+  "GED Ready: RLA (early March)"]},
+ {t:"Step 4 · Sitting 2: RLA + Math",w:"Late March – mid April (after Eid, before May)",g:"Book when both GED Ready scores are green.",i:[
+  "Dad books Sitting 2",
+  "Test day: RLA",
+  "Test day: Math",
+  "Late April kept free for any retake"]}
+];
+const SUBJ=["Social Studies","Science","RLA","Math"];
+const KEY="fww_ged_plan_v1", QKEY="fww_ged_plan_queue";
+let S={id:null,ticks:{},scores:{}};
+try{S=Object.assign(S,JSON.parse(localStorage.getItem(KEY)||"{}"))}catch(e){}
+if(!S.id){S.id=(crypto.randomUUID?crypto.randomUUID():String(Date.now())+Math.random().toString(16).slice(2));}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+save();
+
+const planEl=document.getElementById("plan");let total=0;
+PLAN.forEach((sec,si)=>{
+  const c=document.createElement("section");c.className="card";
+  c.innerHTML=`<h2>${sec.t}</h2><p class="when">${sec.w}</p><div class="goal">${sec.g}</div>`;
+  sec.i.forEach((txt,ii)=>{
+    const id=`s${si}i${ii}`;total++;
+    const l=document.createElement("label");l.className="item";
+    const cb=document.createElement("input");cb.type="checkbox";cb.id=id;cb.checked=!!S.ticks[id];
+    const sp=document.createElement("span");sp.textContent=txt;
+    l.append(cb,sp);if(cb.checked)l.classList.add("done");
+    cb.addEventListener("change",()=>{
+      if(cb.checked)S.ticks[id]=new Date().toISOString();else delete S.ticks[id];
+      l.classList.toggle("done",cb.checked);save();draw();later();
+    });
+    c.append(l);
+  });
+  planEl.append(c);
+});
+const sc=document.getElementById("scores");
+SUBJ.forEach(s=>{
+  const lab=document.createElement("label");lab.textContent=s;lab.htmlFor="sc_"+s;
+  const inp=document.createElement("input");inp.id="sc_"+s;inp.type="number";inp.inputMode="numeric";inp.min=100;inp.max=200;inp.placeholder="score";
+  inp.value=S.scores[s]||"";
+  inp.addEventListener("change",()=>{S.scores[s]=inp.value;save();later();});
+  sc.append(lab,inp);
+});
+function draw(){const n=Object.keys(S.ticks).length;document.getElementById("bar").style.width=(100*n/total)+"%";document.getElementById("prog").textContent=`${n} of ${total} steps done`;}
+draw();
+
+// Send to Dad: same send-only route as the course sessions.
+const CFG=window.FWW_CONFIG||{};const syncEl=document.getElementById("sync");
+function payload(){const r=[];PLAN.forEach((sec,si)=>sec.i.forEach((txt,ii)=>{const id=`s${si}i${ii}`;r.push({id,step:sec.t,item:txt,done:!!S.ticks[id],ticked_at:S.ticks[id]||null})}));
+ return{content_name:"ged_plan_checklist",device_id:S.id,submitted_at:new Date().toISOString(),scores:S.scores,done:Object.keys(S.ticks).length,total,responses:r}}
+async function post(p){if(!CFG.SUBMIT_URL)return false;try{const x=await fetch(CFG.SUBMIT_URL,{method:"POST",headers:{"Content-Type":"application/json","X-FWW-Token":CFG.SUBMIT_TOKEN||""},body:JSON.stringify(p)});return x.ok}catch(e){return false}}
+async function send(){const p=payload();
+ if(await post(p)){localStorage.removeItem(QKEY);syncEl.textContent="Sent to Dad ✓ "+new Date().toLocaleTimeString([], {hour:"2-digit",minute:"2-digit"});}
+ else{try{localStorage.setItem(QKEY,JSON.stringify(p))}catch(e){}syncEl.textContent="Saved. Will send when online.";}}
+let tm;function later(){syncEl.textContent="Saved on this iPad.";clearTimeout(tm);tm=setTimeout(send,8000);}
+document.getElementById("send").addEventListener("click",send);
+addEventListener("online",()=>{if(localStorage.getItem(QKEY))send()});
+if(localStorage.getItem(QKEY))send();
+</script>
+</body>
+</html>
