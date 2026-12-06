@@ -1,0 +1,725 @@
+{
+ "meta": {
+  "date_display": "Saturday, December 12, 2026",
+  "week": 36,
+  "day_name": "Week 36 &mdash; Saturday Comprehensive Test",
+  "version": 1,
+  "done_code": "FWW-7CF1"
+ },
+ "cover": {
+  "woman_name": "Mamie Phipps Clark",
+  "woman_dates": "1917&ndash;1983",
+  "woman_country": "USA (Arkansas, New York)",
+  "woman_bio": "A psychologist who, with her husband Kenneth Clark, ran the famous &ldquo;doll tests&rdquo; showing how segregation harmed Black children&rsquo;s sense of self; their work was cited in the 1954 <i>Brown v. Board of Education</i> decision. She was the first Black woman to earn a PhD in psychology from Columbia University and founded the Northside Center for Child Development in Harlem.",
+  "quote": "I&rsquo;d always had an interest in children.",
+  "quote_source": "Mamie Phipps Clark, as quoted by The Dig, Howard University",
+  "pomodoro_overview": [
+   "Journal check-in (10 min)",
+   "P1 Writing: Extended Response (timed, typed) (45 min)",
+   "P2 Math (aim for 40 minutes) (40 min)",
+   "P6 Break &mdash; stand up and go outside (10 min) (10 min)",
+   "P3 Science (15 min)",
+   "P4 Social Studies (15 min)",
+   "P5 Reading: <i>Things Fall Apart</i>, Chapters 6&ndash;10 (20 min)",
+   "P7 Reflection and Journal (15 min)"
+  ]
+ },
+ "pomodoros": [
+  {
+   "number": 0,
+   "subject": "Journal Check-in",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    },
+    {
+     "type": "rule",
+     "content": "<b>Sleep check first.</b> How many hours did you sleep last night? <b>If it was fewer than 5</b>, stop now: stand up, walk to your dad or another trusted adult in person, and tell them before you start today. A rested mind does better work. This is a rule, not a suggestion."
+    },
+    {
+     "type": "rule",
+     "content": "There are no right or wrong answers here. Tap or type one answer for each. This is information, not a grade."
+    },
+    {
+     "type": "question_scale",
+     "number": 1,
+     "question": "How stressed do I feel right now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 2,
+     "question": "How is my energy right now?",
+     "low": "very low",
+     "high": "very high"
+    },
+    {
+     "type": "question_scale",
+     "number": 3,
+     "question": "How well can I focus right now?",
+     "low": "not at all",
+     "high": "very well"
+    },
+    {
+     "type": "question_scale",
+     "number": 4,
+     "question": "Is my workspace comfortable (noise, light, heat, seat)?",
+     "low": "not at all",
+     "high": "very comfortable"
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "Hours I slept last night (a number):",
+     "lines": 1
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "Minutes I spent on a screen in the last hour (a number):",
+     "lines": 1
+    },
+    {
+     "type": "question_open",
+     "number": 7,
+     "question": "The time I actually started today (for example 8:05):",
+     "lines": 1
+    },
+    {
+     "type": "question_mc",
+     "number": 8,
+     "question": "Have I eaten and had water?",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 9,
+     "question": "<b>Honesty check.</b> This week, which method card did you use every time, and which one did you skip when you were tired?",
+     "lines": 3
+    },
+    {
+     "type": "question_open",
+     "number": 10,
+     "question": "<b>Gratitude.</b> Write THREE complete sentences about things you are grateful for today. Each one needs a subject, a verb and a reason.",
+     "lines": 5
+    },
+    {
+     "type": "passage",
+     "content": "<b>Sankofa</b>: Mamie Phipps Clark studied how young Black children saw themselves, then built a centre in Harlem to help children believe in their own worth."
+    },
+    {
+     "type": "question_open",
+     "number": 11,
+     "question": "Sankofa: who helped you believe in yourself when you were small? (1 or 2 complete sentences)",
+     "lines": 3
+    },
+    {
+     "type": "rule",
+     "content": "<b>Your week in review.</b> Honest answers help us plan and support you. Nothing here is graded."
+    },
+    {
+     "type": "question_open",
+     "number": 12,
+     "question": "How many nights this week did you sleep 6 hours or more? (a number from 0 to 7)",
+     "lines": 1
+    },
+    {
+     "type": "question_mc",
+     "number": 13,
+     "question": "Did you take the 10-minute outdoor break each day this week?",
+     "choices": [
+      "A) Every day",
+      "B) Most days",
+      "C) Once or twice",
+      "D) Not at all"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 14,
+     "question": "Overall this week I felt:",
+     "choices": [
+      "A) Mostly calm",
+      "B) Up and down",
+      "C) Mostly stressed",
+      "D) Overwhelmed"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 15,
+     "question": "What was the hardest moment of this week, and what (or who) helped you through it?",
+     "lines": 3
+    },
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    }
+   ]
+  },
+  {
+   "number": 1,
+   "subject": "Writing: Extended Response (timed, typed)",
+   "timer": "45 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Exam conditions.</b> Start a 45-minute timer: 5 to read and plan, 35 to write, 5 to read aloud and fix. <b>Type your essay.</b> First paragraph: a <b>main idea sentence that picks a side</b>. Use at least one number from EACH passage. Answer the other side once. <b>No filler</b>: every sentence gives a reason or evidence. Your last line must add something NEW, not repeat the first."
+    },
+    {
+     "type": "passage",
+     "content": "<b>Practice passages (invented for this exercise; the numbers are NOT from real studies).</b> Should every school require a daily outdoor break?<br><br><b>Passage A.</b> A study followed 800 students for one school year. Students who had a required 20-minute outdoor break every day reported feeling stressed 15% less often than students who stayed indoors. Teachers in 7 out of 10 classes said students focused better in the lesson after the break.<br><br><b>Passage B.</b> A school district calculates that a daily 20-minute break would remove about 60 hours of lessons over a school year. Paying staff to supervise the breaks would cost QAR 180,000 a year. In hot months, temperatures at midday can pass 40 &#176;C, and some parents worry that being outside would be unsafe."
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "<b>Plan (5 minutes).</b> Main idea sentence, the number you will use from A, the number from B, and the other side&rsquo;s best point with your reply.",
+     "lines": 4
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "<b>Write your essay here.</b> Should every school require a daily outdoor break? Explain your choice with evidence from both passages.",
+     "lines": 20
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "Does my FIRST paragraph contain a main idea sentence that picks a side?",
+     "choices": [
+      "A) Yes",
+      "B) No",
+      "C) I am not sure",
+      "D) I ran out of time"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "How many numbers from the passages did I use?",
+     "choices": [
+      "A) 0",
+      "B) 1",
+      "C) 2",
+      "D) 3 or more"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "Does my last sentence add something new (not a repeat of my first)?",
+     "choices": [
+      "A) Yes",
+      "B) No",
+      "C) I am not sure",
+      "D) I ran out of time"
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "subject": "Math (aim for 40 minutes)",
+   "timer": "40 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Exam conditions.</b> No help button, no videos, no looking things up. Use your method cards from memory and write your working on paper."
+    },
+    {
+     "type": "question_num",
+     "number": 1,
+     "question": "19 &divide; 8 = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 2,
+     "question": "9 &divide; 16 = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 3,
+     "question": "Range of 58, 23, 47, 31, 69, 40.",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 4,
+     "question": "Midday temperatures one week were 38, 29, 41, 33 and 27 &#176;C. What is the difference between the highest and the lowest?",
+     "unit": "&#176;C"
+    },
+    {
+     "type": "question_num",
+     "number": 5,
+     "question": "Born 14 December 2000. How old on 12 December 2026?",
+     "unit": "years"
+    },
+    {
+     "type": "question_num",
+     "number": 6,
+     "question": "Born 5 February 1983. How old on 12 December 2026?",
+     "unit": "years"
+    },
+    {
+     "type": "question_num",
+     "number": 7,
+     "question": "Mamie Phipps Clark was born on 18 April 1917. How old was she on 17 May 1954, when the Supreme Court decided <i>Brown v. Board of Education</i>?",
+     "unit": "years"
+    },
+    {
+     "type": "question_num",
+     "number": 8,
+     "question": "3/16 as a percent.",
+     "unit": "%"
+    },
+    {
+     "type": "question_num",
+     "number": 9,
+     "question": "17/25 as a percent.",
+     "unit": "%"
+    },
+    {
+     "type": "question_num",
+     "number": 10,
+     "question": "A price rises from 160 to 200. Percent increase?",
+     "unit": "%"
+    },
+    {
+     "type": "question_num",
+     "number": 11,
+     "question": "Sales fall from 75 to 60. Percent decrease?",
+     "unit": "%"
+    },
+    {
+     "type": "question_num",
+     "number": 12,
+     "question": "Triangle: base 19 m, height 8 m. Area?",
+     "unit": "m&sup2;"
+    },
+    {
+     "type": "question_num",
+     "number": 13,
+     "question": "3(x + 4) = 33. x = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 14,
+     "question": "6x &minus; 5 = 2x + 19. x = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 15,
+     "question": "Mean of 12, 17, 8, 21, 17.",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 16,
+     "question": "Median of 4, 11, 6, 9, 14, 2.",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 17,
+     "question": "A floor is 6 m by 4 m. Tiles cost QAR 35 per square metre. Cost to tile the whole floor?",
+     "unit": "QAR"
+    },
+    {
+     "type": "question_num",
+     "number": 18,
+     "question": "A bus travels 270 km in 3 hours. Speed?",
+     "unit": "km/h"
+    },
+    {
+     "type": "question_open",
+     "number": 19,
+     "question": "<b>Show your steps</b> for Question 5 (birthday check) and Question 3 (range), one step per line.",
+     "lines": 5
+    },
+    {
+     "type": "question_open",
+     "number": 20,
+     "question": "Stuck? Type the question numbers you skipped, or &ldquo;none&rdquo;.",
+     "lines": 1
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "brk": true,
+   "subject": "Break &mdash; stand up and go outside (10 min)",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Required break. This is part of the work, not time off.</b> Stand up and leave the screen for 10 minutes. Step outside or to an open window for fresh air, drink a glass of water, and move your body &mdash; stretch, walk, or shake out your arms. Do NOT skip it and do NOT cut it short. You will think more clearly after. Come back when the 10 minutes are up."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "subject": "Science",
+   "timer": "15 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Exam conditions.</b> No help button, no videos, no looking things up. Use your method cards from memory and write your working on paper."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "Chopping an onion is:",
+     "choices": [
+      "A) A chemical change",
+      "B) Both, always",
+      "C) A physical change",
+      "D) Not a change"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 2,
+     "question": "An iron gate rusting is:",
+     "choices": [
+      "A) A physical change",
+      "B) A chemical change",
+      "C) A change of state",
+      "D) Not a change"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "Which is a CHEMICAL change?",
+     "choices": [
+      "A) Water freezing into ice",
+      "B) Grating cassava",
+      "C) Folding cloth",
+      "D) Palm wine fermenting and turning sour"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "Which is the BEST evidence of a chemical change?",
+     "choices": [
+      "A) A new smell and gas bubbles when two things are mixed",
+      "B) Something gets smaller",
+      "C) Something melts",
+      "D) Something is cut in half"
+     ]
+    },
+    {
+     "type": "passage",
+     "content": "A student wants to know if the colour of a cup changes how fast water in it warms up in the sun. She fills a black, a white and a clear cup with the same amount of water at the same starting temperature, puts them in the same sunny spot, and measures the temperature after 30 minutes."
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "The independent variable is:",
+     "choices": [
+      "A) The temperature after 30 minutes",
+      "B) The amount of water",
+      "C) The colour of the cup",
+      "D) The sunny spot"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "The dependent variable is:",
+     "choices": [
+      "A) The temperature of the water after 30 minutes",
+      "B) The colour of the cup",
+      "C) The amount of water",
+      "D) The starting time"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 7,
+     "question": "Which is a CONTROLLED variable?",
+     "choices": [
+      "A) The amount of water in each cup",
+      "B) The colour of the cup",
+      "C) The final temperature",
+      "D) Which cup gets warmest"
+     ]
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "subject": "Social Studies",
+   "timer": "15 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Exam conditions.</b> No help button, no videos, no looking things up. Use your method cards from memory and write your working on paper."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "The Berlin Conference (1884&ndash;1885) was:",
+     "choices": [
+      "A) A meeting where European countries set rules for claiming Africa",
+      "B) A meeting of African kings",
+      "C) A peace treaty after the First World War",
+      "D) A trade fair"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 2,
+     "question": "Which African country defeated Italy at Adwa in 1896 and stayed independent?",
+     "choices": [
+      "A) Nigeria",
+      "B) Kenya",
+      "C) Ghana",
+      "D) Ethiopia"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "Under &ldquo;indirect rule,&rdquo; the British in Nigeria:",
+     "choices": [
+      "A) Let Nigerians vote for the British king",
+      "B) Left Nigeria alone",
+      "C) Governed through local chiefs, some of whom they appointed",
+      "D) Ruled only through missionaries"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "In the 1929 Women&rsquo;s War, Igbo women protested against:",
+     "choices": [
+      "A) Independence",
+      "B) The Berlin Conference",
+      "C) Wrestling contests",
+      "D) Warrant chiefs and the fear of taxes on women"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "Funmilayo Ransome-Kuti led the women of Abeokuta against:",
+     "choices": [
+      "A) An unfair colonial tax on women",
+      "B) Building a school",
+      "C) The Battle of Adwa",
+      "D) Nigerian independence"
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 6,
+     "question": "In what year did Nigeria become independent?",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "subject": "Reading: <i>Things Fall Apart</i>, Chapters 6&ndash;10",
+   "timer": "20 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Exam conditions:</b> answer from memory first. You may NOT look back at the book for the multiple-choice questions."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "What big event takes up most of Chapter 6?",
+     "choices": [
+      "A) A village wrestling contest",
+      "B) A trial by the egwugwu",
+      "C) Ikemefuna&rsquo;s arrival",
+      "D) A war"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 2,
+     "question": "Why does Okonkwo strike Ikemefuna in Chapter 7?",
+     "choices": [
+      "A) He is afraid of being thought weak",
+      "B) Ikemefuna attacked him",
+      "C) Nwoye told him to",
+      "D) He did not know who it was"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "In Chapter 8, Obierika did not go with the men. This shows he:",
+     "choices": [
+      "A) Was afraid of the Oracle",
+      "B) Did not know Ikemefuna",
+      "C) Thinks for himself about right and wrong",
+      "D) Was away at war"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "In Chapter 9, why is Ekwefi so afraid for Ezinma?",
+     "choices": [
+      "A) She has lost many children and Ezinma is her only child",
+      "B) Ezinma is leaving to marry",
+      "C) Okonkwo is angry with Ezinma",
+      "D) Ezinma lost a wrestling match"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "In Chapter 10, the egwugwu are:",
+     "choices": [
+      "A) Masked spirits of the ancestors who judge disputes",
+      "B) British officers",
+      "C) Wrestlers from another village",
+      "D) Traders from the market"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "What does the egwugwu trial in Chapter 10 show about Umuofia?",
+     "choices": [
+      "A) It has its own system of law and justice",
+      "B) It has no rules at all",
+      "C) Only the British settle arguments",
+      "D) Women decide every case alone"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 7,
+     "question": "In 3 complete sentences: Joseph Conrad described Africa as a wild place without order. How does the trial in Chapter 10 answer him? Use one detail from the chapter.",
+     "lines": 5
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "subject": "Reflection and Journal",
+   "timer": "15 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>End-of-day check.</b> This is not a test and has no right answers."
+    },
+    {
+     "type": "question_scale",
+     "number": 1,
+     "question": "How stressed do I feel now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 2,
+     "question": "How hard did I try today?",
+     "low": "barely",
+     "high": "my best"
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "Which block was the hardest for me today?",
+     "choices": [
+      "A) Writing",
+      "B) Math",
+      "C) Science",
+      "D) Social Studies / Reading"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 4,
+     "question": "<b>Body signals I noticed today</b> (type any that fit, or &ldquo;none&rdquo;): blank staring, holding my breath, feeling irritated, sudden tiredness, harsh thoughts about myself. If you listed two or more: stop, stand up, drink water, and breathe in for 4, hold for 4, out for 6, five times. Then go back to the work.",
+     "lines": 2
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "What helped me focus today, and what got in the way?",
+     "lines": 3
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "One thing I did well today, and one thing I will do differently tomorrow:",
+     "lines": 3
+    },
+    {
+     "type": "question_scale",
+     "number": 7,
+     "question": "I asked for help or looked something up when I was stuck.",
+     "low": "never",
+     "high": "almost always"
+    },
+    {
+     "type": "question_mc",
+     "number": 8,
+     "question": "I would like a trusted adult to check in with me today.",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    },
+    {
+     "type": "question_mc",
+     "number": 9,
+     "question": "Sentence fragments I found AFTER finishing (reading each sentence aloud):",
+     "choices": [
+      "A) 0",
+      "B) 1",
+      "C) 2",
+      "D) 3 or more"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 10,
+     "question": "On this test, the method cards I used from memory:",
+     "choices": [
+      "A) All of them",
+      "B) Most",
+      "C) A few",
+      "D) None"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 11,
+     "question": "<b>Show your work.</b> Pick ONE math question from today. Write its part and question number, copy the steps you wrote, and say which step you checked and how. (Even a right answer counts.)",
+     "lines": 4
+    },
+    {
+     "type": "question_open",
+     "number": 12,
+     "question": "<b>Journal (5 minutes, free-write).</b> Mamie Phipps Clark said she always had an interest in children. Write about a group of people you would like to help one day, and why. Nobody grades spelling or grammar here.",
+     "lines": 12
+    }
+   ]
+  }
+ ]
+}

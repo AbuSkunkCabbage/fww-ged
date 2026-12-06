@@ -1,0 +1,600 @@
+{
+ "meta": {
+  "date_display": "Thursday, December 10, 2026",
+  "week": 36,
+  "day_name": "Week 36, Day 5 &mdash; Thursday",
+  "version": 1,
+  "done_code": "FWW-E281"
+ },
+ "cover": {
+  "woman_name": "Lucille Clifton",
+  "woman_dates": "1936&ndash;2010",
+  "woman_country": "USA (New York, Maryland)",
+  "woman_bio": "A poet whose short, clear poems celebrate Black family life, women&rsquo;s bodies and survival. She was Poet Laureate of Maryland and won the National Book Award for Poetry in 2000 for <i>Blessing the Boats</i>.",
+  "quote": "won&rsquo;t you celebrate with me / what i have shaped into / a kind of life?",
+  "quote_source": "Lucille Clifton, &ldquo;won&rsquo;t you celebrate with me,&rdquo; <i>Book of Light</i> (Copper Canyon Press, 1993)",
+  "pomodoro_overview": [
+   "Journal check-in (10 min)",
+   "P1 Writing: cut the filler (essay first, Saturday practice) (25 min)",
+   "P2 Math: the full mixed retest (Saturday warm-up) (25 min)",
+   "P3 Social Studies: women who pushed back (25 min)",
+   "P5 Reading: <i>Things Fall Apart</i>, Chapter 9 (25 min)",
+   "P6 Break &mdash; stand up and go outside (10 min) (10 min)",
+   "P8 Chess corner (about 10 min, not graded) (10 min)",
+   "P7 Reflection and Journal (15 min)"
+  ]
+ },
+ "pomodoros": [
+  {
+   "number": 0,
+   "subject": "Journal Check-in",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    },
+    {
+     "type": "rule",
+     "content": "<b>Sleep check first.</b> How many hours did you sleep last night? <b>If it was fewer than 5</b>, stop now: stand up, walk to your dad or another trusted adult in person, and tell them before you start today. A rested mind does better work. This is a rule, not a suggestion."
+    },
+    {
+     "type": "rule",
+     "content": "There are no right or wrong answers here. Tap or type one answer for each. This is information, not a grade."
+    },
+    {
+     "type": "question_scale",
+     "number": 1,
+     "question": "How stressed do I feel right now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 2,
+     "question": "How is my energy right now?",
+     "low": "very low",
+     "high": "very high"
+    },
+    {
+     "type": "question_scale",
+     "number": 3,
+     "question": "How well can I focus right now?",
+     "low": "not at all",
+     "high": "very well"
+    },
+    {
+     "type": "question_scale",
+     "number": 4,
+     "question": "Is my workspace comfortable (noise, light, heat, seat)?",
+     "low": "not at all",
+     "high": "very comfortable"
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "Hours I slept last night (a number):",
+     "lines": 1
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "Minutes I spent on a screen in the last hour (a number):",
+     "lines": 1
+    },
+    {
+     "type": "question_open",
+     "number": 7,
+     "question": "The time I actually started today (for example 8:05):",
+     "lines": 1
+    },
+    {
+     "type": "question_mc",
+     "number": 8,
+     "question": "Have I eaten and had water?",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 9,
+     "question": "<b>Honesty check.</b> This week, how many nights did you sleep 6 hours or more? What helped on those nights?",
+     "lines": 3
+    },
+    {
+     "type": "question_open",
+     "number": 10,
+     "question": "<b>Gratitude.</b> Write THREE complete sentences about things you are grateful for today. Each one needs a subject, a verb and a reason.",
+     "lines": 5
+    },
+    {
+     "type": "passage",
+     "content": "<b>Sankofa</b>: Lucille Clifton wrote about her family, her body and her history with short lines and no capital letters, and she found something to celebrate in all of it."
+    },
+    {
+     "type": "question_open",
+     "number": 11,
+     "question": "Sankofa: what is one thing from your family&rsquo;s story you would celebrate? (1 or 2 complete sentences)",
+     "lines": 3
+    }
+   ]
+  },
+  {
+   "number": 1,
+   "subject": "Writing: cut the filler (essay first, Saturday practice)",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Saturday&rsquo;s essay is 45 minutes.</b> Today you practise the two habits that cost the most points: <b>filler</b> (sentences that sound big but say nothing) and a <b>circular closing</b> (a last line that just repeats the first)."
+    },
+    {
+     "type": "passage",
+     "content": "<b>From your Saturday essay.</b> &ldquo;Chess is beneficial for everything.&rdquo; This is filler: <i>everything</i> cannot be proved, and it uses no number from the passages. A tighter sentence names ONE thing and gives evidence: &ldquo;Chess lessons helped students&rsquo; math: scores rose 12%, compared with 4% for students who did not play.&rdquo;"
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "Rewrite as a tight sentence with a reason: &ldquo;The game helps to get your brain thinking through a process of steps.&rdquo;",
+     "lines": 2,
+     "hints": [
+      "Name ONE skill chess trains, in plain words. Cut &lsquo;helps to get your brain&rsquo;."
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "Rewrite this circular closing so it adds something new (a result, a so-what, or the other side answered): &ldquo;That is why every school should teach chess.&rdquo;",
+     "lines": 3,
+     "hints": [
+      "Say what happens IF schools do it, or answer the other side in one line."
+     ]
+    },
+    {
+     "type": "passage",
+     "content": "<b>Practice prompt.</b> Lucille Clifton wrote a poem asking readers to celebrate &ldquo;what i have shaped into / a kind of life.&rdquo; Write ONE paragraph: <b>What have YOU shaped your life into so far that is worth celebrating?</b>"
+    },
+    {
+     "type": "question_open",
+     "number": 3,
+     "question": "<b>Your paragraph</b> (about 10 minutes): main idea sentence &rarr; one specific example &rarr; <b>because</b> &rarr; a closing that adds something NEW (not a repeat).",
+     "lines": 8
+    },
+    {
+     "type": "question_open",
+     "number": 4,
+     "question": "Fix the spacing: &ldquo;Her life story would have not been as real if it was narrated by another person.This is because stories can easily be changed.That is why the teller matters.&rdquo;",
+     "lines": 3
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "Add the missing comma: &ldquo;Because what she has written is easy to understand everyone gets the message.&rdquo;",
+     "lines": 2,
+     "hints": [
+      "Where does the &lsquo;because&rsquo; part end? Put the comma there."
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "subject": "Math: the full mixed retest (Saturday warm-up)",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Every method card, once.</b> Write the card&rsquo;s first step on paper before each answer: <b>re-type the years</b>, <b>order and circle the ends</b>, <b>estimate first</b>, <b>&frac12; &times;</b>, <b>whole = original</b>. Today is <b>10 December 2026</b>."
+    },
+    {
+     "type": "question_num",
+     "number": 1,
+     "question": "Lucille Clifton was born 27 June 1936. How old was she on 15 November 2000?",
+     "unit": "years",
+     "hints": [
+      "2000 &minus; 1936 = 64. Did 27 June come before 15 November? Yes."
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 2,
+     "question": "Born 10 December 2008. How old on 10 December 2026?",
+     "unit": "years",
+     "hints": [
+      "The birthday is today, so it HAS happened."
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 3,
+     "question": "Born 11 December 2001. How old on 10 December 2026?",
+     "unit": "years",
+     "hints": [
+      "2026 &minus; 2001 = 25. Is the 11th before the 10th? No, not yet."
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 4,
+     "question": "Range of 64, 29, 51, 37, 72, 45.",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 5,
+     "question": "Rainfall in four months was 3.5, 1.2, 4.8 and 2.6 cm. What is the range?",
+     "unit": "cm",
+     "hints": [
+      "Smallest 1.2, biggest 4.8. Line up the decimal points to subtract."
+     ],
+     "hvideo": {
+      "title": "Range and mid-range",
+      "url": "https://www.khanacademy.org/v/range-and-mid-range"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 6,
+     "question": "23 &divide; 8 = ?",
+     "unit": "",
+     "hints": [
+      "23 is bigger than 8: more than 1. 8 &times; 2 = 16, remainder 7, keep going."
+     ],
+     "hvideo": {
+      "title": "Dividing a decimal by a whole number",
+      "url": "https://www.khanacademy.org/math/6th-engage-ny/engage-6th-module-2/6th-module-2-topic-c/v/dividing-a-decimal-by-a-whole-number"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 7,
+     "question": "7 &divide; 4 = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 8,
+     "question": "13/20 as a percent.",
+     "unit": "%"
+    },
+    {
+     "type": "question_num",
+     "number": 9,
+     "question": "15/16 as a percent.",
+     "unit": "%",
+     "hints": [
+      "15 &divide; 16 = 0.9375, then &times; 100. Keep every decimal."
+     ],
+     "hvideo": {
+      "title": "Converting decimals to percents: 1.501",
+      "url": "https://www.khanacademy.org/v/converting-decimals-to-percents-ex-2"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 10,
+     "question": "Triangle: base 17 m, height 10 m. Area?",
+     "unit": "m&sup2;"
+    },
+    {
+     "type": "question_num",
+     "number": 11,
+     "question": "Rent falls from QAR 240 to QAR 180. Percent decrease?",
+     "unit": "%",
+     "hints": [
+      "whole = 240. change = 60. 60 &divide; 240 &times; 100."
+     ],
+     "hvideo": {
+      "title": "Finding the percent increase in pricing",
+      "url": "https://www.khanacademy.org/v/finding-the-percent-increase-in-pricing"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 12,
+     "question": "7x &minus; 11 = 3x + 13. x = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 13,
+     "question": "A garden is 25 m by 15 m. Fencing costs QAR 18 per metre. Cost to fence all the way around?",
+     "unit": "QAR",
+     "hints": [
+      "Perimeter first: 2 &times; (25 + 15). Then &times; 18."
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 14,
+     "question": "<b>Show your steps</b> for Question 3 (birthday check) and Question 4 (range): write each step on its own line.",
+     "lines": 4
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "subject": "Social Studies: women who pushed back",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "passage",
+     "content": "<b>Reading.</b> Colonial rule changed the lives of Nigerian women. In <b>1929</b>, thousands of Igbo women in south-eastern Nigeria rose up against the British-appointed warrant chiefs, fearing that women were about to be taxed. The British called it the &ldquo;Aba riots&rdquo;; Nigerians remember it as the <b>Women&rsquo;s War</b>. Many warrant chiefs resigned, and Britain changed how it ran the region. In the <b>1940s</b> the women of Abeokuta, led by Funmilayo Ransome-Kuti, protested a tax on women until it was ended. Nigeria became independent on <b>1 October 1960</b>."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "What did the women of the 1929 Women&rsquo;s War protest against?",
+     "choices": [
+      "A) Independence from Britain",
+      "B) The Berlin Conference",
+      "C) Warrant chiefs and the fear of taxes on women",
+      "D) A new railway"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 2,
+     "question": "The British called it the &ldquo;Aba riots&rdquo;; Nigerians call it the &ldquo;Women&rsquo;s War.&rdquo; Why might the names be different?",
+     "choices": [
+      "A) The events happened in different years",
+      "B) One name is in Igbo",
+      "C) Nobody knows what happened",
+      "D) Each side describes the event from its own point of view"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "What do the 1929 protest and the Abeokuta protest have in common?",
+     "choices": [
+      "A) Both were led by the British",
+      "B) Both happened after independence",
+      "C) Women organised against unfair taxes or rulers",
+      "D) Both were about wrestling"
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 4,
+     "question": "Nigeria became independent in what year?",
+     "unit": ""
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "In two complete sentences, explain how this reading connects to <i>Things Fall Apart</i>. Use <b>because</b>.",
+     "lines": 3
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "subject": "Reading: <i>Things Fall Apart</i>, Chapter 9",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Read with the book open.</b> These questions are about the chapter you read. If you have not read it yet, read it now (about 15&ndash;20 minutes) before you answer. You may look back at the book for every question."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "Did I read Chapter 9?",
+     "choices": [
+      "A) Yes, all of it",
+      "B) Part of it",
+      "C) Not yet: I am reading it now",
+      "D) I do not have the book"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "<b>Reading log.</b> In ONE sentence of your own: what happens in Chapter 9?",
+     "lines": 2
+    },
+    {
+     "type": "question_open",
+     "number": 3,
+     "question": "<b>Find and copy.</b> Find the sentence that tells how many children Ekwefi had lost before Ezinma. Copy it exactly.",
+     "lines": 2
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "In the story, an <i>ogbanje</i> is:",
+     "choices": [
+      "A) A kind of yam",
+      "B) A priestess of the Oracle",
+      "C) A child believed to die again and again and return to the same mother",
+      "D) A wrestling move"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "Why is Ekwefi so afraid when Ezinma is ill?",
+     "choices": [
+      "A) She thinks Okonkwo will blame her",
+      "B) She has already lost many children and Ezinma is her only one",
+      "C) She has never seen a fever before",
+      "D) Ezinma is leaving the village"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "Okonkwo goes out to gather leaves, grasses and bark to make medicine. What does this show?",
+     "choices": [
+      "A) He wants to be a medicine man",
+      "B) He is trying to avoid Ekwefi",
+      "C) He cares deeply for Ezinma, even though he rarely shows it",
+      "D) He does not believe she is ill"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 7,
+     "question": "<b>Paragraph</b> (about 10 minutes): main idea sentence &rarr; one detail from Chapter 9 &rarr; <b>because</b> &rarr; a closing that adds something new. <b>Question:</b> Is Okonkwo a different man with Ezinma than with Nwoye? Explain.",
+     "lines": 8
+    },
+    {
+     "type": "question_mc",
+     "number": 8,
+     "question": "Before Saturday:",
+     "choices": [
+      "A) I will read Chapter 10 before the test",
+      "B) I have already read Chapter 10",
+      "C) I do not have the book"
+     ]
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "brk": true,
+   "subject": "Break &mdash; stand up and go outside (10 min)",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Required break. This is part of the work, not time off.</b> Stand up and leave the screen for 10 minutes. Step outside or to an open window for fresh air, drink a glass of water, and move your body &mdash; stretch, walk, or shake out your arms. Do NOT skip it and do NOT cut it short. You will think more clearly after. Come back when the 10 minutes are up."
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "subject": "Chess corner (about 10 min, not graded)",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Chess corner &mdash; just for fun, not graded.</b> Nothing here counts toward your score and there is nothing you must answer. Read it, and if you enjoy it, set it up on a board or a free app such as lichess.org."
+    },
+    {
+     "type": "passage",
+     "content": "<b>The Ruy Lopez.</b> One of the oldest openings: 1. e4 e5 2. Nf3 Nc6 3. Bb5. White&rsquo;s bishop puts pressure on the knight that guards the e5 pawn. It is named after a Spanish priest who wrote about it in 1561."
+    },
+    {
+     "type": "passage",
+     "content": "<table style=\"border-collapse:collapse;margin:0 auto\"><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">8</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9820;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9821;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9819;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9818;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9821;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9822;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9820;&#xFE0E;</td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">7</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9823;&#xFE0E;</td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">6</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9822;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">5</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;outline:3px solid #1a6fd1;outline-offset:-3px;color:#000;\">&#9815;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9823;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">4</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">3</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9816;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">2</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9817;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9817;&#xFE0E;</td></tr><tr><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">1</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9814;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9816;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9815;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9813;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\">&#9812;&#xFE0E;</td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#C9A27A;color:#000;\"></td><td style=\"width:38px;height:38px;text-align:center;vertical-align:middle;font-size:28px;line-height:1;padding:0;background:#F0D9B5;color:#000;\">&#9814;&#xFE0E;</td></tr><tr><td></td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">a</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">b</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">c</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">d</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">e</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">f</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">g</td><td style=\"text-align:center;font-size:.8em;color:#555;padding:0 2px;\">h</td></tr></table><div style=\"font-size:.85em;color:#555;margin-top:4px\">After 1. e4 e5 2. Nf3 Nc6 3. Bb5 (the Ruy Lopez).</div>"
+    },
+    {
+     "type": "passage",
+     "content": "<b>Just for fun</b> &mdash; no chess on Saturday&rsquo;s test."
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "subject": "Reflection and Journal",
+   "timer": "15 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>End-of-day check.</b> This is not a test and has no right answers."
+    },
+    {
+     "type": "question_scale",
+     "number": 1,
+     "question": "How stressed do I feel now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 2,
+     "question": "How hard did I try today?",
+     "low": "barely",
+     "high": "my best"
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "Which block was the hardest for me today?",
+     "choices": [
+      "A) Writing",
+      "B) Math",
+      "C) Science",
+      "D) Social Studies / Reading"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 4,
+     "question": "<b>Body signals I noticed today</b> (type any that fit, or &ldquo;none&rdquo;): blank staring, holding my breath, feeling irritated, sudden tiredness, harsh thoughts about myself. If you listed two or more: stop, stand up, drink water, and breathe in for 4, hold for 4, out for 6, five times. Then go back to the work.",
+     "lines": 2
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "What helped me focus today, and what got in the way?",
+     "lines": 3
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "One thing I did well today, and one thing I will do differently tomorrow:",
+     "lines": 3
+    },
+    {
+     "type": "question_scale",
+     "number": 7,
+     "question": "I asked for help or looked something up when I was stuck.",
+     "low": "never",
+     "high": "almost always"
+    },
+    {
+     "type": "question_mc",
+     "number": 8,
+     "question": "I would like a trusted adult to check in with me today.",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    },
+    {
+     "type": "question_mc",
+     "number": 9,
+     "question": "Sentence fragments I found AFTER finishing (reading each sentence aloud):",
+     "choices": [
+      "A) 0",
+      "B) 1",
+      "C) 2",
+      "D) 3 or more"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 10,
+     "question": "In my writing today, I found and cut filler sentences:",
+     "choices": [
+      "A) Every time",
+      "B) Most times",
+      "C) A few times",
+      "D) Not at all"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 11,
+     "question": "<b>Show your work.</b> Pick ONE math question from today. Write its part and question number, copy the steps you wrote, and say which step you checked and how. (Even a right answer counts.)",
+     "lines": 4
+    },
+    {
+     "type": "question_open",
+     "number": 12,
+     "question": "<b>Journal (5 minutes, free-write).</b> Lucille Clifton asked readers to celebrate the life she had shaped. Write a short list, or a few lines of your own poem, about what you are shaping. Nobody grades spelling or grammar here.",
+     "lines": 12
+    }
+   ]
+  }
+ ]
+}

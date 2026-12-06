@@ -1,0 +1,638 @@
+{
+ "meta": {
+  "date_display": "Wednesday, December 9, 2026",
+  "week": 36,
+  "day_name": "Week 36, Day 4 &mdash; Wednesday",
+  "version": 1,
+  "done_code": "FWW-1C24"
+ },
+ "cover": {
+  "woman_name": "Funmilayo Ransome-Kuti",
+  "woman_dates": "1900&ndash;1978",
+  "woman_country": "Nigeria (Abeokuta)",
+  "woman_bio": "A teacher who led the Abeokuta Women&rsquo;s Union. In the late 1940s she organised thousands of market women against an unfair colonial tax on women; the tax on women was ended and women gained seats on the local council. She went on to campaign for women&rsquo;s right to vote across Nigeria.",
+  "quote": "We had equality till Britain came.",
+  "quote_source": "Funmilayo Ransome-Kuti, article in the <i>Daily Worker</i> (London), as quoted by Al Jazeera, 1 October 2020",
+  "pomodoro_overview": [
+   "Journal check-in (10 min)",
+   "P1 Writing: no taxation without a voice (essay first) (25 min)",
+   "P2 Math: keep every decimal, estimate before you divide (25 min)",
+   "P3 Social Studies: the Scramble for Africa (25 min)",
+   "P5 Reading: <i>Things Fall Apart</i>, Chapter 8 (25 min)",
+   "P6 Break &mdash; stand up and go outside (10 min) (10 min)",
+   "P8 Chess corner (about 10 min, not graded) (10 min)",
+   "P7 Reflection and Journal (15 min)"
+  ]
+ },
+ "pomodoros": [
+  {
+   "number": 0,
+   "subject": "Journal Check-in",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    },
+    {
+     "type": "rule",
+     "content": "<b>Sleep check first.</b> How many hours did you sleep last night? <b>If it was fewer than 5</b>, stop now: stand up, walk to your dad or another trusted adult in person, and tell them before you start today. A rested mind does better work. This is a rule, not a suggestion."
+    },
+    {
+     "type": "rule",
+     "content": "There are no right or wrong answers here. Tap or type one answer for each. This is information, not a grade."
+    },
+    {
+     "type": "question_scale",
+     "number": 1,
+     "question": "How stressed do I feel right now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 2,
+     "question": "How is my energy right now?",
+     "low": "very low",
+     "high": "very high"
+    },
+    {
+     "type": "question_scale",
+     "number": 3,
+     "question": "How well can I focus right now?",
+     "low": "not at all",
+     "high": "very well"
+    },
+    {
+     "type": "question_scale",
+     "number": 4,
+     "question": "Is my workspace comfortable (noise, light, heat, seat)?",
+     "low": "not at all",
+     "high": "very comfortable"
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "Hours I slept last night (a number):",
+     "lines": 1
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "Minutes I spent on a screen in the last hour (a number):",
+     "lines": 1
+    },
+    {
+     "type": "question_open",
+     "number": 7,
+     "question": "The time I actually started today (for example 8:05):",
+     "lines": 1
+    },
+    {
+     "type": "question_mc",
+     "number": 8,
+     "question": "Have I eaten and had water?",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 9,
+     "question": "<b>Honesty check.</b> How did yesterday&rsquo;s reading (Chapter 7) sit with you? Did you talk to anyone about it?",
+     "lines": 3
+    },
+    {
+     "type": "question_open",
+     "number": 10,
+     "question": "<b>Gratitude.</b> Write THREE complete sentences about things you are grateful for today. Each one needs a subject, a verb and a reason.",
+     "lines": 5
+    },
+    {
+     "type": "passage",
+     "content": "<b>Sankofa</b>: before colonial rule, Yoruba market women traded, owned property and had their own leaders. Funmilayo Ransome-Kuti went back to that memory to fight for women&rsquo;s rights."
+    },
+    {
+     "type": "question_open",
+     "number": 11,
+     "question": "Sankofa: what is one strength the women in your family have passed down? (1 or 2 complete sentences)",
+     "lines": 3
+    }
+   ]
+  },
+  {
+   "number": 1,
+   "subject": "Writing: no taxation without a voice (essay first)",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Read every sentence ALOUD.</b> Main idea sentence &rarr; evidence &rarr; <b>because</b> &rarr; &ldquo;That is why&rdquo;."
+    },
+    {
+     "type": "passage",
+     "content": "<b>Funmilayo Ransome-Kuti</b> led the women of Abeokuta, Nigeria, against a colonial tax on women in the 1940s. Market women had to pay it, but they had no say in how they were governed. After years of protests the tax on women was ended and women won seats on the local council. She wrote: <i>&ldquo;We had equality till Britain came.&rdquo;</i>"
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "<b>Main idea sentence.</b> Answer: <b>Is it fair to make people pay a tax if they have no say in the government?</b>",
+     "lines": 2,
+     "hints": [
+      "Start with: &ldquo;It is (fair / not fair) to tax people who have no say because ____.&rdquo;"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "<b>Your paragraph</b> (about 12 minutes): main idea sentence &rarr; evidence (the Abeokuta women, or another example) &rarr; <b>because</b> &rarr; &ldquo;That is why&rdquo;.",
+     "lines": 8
+    },
+    {
+     "type": "rule",
+     "content": "<b>Your own sentences, fixed.</b> No space BEFORE a comma or full stop; ONE space AFTER. A sentence that starts with <b>Which</b> usually needs to be joined to the sentence before it."
+    },
+    {
+     "type": "question_open",
+     "number": 3,
+     "question": "Fix the spacing and the capital: &ldquo;I want to learn more about statistics , calculus, and about number prediction.Also  Learning more about language is what i want to do.&rdquo;",
+     "lines": 3,
+     "hints": [
+      "Look at each comma and full stop: is there a space BEFORE it? Is there exactly ONE space after?"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 4,
+     "question": "Fix the spacing: &ldquo;Igbo people might have felt outraged,disoriented, and defensive.&rdquo;",
+     "lines": 2
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "Fragment: &ldquo;She writes that everyone &lsquo;pants for deliverance&rsquo;. Which means we are all waiting on freedom to come.&rdquo; Join them into one correct sentence.",
+     "lines": 3,
+     "hints": [
+      "Change the full stop before &lsquo;Which&rsquo; to a comma, and make &lsquo;Which&rsquo; lower case."
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "subject": "Math: keep every decimal, estimate before you divide",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Method card: FRACTION &rarr; PERCENT.</b><br>1. <b>Estimate</b>: is the fraction more or less than &frac12;? (11/16 is a bit more than &frac12;, so the answer is a bit more than 50%.)<br>2. Divide top &divide; bottom and <b>keep going until it stops</b>.<br>3. &times; 100 (move the decimal point TWO places right).<br>4. <b>Check against the estimate.</b>"
+    },
+    {
+     "type": "passage",
+     "content": "<b>Last week:</b> 11/16 was typed as 78.7%. Watch: 11 &divide; 16 = 0.6875. &times; 100 = <b>68.75%</b>. Estimate check: a bit more than &frac12; &rarr; a bit more than 50%. 68.75% fits. Keep all FOUR decimal places from the division."
+    },
+    {
+     "type": "question_num",
+     "number": 1,
+     "question": "11/16 as a percent.",
+     "unit": "%",
+     "hints": [
+      "11 &divide; 16 = 0.6875. Move the point two places: 68.75."
+     ],
+     "hvideo": {
+      "title": "Converting decimals to percents: 1.501",
+      "url": "https://www.khanacademy.org/v/converting-decimals-to-percents-ex-2"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 2,
+     "question": "5/16 as a percent.",
+     "unit": "%",
+     "hints": [
+      "5 &divide; 16 = 0.3125, then &times; 100."
+     ],
+     "hvideo": {
+      "title": "Converting decimals to percents: 1.501",
+      "url": "https://www.khanacademy.org/v/converting-decimals-to-percents-ex-2"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 3,
+     "question": "7/40 as a percent.",
+     "unit": "%",
+     "hints": [
+      "7 &divide; 40 = 0.175, then &times; 100."
+     ],
+     "hvideo": {
+      "title": "Converting decimals to percents: 1.501",
+      "url": "https://www.khanacademy.org/v/converting-decimals-to-percents-ex-2"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 4,
+     "question": "9/25 as a percent.",
+     "unit": "%"
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "Before dividing, estimate 5/16 as a percent. It must be:",
+     "choices": [
+      "A) More than 50%",
+      "B) Exactly 50%",
+      "C) Less than 50%, because 5 is less than half of 16",
+      "D) More than 100%"
+     ]
+    },
+    {
+     "type": "rule",
+     "content": "<b>Division: estimate, divide, check.</b> Bigger &divide; smaller &rarr; more than 1. Smaller &divide; bigger &rarr; less than 1. Check: answer &times; outside number = inside number."
+    },
+    {
+     "type": "question_num",
+     "number": 6,
+     "question": "11 &divide; 8 = ?",
+     "unit": "",
+     "hints": [
+      "11 is bigger than 8: more than 1. 8 &times; 1 = 8, remainder 3. Keep going: 30 &divide; 8."
+     ],
+     "hvideo": {
+      "title": "Dividing a decimal by a whole number",
+      "url": "https://www.khanacademy.org/math/6th-engage-ny/engage-6th-module-2/6th-module-2-topic-c/v/dividing-a-decimal-by-a-whole-number"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 7,
+     "question": "6 &divide; 16 = ?",
+     "unit": "",
+     "hints": [
+      "6 is smaller than 16: less than 1. Divide 6.000 by 16."
+     ],
+     "hvideo": {
+      "title": "Dividing a decimal by a whole number",
+      "url": "https://www.khanacademy.org/math/6th-engage-ny/engage-6th-module-2/6th-module-2-topic-c/v/dividing-a-decimal-by-a-whole-number"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 8,
+     "question": "45 &divide; 4 = ?",
+     "unit": ""
+    },
+    {
+     "type": "rule",
+     "content": "<b>Mixed retest (Fix-It).</b> Today is <b>9 December 2026</b>."
+    },
+    {
+     "type": "question_num",
+     "number": 9,
+     "question": "Funmilayo Ransome-Kuti was born on 25 October 1900. How old was she on 9 December 1946?",
+     "unit": "years",
+     "hints": [
+      "1946 &minus; 1900 = 46. Did 25 October come before 9 December? Yes. Keep 46."
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 10,
+     "question": "Born 30 December 2006. How old on 9 December 2026?",
+     "unit": "years",
+     "hints": [
+      "2026 &minus; 2006 = 20. Has 30 December come yet? No."
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 11,
+     "question": "Range of 18, 41, 9, 33, 27.",
+     "unit": "",
+     "hints": [
+      "In order: 9, 18, 27, 33, 41. Circle the ends."
+     ],
+     "hvideo": {
+      "title": "Range and mid-range",
+      "url": "https://www.khanacademy.org/v/range-and-mid-range"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 12,
+     "question": "Triangle: base 13 m, height 6 m. Area?",
+     "unit": "m&sup2;"
+    },
+    {
+     "type": "question_num",
+     "number": 13,
+     "question": "A price rises from 60 to 75. Percent increase?",
+     "unit": "%"
+    },
+    {
+     "type": "question_num",
+     "number": 14,
+     "question": "5(x &minus; 2) = 30. x = ?",
+     "unit": "",
+     "hints": [
+      "Divide both sides by 5 first: x &minus; 2 = 6."
+     ]
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "subject": "Social Studies: the Scramble for Africa",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "passage",
+     "content": "<b>Reading.</b> In 1884&ndash;1885, European governments met at the <b>Berlin Conference</b>, hosted by Germany&rsquo;s chancellor Otto von Bismarck, to set rules for claiming land in Africa. <b>No African ruler was invited.</b> Over the next thirty years Europeans drew borders on maps, often cutting across peoples and kingdoms. By 1914 almost all of Africa was under European control; only <b>Ethiopia</b> (which defeated Italy at the Battle of Adwa in 1896) and <b>Liberia</b> stayed independent. Britain ruled what became Nigeria and in <b>1914</b> joined its northern and southern parts into one colony. Britain often used <b>indirect rule</b>: it governed through local chiefs, and where there were no kings, as among the Igbo, it appointed &ldquo;warrant chiefs.&rdquo;"
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "What was the purpose of the Berlin Conference?",
+     "choices": [
+      "A) To end the slave trade in Africa",
+      "B) To set rules for how European countries could claim African land",
+      "C) To give African kingdoms a vote in Europe",
+      "D) To plan a railway across Europe"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 2,
+     "question": "Who was NOT at the table in Berlin?",
+     "choices": [
+      "A) German officials",
+      "B) African rulers",
+      "C) British officials",
+      "D) French officials"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "Why did Ethiopia stay independent?",
+     "choices": [
+      "A) Europe agreed to leave it alone in Berlin",
+      "B) It had no valuable land",
+      "C) It was ruled by Britain",
+      "D) It defeated an Italian army at Adwa in 1896"
+     ],
+     "hints": [
+      "Look for the battle in the reading."
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "&ldquo;Indirect rule&rdquo; means the British:",
+     "choices": [
+      "A) Let Nigerians govern with no British officials",
+      "B) Governed through local chiefs, some of whom they appointed",
+      "C) Ruled only from London by letter",
+      "D) Moved British farmers onto every farm"
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 5,
+     "question": "In what year were northern and southern Nigeria joined into one colony?",
+     "unit": ""
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "Umuofia has no king; decisions are made by the elders and the assembly. Why might British &ldquo;warrant chiefs&rdquo; have caused problems in a place like that? Two complete sentences, one with <b>because</b>.",
+     "lines": 3
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "subject": "Reading: <i>Things Fall Apart</i>, Chapter 8",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Read with the book open.</b> These questions are about the chapter you read. If you have not read it yet, read it now (about 15&ndash;20 minutes) before you answer. You may look back at the book for every question."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "Did I read Chapter 8?",
+     "choices": [
+      "A) Yes, all of it",
+      "B) Part of it",
+      "C) Not yet: I am reading it now",
+      "D) I do not have the book"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "<b>Reading log.</b> In ONE sentence of your own: what happens in Chapter 8?",
+     "lines": 2
+    },
+    {
+     "type": "question_open",
+     "number": 3,
+     "question": "<b>Find and copy.</b> Find the sentence where Obierika gives his reason for NOT going with the men who killed Ikemefuna. Copy it exactly.",
+     "lines": 2
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "How does Okonkwo act in the days after Ikemefuna&rsquo;s death?",
+     "choices": [
+      "A) He holds a feast",
+      "B) He leaves Umuofia",
+      "C) He hardly eats or sleeps",
+      "D) He becomes a priest"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "Obierika did not go with the men. What does this show about him?",
+     "choices": [
+      "A) He thinks for himself, even when it is unpopular",
+      "B) He was too ill to walk",
+      "C) He did not know Ikemefuna",
+      "D) He is afraid of Okonkwo"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "The men settle a bride-price for Obierika&rsquo;s daughter by passing bundles of sticks back and forth. This scene shows that Umuofia:",
+     "choices": [
+      "A) Has no rules about marriage",
+      "B) Uses money from Europe",
+      "C) Lets the bride decide alone",
+      "D) Has careful customs for making agreements"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 7,
+     "question": "<b>Paragraph</b> (about 10 minutes): main idea sentence &rarr; one detail from Chapter 8 &rarr; <b>because</b> &rarr; &ldquo;That is why&rdquo;. <b>Question:</b> Compare Okonkwo and Obierika. Who is stronger, and what kind of strength?",
+     "lines": 8
+    },
+    {
+     "type": "question_mc",
+     "number": 8,
+     "question": "Book check for tomorrow:",
+     "choices": [
+      "A) I will read Chapter 9 before Thursday&rsquo;s session",
+      "B) I have already read Chapter 9",
+      "C) I do not have the book"
+     ]
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "brk": true,
+   "subject": "Break &mdash; stand up and go outside (10 min)",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Required break. This is part of the work, not time off.</b> Stand up and leave the screen for 10 minutes. Step outside or to an open window for fresh air, drink a glass of water, and move your body &mdash; stretch, walk, or shake out your arms. Do NOT skip it and do NOT cut it short. You will think more clearly after. Come back when the 10 minutes are up."
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "subject": "Chess corner (about 10 min, not graded)",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Chess corner &mdash; just for fun, not graded.</b> Nothing here counts toward your score and there is nothing you must answer. Read it, and if you enjoy it, set it up on a board or a free app such as lichess.org."
+    },
+    {
+     "type": "passage",
+     "content": "<b>A Ugandan chess story.</b> Remember Phiona Mutesi from Week 35? She learned chess in a programme in Katwe, Kampala, and went on to play for Uganda at the Chess Olympiad. Chess is played all over Africa, and many cities have clubs for young players."
+    },
+    {
+     "type": "passage",
+     "content": "<b>Try this if you like:</b> on lichess.org, open &ldquo;Learn&rdquo; and do the first lesson on the bishop. No score, no pressure."
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "subject": "Reflection and Journal",
+   "timer": "15 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>End-of-day check.</b> This is not a test and has no right answers."
+    },
+    {
+     "type": "question_scale",
+     "number": 1,
+     "question": "How stressed do I feel now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 2,
+     "question": "How hard did I try today?",
+     "low": "barely",
+     "high": "my best"
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "Which block was the hardest for me today?",
+     "choices": [
+      "A) Writing",
+      "B) Math",
+      "C) Science",
+      "D) Social Studies / Reading"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 4,
+     "question": "<b>Body signals I noticed today</b> (type any that fit, or &ldquo;none&rdquo;): blank staring, holding my breath, feeling irritated, sudden tiredness, harsh thoughts about myself. If you listed two or more: stop, stand up, drink water, and breathe in for 4, hold for 4, out for 6, five times. Then go back to the work.",
+     "lines": 2
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "What helped me focus today, and what got in the way?",
+     "lines": 3
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "One thing I did well today, and one thing I will do differently tomorrow:",
+     "lines": 3
+    },
+    {
+     "type": "question_scale",
+     "number": 7,
+     "question": "I asked for help or looked something up when I was stuck.",
+     "low": "never",
+     "high": "almost always"
+    },
+    {
+     "type": "question_mc",
+     "number": 8,
+     "question": "I would like a trusted adult to check in with me today.",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    },
+    {
+     "type": "question_mc",
+     "number": 9,
+     "question": "Sentence fragments I found AFTER finishing (reading each sentence aloud):",
+     "choices": [
+      "A) 0",
+      "B) 1",
+      "C) 2",
+      "D) 3 or more"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 10,
+     "question": "On the fraction-to-percent questions, I estimated first and checked my answer against it:",
+     "choices": [
+      "A) Every time",
+      "B) Most times",
+      "C) A few times",
+      "D) Not at all"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 11,
+     "question": "<b>Show your work.</b> Pick ONE math question from today. Write its part and question number, copy the steps you wrote, and say which step you checked and how. (Even a right answer counts.)",
+     "lines": 4
+    },
+    {
+     "type": "question_open",
+     "number": 12,
+     "question": "<b>Journal (5 minutes, free-write).</b> Funmilayo Ransome-Kuti stood up to a government for the women of her town. Write about something you think is unfair, and one small thing you could do about it. Nobody grades spelling or grammar here.",
+     "lines": 12
+    }
+   ]
+  }
+ ]
+}
