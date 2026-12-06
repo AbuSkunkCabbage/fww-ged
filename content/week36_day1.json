@@ -187,6 +187,13 @@
    "timer": "25 min",
    "content": [
     {
+     "type": "video",
+     "title": "Range and mid-range",
+     "min": "2:03",
+     "url": "https://www.khanacademy.org/v/range-and-mid-range",
+     "when": "Watch before you start"
+    },
+    {
      "type": "rule",
      "content": "<b>Method card: RANGE.</b><br>1. Write the numbers <b>in order</b>, smallest to biggest.<br>2. <b>Circle the two ends</b> &mdash; the smallest and the biggest.<br>3. Range = <b>biggest &minus; smallest</b>.<br><b>Trap:</b> do NOT subtract the second-smallest. Only the two ends matter."
     },
