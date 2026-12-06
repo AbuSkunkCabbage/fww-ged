@@ -185,6 +185,13 @@
    "timer": "25 min",
    "content": [
     {
+     "type": "video",
+     "title": "Mean, median, & mode example",
+     "min": "3:55",
+     "url": "https://www.khanacademy.org/v/mean-median-and-mode",
+     "when": "Watch before you start: mean and median are on Saturday&rsquo;s test (Khan Academy, about 4 min)"
+    },
+    {
      "type": "rule",
      "content": "<b>Every method card, once.</b> Write the card&rsquo;s first step on paper before each answer: <b>re-type the years</b>, <b>order and circle the ends</b>, <b>estimate first</b>, <b>&frac12; &times;</b>, <b>whole = original</b>. Today is <b>10 December 2026</b>."
     },

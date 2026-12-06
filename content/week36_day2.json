@@ -256,6 +256,13 @@
      }
     },
     {
+     "type": "video",
+     "title": "Dividing a decimal by a whole number",
+     "min": "2:06",
+     "url": "https://www.khanacademy.org/math/6th-engage-ny/engage-6th-module-2/6th-module-2-topic-c/v/dividing-a-decimal-by-a-whole-number",
+     "when": "Watch before the mixed retest (Khan Academy, about 2 min)"
+    },
+    {
      "type": "rule",
      "content": "<b>Mixed retest (Fix-It).</b> Same methods, new numbers. Estimate first, then check."
     },

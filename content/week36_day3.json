@@ -185,6 +185,13 @@
    "timer": "25 min",
    "content": [
     {
+     "type": "video",
+     "title": "Range and mid-range",
+     "min": "2:03",
+     "url": "https://www.khanacademy.org/v/range-and-mid-range",
+     "when": "Watch before you start"
+    },
+    {
      "type": "rule",
      "content": "<b>Method card: RANGE.</b> 1. Write the numbers <b>in order</b>. 2. <b>Circle both ends</b>. 3. Biggest &minus; smallest.<br><b>New today: range hides inside word problems.</b> &ldquo;How much did it vary?&rdquo;, &ldquo;the difference between the highest and lowest&rdquo;, &ldquo;the spread&rdquo; all mean RANGE."
     },

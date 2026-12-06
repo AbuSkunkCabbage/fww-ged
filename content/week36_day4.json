@@ -185,6 +185,13 @@
    "timer": "25 min",
    "content": [
     {
+     "type": "video",
+     "title": "Converting decimals to percents: 1.501",
+     "min": "1:48",
+     "url": "https://www.khanacademy.org/v/converting-decimals-to-percents-ex-2",
+     "when": "Watch before you start"
+    },
+    {
      "type": "rule",
      "content": "<b>Method card: FRACTION &rarr; PERCENT.</b><br>1. <b>Estimate</b>: is the fraction more or less than &frac12;? (11/16 is a bit more than &frac12;, so the answer is a bit more than 50%.)<br>2. Divide top &divide; bottom and <b>keep going until it stops</b>.<br>3. &times; 100 (move the decimal point TWO places right).<br>4. <b>Check against the estimate.</b>"
     },
