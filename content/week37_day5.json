@@ -1,0 +1,548 @@
+{
+ "meta": {
+  "date_display": "Thursday, December 17, 2026",
+  "week": 37,
+  "day_name": "Week 37, Day 5 &mdash; Thursday",
+  "version": 1,
+  "done_code": "FWW-42E6"
+ },
+ "cover": {
+  "woman_name": "Dorothy Height",
+  "woman_dates": "1912&ndash;2010",
+  "woman_country": "USA (Virginia, Pennsylvania, New York)",
+  "woman_bio": "A civil-rights and women&rsquo;s-rights leader who led the National Council of Negro Women for about 40 years. She was on the platform at the 1963 March on Washington and received the Presidential Medal of Freedom in 1994.",
+  "quote": "Greatness is not measured by what a man or woman accomplishes, but by the opposition he or she has overcome to reach his goals.",
+  "quote_source": "Dorothy Height (widely quoted; <i>Black Enterprise</i>, 2010)",
+  "pomodoro_overview": [
+   "Journal check-in (10 min)",
+   "P1 Writing: outline first, then the essay (35 min)",
+   "P2 Math: bar graphs + this week&rsquo;s review (30 min)",
+   "P3 Break &mdash; stand up and go outside (10 min) (10 min)",
+   "P4 Social Studies: supply, demand and choices (25 min)",
+   "P5 Reading: <i>Things Fall Apart</i> Ch 14&ndash;15 + <i>Song of Solomon</i> (30 min)",
+   "P8 Emotional Intelligence: empathy and asking for help (10 min)",
+   "P9 End-of-day reflection (2 required questions) (10 min)"
+  ]
+ },
+ "pomodoros": [
+  {
+   "number": 0,
+   "subject": "Starting reflection and check-in",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    },
+    {
+     "type": "rule",
+     "content": "<b>Sleep check first.</b> How many hours did you sleep last night? <b>If it was fewer than 5</b>, stop now: stand up, walk to your dad or another trusted adult in person, and tell them before you start today. A rested mind does better work. This is a rule, not a suggestion."
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "<b>Starting reflection.</b> What do I want to get done today, and how am I feeling as I start? (at least 5 words)",
+     "lines": 2,
+     "req": 5
+    },
+    {
+     "type": "question_scale",
+     "number": 2,
+     "question": "How stressed do I feel right now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 3,
+     "question": "How is my energy right now?",
+     "low": "very low",
+     "high": "very high"
+    },
+    {
+     "type": "question_scale",
+     "number": 4,
+     "question": "How well can I focus right now?",
+     "low": "not at all",
+     "high": "very well"
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "Hours I slept last night (a number):",
+     "lines": 1,
+     "req": 1
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "Have I eaten and had water?",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 7,
+     "question": "<b>Describe my stress.</b> Look at the number you tapped. In 2 sentences: WHAT exactly is causing it today (a task, a subject, a person, a worry, tiredness, something at home) and WHERE do I feel it in my body? If my stress is 1 or 2, what is keeping it low?",
+     "lines": 3,
+     "req": 15
+    },
+    {
+     "type": "question_open",
+     "number": 8,
+     "question": "<b>Honesty check.</b> This week, which subject did you put the MOST effort into, and which the least? Why?",
+     "lines": 3,
+     "req": 8
+    },
+    {
+     "type": "question_open",
+     "number": 9,
+     "question": "<b>Gratitude.</b> THREE complete sentences, each with a reason (&ldquo;I am grateful for ___ because ___&rdquo;).",
+     "lines": 4,
+     "req": 18
+    },
+    {
+     "type": "passage",
+     "content": "<b>Sankofa</b>: Dorothy Height worked for women and families for more than 60 years and was on the platform at the 1963 March on Washington."
+    },
+    {
+     "type": "question_open",
+     "number": 10,
+     "question": "Sankofa: who in your family or community works hard for other people, and what do they do? (1 or 2 complete sentences)",
+     "lines": 3,
+     "req": 8
+    }
+   ]
+  },
+  {
+   "number": 1,
+   "subject": "Writing: outline first, then the essay",
+   "timer": "35 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Outline first, then write.</b> Step 1: your <b>main idea sentence</b> (it picks a side or answers the question). Step 2: an <b>outline</b> &mdash; ONE sentence for each paragraph: (1) introduction with your main idea, (2) body 1: your first reason with an example, (3) body 2: your second reason with an example, (4) closing: the so-what (a result, a lesson, or the other side answered). Step 3: turn each outline sentence into a paragraph of 3&ndash;5 sentences. Read every sentence aloud."
+    },
+    {
+     "type": "passage",
+     "content": "<div class=\"mq\">&ldquo;The air is the only place free from prejudice.&rdquo;<br><small>&mdash; Bessie Coleman, to a reporter (Smithsonian)</small></div>"
+    },
+    {
+     "type": "passage",
+     "content": "<b>Extended-response practice (35 minutes). Practice passages (invented; the numbers are NOT from real studies).</b> Should phones be banned during the school day?<br><br><b>Passage A.</b> After one school collected phones each morning, teachers reported that 64% of students finished their classwork on time, up from 48% the year before. Students also said lunch breaks felt more social.<br><br><b>Passage B.</b> Parents at another school said 70% of them want to reach their children during the day in case of an emergency. Some teachers use phones for quick quizzes, and the school says buying class tablets instead would cost QAR 180,000.<br><br>Pick a side. Use at least ONE number from EACH passage and answer the other side once."
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "<b>Step 1 &mdash; main idea sentence.</b>",
+     "lines": 2,
+     "req": 8
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "<b>Step 2 &mdash; outline.</b> Write FOUR sentences, one per line: intro, body 1, body 2, closing.",
+     "lines": 6,
+     "req": 35
+    },
+    {
+     "type": "question_open",
+     "number": 3,
+     "question": "<b>Step 3 &mdash; the essay.</b> Turn each outline sentence into a paragraph.",
+     "lines": 14,
+     "req": 150
+    },
+    {
+     "type": "question_open",
+     "number": 4,
+     "question": "Fragment from your own work &mdash; fix it: &ldquo;Allowing students to go to school more ready to learn.&rdquo;",
+     "lines": 2,
+     "req": 4
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "subject": "Math: bar graphs + this week&rsquo;s review",
+   "timer": "30 min",
+   "content": [
+    {
+     "type": "passage",
+     "content": "<div class=\"mq\">&ldquo;I have learned that success is to be measured not so much by the position that one has reached in life as by the obstacles which he has overcome while trying to succeed.&rdquo;<br><small>&mdash; Booker T. Washington, <i>Up from Slavery</i>, 1901</small></div>"
+    },
+    {
+     "type": "rule",
+     "content": "<b>Method card: READING A BAR GRAPH.</b> 1. Read the title and the unit first. 2. Find each bar&rsquo;s value. 3. Then do the math the question asks: difference (subtract), total (add), mean (total &divide; count), percent of total (part &divide; total &times; 100)."
+    },
+    {
+     "type": "passage",
+     "content": "<b>Books read this term by five students</b><table style=\"width:100%;border-collapse:collapse;margin-top:6px\"><tr><td style=\"padding:3px 8px;white-space:nowrap\">Amina</td><td style=\"width:100%;padding:3px 0\"><div style=\"background:#8a6d3b;height:18px;width:72%\"></div></td><td style=\"padding:3px 8px\">12</td></tr><tr><td style=\"padding:3px 8px;white-space:nowrap\">Bilal</td><td style=\"width:100%;padding:3px 0\"><div style=\"background:#8a6d3b;height:18px;width:42%\"></div></td><td style=\"padding:3px 8px\">7</td></tr><tr><td style=\"padding:3px 8px;white-space:nowrap\">Chidi</td><td style=\"width:100%;padding:3px 0\"><div style=\"background:#8a6d3b;height:18px;width:90%\"></div></td><td style=\"padding:3px 8px\">15</td></tr><tr><td style=\"padding:3px 8px;white-space:nowrap\">Dana</td><td style=\"width:100%;padding:3px 0\"><div style=\"background:#8a6d3b;height:18px;width:54%\"></div></td><td style=\"padding:3px 8px\">9</td></tr><tr><td style=\"padding:3px 8px;white-space:nowrap\">Eman</td><td style=\"width:100%;padding:3px 0\"><div style=\"background:#8a6d3b;height:18px;width:42%\"></div></td><td style=\"padding:3px 8px\">7</td></tr></table><div style=\"font-size:.85em;color:#555\">Unit: books. Practice data, invented for this exercise.</div>"
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "Who read the MOST books?",
+     "choices": [
+      "A) Amina",
+      "B) Dana",
+      "C) Chidi",
+      "D) Eman"
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 2,
+     "question": "How many more books did Chidi read than Bilal?",
+     "unit": "books",
+     "hints": [
+      "Chidi 15, Bilal 7. Subtract."
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 3,
+     "question": "How many books did the five students read in total?",
+     "unit": "books"
+    },
+    {
+     "type": "question_num",
+     "number": 4,
+     "question": "What is the mean number of books per student?",
+     "unit": "books",
+     "hints": [
+      "Total &divide; 5 students."
+     ],
+     "hvideo": {
+      "title": "Mean, median, & mode example",
+      "url": "https://www.khanacademy.org/v/mean-median-and-mode"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 5,
+     "question": "What percent of all the books did Chidi read?",
+     "unit": "%",
+     "hints": [
+      "Chidi &divide; total, then &times; 100."
+     ],
+     "hvideo": {
+      "title": "Converting decimals to percents: 1.501",
+      "url": "https://www.khanacademy.org/v/converting-decimals-to-percents-ex-2"
+     }
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "The ratio of Dana&rsquo;s books to Amina&rsquo;s books, in simplest form, is:",
+     "choices": [
+      "A) 3:4",
+      "B) 9:12",
+      "C) 4:3",
+      "D) 3:5"
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 7,
+     "question": "What is the median number of books?",
+     "unit": "books",
+     "hints": [
+      "Put in order: 7, 7, 9, 12, 15. The middle one."
+     ],
+     "hvideo": {
+      "title": "Mean, median, & mode example",
+      "url": "https://www.khanacademy.org/v/mean-median-and-mode"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 8,
+     "question": "What is the range?",
+     "unit": "books",
+     "hints": [
+      "Biggest minus smallest."
+     ],
+     "hvideo": {
+      "title": "Range and mid-range",
+      "url": "https://www.khanacademy.org/v/range-and-mid-range"
+     }
+    },
+    {
+     "type": "rule",
+     "content": "<b>Review of this week.</b>"
+    },
+    {
+     "type": "question_num",
+     "number": 9,
+     "question": "Solve: x/20 = 9/12. x = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_mc",
+     "number": 10,
+     "question": "Simplify: 8y &minus; 3 + 2y + 10",
+     "choices": [
+      "A) 10y + 7",
+      "B) 10y &minus; 13",
+      "C) 6y + 7",
+      "D) 17y"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 11,
+     "question": "Solve: &minus;4x &le; 20",
+     "choices": [
+      "A) x &le; &minus;5",
+      "B) x &ge; 5",
+      "C) x &ge; &minus;5",
+      "D) x &le; 5"
+     ]
+    },
+    {
+     "type": "rule",
+     "content": "<b>Daily retest</b> (the three mistakes from last week)."
+    },
+    {
+     "type": "question_num",
+     "number": 12,
+     "question": "Born 30 November 2002. How old on 17 December 2026? (Write &ldquo;birthday: yes/no&rdquo; in your working first.)",
+     "unit": "years",
+     "hints": [
+      "2026 &minus; 2002 = 24. Birthday 30 November: has it happened by 17 December? Yes."
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 13,
+     "question": "2 &divide; 5 = ? (Small number on top &rarr; the answer is LESS than 1. Do NOT &times; 100.)",
+     "unit": "",
+     "hints": [
+      "2 is smaller than 5: 0.something."
+     ],
+     "hvideo": {
+      "title": "Dividing a decimal by a whole number",
+      "url": "https://www.khanacademy.org/math/6th-engage-ny/engage-6th-module-2/6th-module-2-topic-c/v/dividing-a-decimal-by-a-whole-number"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 14,
+     "question": "A floor is 5.5 m by 4 m. Tiles cost QAR 20 per square metre. Cost to tile the whole floor? (AREA, not perimeter.)",
+     "unit": "",
+     "hints": [
+      "AREA = 5.5 &times; 4, then &times; 20."
+     ],
+     "hvideo": {
+      "title": "Perimeter & area",
+      "url": "https://www.khanacademy.org/math/geometry/area-and-perimeter"
+     }
+    },
+    {
+     "type": "question_open",
+     "number": 15,
+     "question": "<b>Show your steps</b> for Question 5 (Chidi&rsquo;s percent).",
+     "lines": 3,
+     "req": 6
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "brk": true,
+   "subject": "Break &mdash; stand up and go outside (10 min)",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Required break. This is part of the work, not time off.</b> Stand up and leave the screen for 10 minutes. Step outside or to an open window for fresh air, drink a glass of water, and move your body &mdash; stretch, walk, or shake out your arms. Do NOT skip it and do NOT cut it short. You will think more clearly after. Come back when the 10 minutes are up."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "subject": "Social Studies: supply, demand and choices",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "passage",
+     "content": "<div class=\"mq\">&ldquo;I leave you a thirst for education.&rdquo;<br><small>&mdash; Mary McLeod Bethune, &ldquo;My Last Will and Testament,&rdquo; 1955</small></div>"
+    },
+    {
+     "type": "passage",
+     "content": "<b>Reading.</b> <b>Scarcity</b> means there is not enough of something for everyone who wants it, so people must choose. The value of the next-best thing you give up is the <b>opportunity cost</b>: if you spend an evening on your phone instead of studying, the opportunity cost is the studying. In a market, <b>demand</b> is how much people want to buy at each price, and <b>supply</b> is how much sellers offer. When demand rises and supply stays the same, prices usually go <b>up</b>. When supply rises and demand stays the same, prices usually go <b>down</b>. In <i>Things Fall Apart</i>, yams are wealth: a man with a big harvest can feed his family and gain respect."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "Scarcity means:",
+     "choices": [
+      "A) Prices are always low",
+      "B) Everyone has everything they want",
+      "C) Sellers give things away",
+      "D) There is not enough of something for everyone who wants it"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 2,
+     "question": "You choose karate class over a family outing. Your opportunity cost is:",
+     "choices": [
+      "A) The karate class",
+      "B) The family outing you gave up",
+      "C) The price of the belt",
+      "D) Nothing"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "Before Eid, many people want to buy new clothes, but shops have the same amount. Prices are likely to:",
+     "choices": [
+      "A) Go down",
+      "B) Stay exactly the same",
+      "C) Drop to zero",
+      "D) Go up"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "A huge yam harvest fills the market but people want the same amount as usual. The price of yams will likely:",
+     "choices": [
+      "A) Go up",
+      "B) Stay the same",
+      "C) Double",
+      "D) Go down"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "<b>Short answer (required).</b> Describe one choice YOU made this week and its opportunity cost. Then say whether you would make the same choice again, and why.",
+     "lines": 4,
+     "req": 25
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "subject": "Reading: <i>Things Fall Apart</i> Ch 14&ndash;15 + <i>Song of Solomon</i>",
+   "timer": "30 min",
+   "content": [
+    {
+     "type": "passage",
+     "content": "<div class=\"mq\">&ldquo;If you find a book you really want to read but it hasn&rsquo;t been written yet, then you must write it.&rdquo;<br><small>&mdash; Toni Morrison, Ohio Arts Council meeting, 1981</small></div>"
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "Did I read <i>Things Fall Apart</i> Chapters 14 and 15?",
+     "choices": [
+      "A) Yes, both",
+      "B) One of them",
+      "C) Not yet: I am reading now",
+      "D) I do not have the book"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "In exile, Okonkwo&rsquo;s uncle teaches him that when life is good a man belongs to his father&rsquo;s people, but when life is hard he finds shelter with his mother&rsquo;s people. <b>Where (or to whom) do YOU go when things are hard, and why there?</b>",
+     "lines": 4,
+     "req": 20
+    },
+    {
+     "type": "question_open",
+     "number": 3,
+     "question": "The people of Abame killed the first white man they saw, and soon their whole village was destroyed. <b>If you had been one of Abame&rsquo;s elders, what would you have advised instead?</b> Explain your reasoning.",
+     "lines": 4,
+     "req": 25
+    },
+    {
+     "type": "question_open",
+     "number": 4,
+     "question": "In <i>Song of Solomon</i>, Milkman&rsquo;s aunt Pilate is very different from the rest of the family. <b>From what you have read, what kind of person do you think she is, and would you want to meet her?</b> (If you have not reached her yet, say what you expect from the family so far.)",
+     "lines": 4,
+     "req": 20
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "subject": "Emotional Intelligence: empathy and asking for help",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<div class=\"ei\"><b>Emotional Intelligence (EI)</b> is the skill of noticing, naming and managing your own feelings, and reading other people&rsquo;s. Like math, it gets stronger with practice.</div>"
+    },
+    {
+     "type": "passage",
+     "content": "<b>Empathy</b> means understanding what someone else feels, even when you would feel differently. Okonkwo never asked Nwoye what he felt, and lost him. <br><b>Asking for help well</b> is an EI skill too. A strong ask has three parts: (1) <b>what</b> you are stuck on (&ldquo;Question 6, flipping the sign&rdquo;), (2) <b>what you tried</b>, (3) <b>what you need</b> (&ldquo;one example, then I&rsquo;ll try alone&rdquo;). &ldquo;I don&rsquo;t get it&rdquo; is hard for anyone to help with; a specific ask gets real help fast."
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "Write a real help request you could say to your dad or another adult this week, using all three parts (what, what you tried, what you need).",
+     "lines": 4,
+     "req": 25
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "subject": "End-of-day reflection (2 required questions)",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Two required questions, then Finish.</b> Finish will not send until both are answered in your own words. &ldquo;None&rdquo; is not accepted."
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "<b>One thing I learned today</b>, in my own words (1&ndash;2 sentences).",
+     "lines": 3,
+     "req": 10
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "<b>One mistake I made today</b>: which part and question, which step went wrong, and what I will do next time. (If everything was right, name the question that was hardest and the step that almost went wrong.)",
+     "lines": 3,
+     "req": 15
+    },
+    {
+     "type": "question_scale",
+     "number": 3,
+     "question": "How stressed do I feel now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 4,
+     "question": "How hard did I try today?",
+     "low": "barely",
+     "high": "my best"
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "I would like a trusted adult to check in with me today.",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    }
+   ]
+  }
+ ]
+}

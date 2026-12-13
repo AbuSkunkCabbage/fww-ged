@@ -1,0 +1,544 @@
+{
+ "meta": {
+  "date_display": "Monday, December 14, 2026",
+  "week": 37,
+  "day_name": "Week 37, Day 2 &mdash; Monday",
+  "version": 1,
+  "done_code": "FWW-A1D4"
+ },
+ "cover": {
+  "woman_name": "Dr. Jane Cooke Wright",
+  "woman_dates": "1919&ndash;2013",
+  "woman_country": "USA (New York)",
+  "woman_bio": "A surgeon and cancer researcher from a family of doctors, she helped turn chemotherapy from an experimental last resort into a standard cancer treatment, testing drugs such as methotrexate and new ways of delivering them. By 1967 she was the highest-ranking African American woman at a U.S. medical institution.",
+  "quote": "She never gives up and never sees the &lsquo;No&rsquo; in anything, she just tries to think outside of the box and how it can be done and solved.",
+  "quote_source": "Dr. Alison Jones, about her mother Jane Cooke Wright (National Women&rsquo;s History Museum)",
+  "pomodoro_overview": [
+   "Journal check-in (10 min)",
+   "P1 Writing: outline first, then the essay (35 min)",
+   "P2 Math: proportions in real life (unit rates and best buys) (30 min)",
+   "P3 Break &mdash; stand up and go outside (10 min) (10 min)",
+   "P4 Science: the cell, the unit of life (25 min)",
+   "P5 Reading: <i>Things Fall Apart</i> Ch 11 + <i>Song of Solomon</i> (30 min)",
+   "P8 Emotional Intelligence: what is stressing me? (10 min)",
+   "P9 End-of-day reflection (2 required questions) (10 min)"
+  ]
+ },
+ "pomodoros": [
+  {
+   "number": 0,
+   "subject": "Starting reflection and check-in",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    },
+    {
+     "type": "rule",
+     "content": "<b>Sleep check first.</b> How many hours did you sleep last night? <b>If it was fewer than 5</b>, stop now: stand up, walk to your dad or another trusted adult in person, and tell them before you start today. A rested mind does better work. This is a rule, not a suggestion."
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "<b>Starting reflection.</b> What do I want to get done today, and how am I feeling as I start? (at least 5 words)",
+     "lines": 2,
+     "req": 5
+    },
+    {
+     "type": "question_scale",
+     "number": 2,
+     "question": "How stressed do I feel right now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 3,
+     "question": "How is my energy right now?",
+     "low": "very low",
+     "high": "very high"
+    },
+    {
+     "type": "question_scale",
+     "number": 4,
+     "question": "How well can I focus right now?",
+     "low": "not at all",
+     "high": "very well"
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "Hours I slept last night (a number):",
+     "lines": 1,
+     "req": 1
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "Have I eaten and had water?",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 7,
+     "question": "<b>Describe my stress.</b> Look at the number you tapped. In 2 sentences: WHAT exactly is causing it today (a task, a subject, a person, a worry, tiredness, something at home) and WHERE do I feel it in my body? If my stress is 1 or 2, what is keeping it low?",
+     "lines": 3,
+     "req": 15
+    },
+    {
+     "type": "question_open",
+     "number": 8,
+     "question": "<b>Honesty check.</b> Yesterday&rsquo;s language arts check-up: which question type felt hardest (main idea, inference, grammar, or the short answer)?",
+     "lines": 3,
+     "req": 8
+    },
+    {
+     "type": "question_open",
+     "number": 9,
+     "question": "<b>Gratitude.</b> THREE complete sentences, each with a reason (&ldquo;I am grateful for ___ because ___&rdquo;).",
+     "lines": 4,
+     "req": 18
+    },
+    {
+     "type": "passage",
+     "content": "<b>Sankofa</b>: Dr. Jane Cooke Wright followed her father into medicine and, working beside him, helped turn chemotherapy into a real cancer treatment."
+    },
+    {
+     "type": "question_open",
+     "number": 10,
+     "question": "Sankofa: what is one skill or habit you learned from a parent or grandparent that you still use? (1 or 2 complete sentences)",
+     "lines": 3,
+     "req": 8
+    }
+   ]
+  },
+  {
+   "number": 1,
+   "subject": "Writing: outline first, then the essay",
+   "timer": "35 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Outline first, then write.</b> Step 1: your <b>main idea sentence</b> (it picks a side or answers the question). Step 2: an <b>outline</b> &mdash; ONE sentence for each paragraph: (1) introduction with your main idea, (2) body 1: your first reason with an example, (3) body 2: your second reason with an example, (4) closing: the so-what (a result, a lesson, or the other side answered). Step 3: turn each outline sentence into a paragraph of 3&ndash;5 sentences. Read every sentence aloud."
+    },
+    {
+     "type": "passage",
+     "content": "<div class=\"mq\">&ldquo;I leave you a thirst for education.&rdquo;<br><small>&mdash; Mary McLeod Bethune, &ldquo;My Last Will and Testament,&rdquo; 1955</small></div>"
+    },
+    {
+     "type": "passage",
+     "content": "<b>Prompt.</b> In <i>Things Fall Apart</i>, Okonkwo wants his son Nwoye to be exactly like him. <b>Should families choose a young person&rsquo;s career, or should young people choose for themselves?</b> Pick a side. Use one example from the book and one from life."
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "<b>Step 1 &mdash; main idea sentence.</b>",
+     "lines": 2,
+     "req": 8
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "<b>Step 2 &mdash; outline.</b> Write FOUR sentences, one per line: intro, body 1, body 2, closing.",
+     "lines": 6,
+     "req": 35
+    },
+    {
+     "type": "question_open",
+     "number": 3,
+     "question": "<b>Step 3 &mdash; the essay.</b> Turn each outline sentence into a paragraph.",
+     "lines": 14,
+     "req": 120
+    },
+    {
+     "type": "question_open",
+     "number": 4,
+     "question": "Make this thin sentence into a strong one with a reason (from your own work): &ldquo;The game improves memorization.&rdquo;",
+     "lines": 2,
+     "req": 4
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "Fix this sentence from your own work: &ldquo;Okonkwo&rsquo;s wives pounded yams area physical change.&rdquo;",
+     "lines": 2,
+     "req": 4
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "subject": "Math: proportions in real life (unit rates and best buys)",
+   "timer": "30 min",
+   "content": [
+    {
+     "type": "passage",
+     "content": "<div class=\"mq\">&ldquo;If there is no struggle, there is no progress.&rdquo;<br><small>&mdash; Frederick Douglass, West India Emancipation speech, 1857</small></div>"
+    },
+    {
+     "type": "rule",
+     "content": "<b>No-calculator warm-up.</b>"
+    },
+    {
+     "type": "question_num",
+     "number": 1,
+     "question": "9 &times; 7 = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 2,
+     "question": "250 &divide; 5 = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 3,
+     "question": "One quarter of 48 = ?",
+     "unit": ""
+    },
+    {
+     "type": "rule",
+     "content": "<b>Method card: PROPORTION WORD PROBLEMS.</b> 1. Write the ratio in WORDS first (QAR : notebooks). 2. Put the numbers in the same order on both sides: 35/5 = x/8. 3. Cross-multiply and solve. 4. <b>Unit rate</b> = the amount for ONE (divide by the number of items). The <b>best buy</b> is the lower price for one unit."
+    },
+    {
+     "type": "question_num",
+     "number": 4,
+     "question": "5 notebooks cost QAR 35. How much do 8 notebooks cost?",
+     "unit": "QAR",
+     "hints": [
+      "QAR : notebooks. 35/5 = x/8. One notebook costs 35 &divide; 5."
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 5,
+     "question": "A car goes 180 km on 12 litres of fuel. How many km per litre?",
+     "unit": "km"
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "Rice: 500 g for QAR 12, or 750 g for QAR 16.50. Which is the better buy (lower price per gram)?",
+     "choices": [
+      "A) 750 g for QAR 16.50",
+      "B) 500 g for QAR 12",
+      "C) They cost the same per gram",
+      "D) You cannot tell"
+     ],
+     "hints": [
+      "Price per gram = price &divide; grams. Compare 12 &divide; 500 with 16.50 &divide; 750."
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 7,
+     "question": "A photo is 4 cm wide and 6 cm tall. It is enlarged to 10 cm wide. How tall is it now?",
+     "unit": "cm",
+     "hints": [
+      "Width grew from 4 to 10, so multiply by 10 &divide; 4 = 2.5. Do the same to the height."
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 8,
+     "question": "3 out of every 5 students walk to school. A school has 140 students. How many walk?",
+     "unit": "",
+     "hints": [
+      "3/5 of 140: 140 &divide; 5 &times; 3."
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 9,
+     "question": "Solve: x/12 = 9/4. x = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 10,
+     "question": "Flour and sugar are in the ratio 5:2. You use 15 cups of flour. How many cups of sugar?",
+     "unit": "cups"
+    },
+    {
+     "type": "rule",
+     "content": "<b>Daily retest</b> (the three mistakes from last week)."
+    },
+    {
+     "type": "question_num",
+     "number": 11,
+     "question": "Born 20 December 1999. How old on 14 December 2026? (Write &ldquo;birthday: yes/no&rdquo; in your working first.)",
+     "unit": "years",
+     "hints": [
+      "2026 &minus; 1999 = 27. Birthday 20 December: has it happened by 14 December? No &rarr; subtract 1."
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 12,
+     "question": "3 &divide; 8 = ? (Small number on top &rarr; the answer is LESS than 1. Do NOT &times; 100.)",
+     "unit": "",
+     "hints": [
+      "3 is smaller than 8: the answer is 0.something."
+     ],
+     "hvideo": {
+      "title": "Dividing a decimal by a whole number",
+      "url": "https://www.khanacademy.org/math/6th-engage-ny/engage-6th-module-2/6th-module-2-topic-c/v/dividing-a-decimal-by-a-whole-number"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 13,
+     "question": "A floor is 7 m by 4 m. Tiles cost QAR 30 per square metre. Cost to tile the whole floor? (AREA, not perimeter.)",
+     "unit": "",
+     "hints": [
+      "AREA = 7 &times; 4, then &times; 30."
+     ],
+     "hvideo": {
+      "title": "Perimeter & area",
+      "url": "https://www.khanacademy.org/math/geometry/area-and-perimeter"
+     }
+    },
+    {
+     "type": "question_open",
+     "number": 14,
+     "question": "<b>Show your steps</b> for Question 6 (the best buy): price per gram for each, then your choice.",
+     "lines": 4,
+     "req": 10
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "brk": true,
+   "subject": "Break &mdash; stand up and go outside (10 min)",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Required break. This is part of the work, not time off.</b> Stand up and leave the screen for 10 minutes. Step outside or to an open window for fresh air, drink a glass of water, and move your body &mdash; stretch, walk, or shake out your arms. Do NOT skip it and do NOT cut it short. You will think more clearly after. Come back when the 10 minutes are up."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "subject": "Science: the cell, the unit of life",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "passage",
+     "content": "<div class=\"mq\">&ldquo;Never be limited by other people&rsquo;s limited imaginations.&rdquo;<br><small>&mdash; Dr. Mae Jemison, widely quoted from her talks</small></div>"
+    },
+    {
+     "type": "passage",
+     "content": "<b>Reading.</b> Every living thing is made of one or more <b>cells</b>, the smallest unit of life. The <b>cell membrane</b> is a thin layer that controls what goes in and out. The <b>nucleus</b> holds the cell&rsquo;s DNA, the instructions for the cell. <b>Mitochondria</b> release energy from food (cellular respiration). <b>Plant cells</b> also have a stiff <b>cell wall</b> and <b>chloroplasts</b>, where photosynthesis turns light into food. Animal cells, like yours, have no cell wall and no chloroplasts: you get your energy by eating."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "What is the smallest unit of life?",
+     "choices": [
+      "A) The atom",
+      "B) The organ",
+      "C) The cell",
+      "D) The nucleus"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 2,
+     "question": "Which part controls what enters and leaves the cell?",
+     "choices": [
+      "A) The nucleus",
+      "B) The cell wall",
+      "C) The cell membrane",
+      "D) The chloroplast"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "Where is the cell&rsquo;s DNA kept?",
+     "choices": [
+      "A) In the cell wall",
+      "B) In the mitochondria only",
+      "C) In the nucleus",
+      "D) Outside the cell"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "Which part releases energy from food?",
+     "choices": [
+      "A) Chloroplasts",
+      "B) Cell wall",
+      "C) Cell membrane",
+      "D) Mitochondria"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "Which two parts do plant cells have that animal cells do NOT?",
+     "choices": [
+      "A) A nucleus and a membrane",
+      "B) A cell wall and chloroplasts",
+      "C) Mitochondria and DNA",
+      "D) A membrane and mitochondria"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "<b>Short answer (required).</b> In 2 complete sentences, explain why a plant cell needs chloroplasts but a human cell does not. Use <b>because</b>.",
+     "lines": 4,
+     "req": 20
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "subject": "Reading: <i>Things Fall Apart</i> Ch 11 + <i>Song of Solomon</i>",
+   "timer": "30 min",
+   "content": [
+    {
+     "type": "passage",
+     "content": "<div class=\"mq\">&ldquo;If you find a book you really want to read but it hasn&rsquo;t been written yet, then you must write it.&rdquo;<br><small>&mdash; Toni Morrison, Ohio Arts Council meeting, 1981</small></div>"
+    },
+    {
+     "type": "rule",
+     "content": "<b>These questions ask what YOU think.</b> There is no sentence in the book to copy; the answers come from your own mind, using what you read."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "Did I read <i>Things Fall Apart</i> Chapter 11?",
+     "choices": [
+      "A) Yes, all of it",
+      "B) Part of it",
+      "C) Not yet: I am reading it now",
+      "D) I do not have the book"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "In Chapter 11, Ekwefi follows the priestess into the dark night even though she was told not to. <b>Would you have followed? Why or why not?</b>",
+     "lines": 4,
+     "req": 20
+    },
+    {
+     "type": "question_open",
+     "number": 3,
+     "question": "Ekwefi tells Ezinma a folktale about a tortoise who tricks the birds and is punished for it. <b>Which character in the novel so far is most like the tortoise, and why?</b>",
+     "lines": 4,
+     "req": 20
+    },
+    {
+     "type": "question_open",
+     "number": 4,
+     "question": "Okonkwo also goes out into the night after his daughter. <b>What does this show about him that he usually hides?</b>",
+     "lines": 3,
+     "req": 15
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "Did I read the first pages of <i>Song of Solomon</i> (Chapter 1)?",
+     "choices": [
+      "A) Yes",
+      "B) A little",
+      "C) Not yet",
+      "D) I do not have the book"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "<i>Song of Solomon</i> opens with a man who announces he will fly. <b>What do you think &ldquo;flying&rdquo; might stand for in this book?</b> Make a prediction and give a reason. (If you have not started it yet, predict from the title and this one fact.)",
+     "lines": 4,
+     "req": 20
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "subject": "Emotional Intelligence: what is stressing me?",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<div class=\"ei\"><b>Emotional Intelligence (EI)</b> is the skill of noticing, naming and managing your own feelings, and reading other people&rsquo;s. Like math, it gets stronger with practice.</div>"
+    },
+    {
+     "type": "passage",
+     "content": "<b>Stressor vs. stress.</b> A <b>stressor</b> is the thing out there (a test, a hard math problem, a cold morning, a disagreement). <b>Stress</b> is what happens in you (tight shoulders, fast thoughts, wanting to escape). You can&rsquo;t always change the stressor, but you can almost always change your next action.<br><b>Circle of control:</b> draw two circles in your head. Inside: things I control (when I start, how I ask for help, my breathing, my next step). Outside: things I don&rsquo;t control (the weather, other people&rsquo;s moods, what the test asks). Put your energy inside the circle."
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "Name ONE stressor from this week. Write one thing about it that is OUTSIDE your control and one action that is INSIDE your control, then say when you will do that action.",
+     "lines": 4,
+     "req": 25
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "subject": "End-of-day reflection (2 required questions)",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Two required questions, then Finish.</b> Finish will not send until both are answered in your own words. &ldquo;None&rdquo; is not accepted."
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "<b>One thing I learned today</b>, in my own words (1&ndash;2 sentences).",
+     "lines": 3,
+     "req": 10
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "<b>One mistake I made today</b>: which part and question, which step went wrong, and what I will do next time. (If everything was right, name the question that was hardest and the step that almost went wrong.)",
+     "lines": 3,
+     "req": 15
+    },
+    {
+     "type": "question_scale",
+     "number": 3,
+     "question": "How stressed do I feel now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 4,
+     "question": "How hard did I try today?",
+     "low": "barely",
+     "high": "my best"
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "I would like a trusted adult to check in with me today.",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    }
+   ]
+  }
+ ]
+}

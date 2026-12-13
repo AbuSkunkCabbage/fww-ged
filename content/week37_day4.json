@@ -1,0 +1,548 @@
+{
+ "meta": {
+  "date_display": "Wednesday, December 16, 2026",
+  "week": 37,
+  "day_name": "Week 37, Day 4 &mdash; Wednesday",
+  "version": 1,
+  "done_code": "FWW-35E2"
+ },
+ "cover": {
+  "woman_name": "Marian Anderson",
+  "woman_dates": "1897&ndash;1993",
+  "woman_country": "USA (Pennsylvania)",
+  "woman_bio": "A world-famous contralto singer. In 1939, after she was refused use of Constitution Hall in Washington, she sang an open-air concert at the Lincoln Memorial for about 75,000 people. In 1955 she became the first African American singer to perform at the Metropolitan Opera in New York.",
+  "quote": "When you stop having dreams and ideals &mdash; well, you might as well stop altogether.",
+  "quote_source": "Marian Anderson (widely attributed)",
+  "pomodoro_overview": [
+   "Journal check-in (10 min)",
+   "P1 Writing: outline first, then the essay (35 min)",
+   "P2 Math: inequalities (30 min)",
+   "P3 Break &mdash; stand up and go outside (10 min) (10 min)",
+   "P4 Science: forces and motion (25 min)",
+   "P5 Reading: <i>Things Fall Apart</i> Ch 13 + <i>Song of Solomon</i> (30 min)",
+   "P8 Emotional Intelligence: the avoidance loop (10 min)",
+   "P9 End-of-day reflection (2 required questions) (10 min)"
+  ]
+ },
+ "pomodoros": [
+  {
+   "number": 0,
+   "subject": "Starting reflection and check-in",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    },
+    {
+     "type": "rule",
+     "content": "<b>Sleep check first.</b> How many hours did you sleep last night? <b>If it was fewer than 5</b>, stop now: stand up, walk to your dad or another trusted adult in person, and tell them before you start today. A rested mind does better work. This is a rule, not a suggestion."
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "<b>Starting reflection.</b> What do I want to get done today, and how am I feeling as I start? (at least 5 words)",
+     "lines": 2,
+     "req": 5
+    },
+    {
+     "type": "question_scale",
+     "number": 2,
+     "question": "How stressed do I feel right now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 3,
+     "question": "How is my energy right now?",
+     "low": "very low",
+     "high": "very high"
+    },
+    {
+     "type": "question_scale",
+     "number": 4,
+     "question": "How well can I focus right now?",
+     "low": "not at all",
+     "high": "very well"
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "Hours I slept last night (a number):",
+     "lines": 1,
+     "req": 1
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "Have I eaten and had water?",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 7,
+     "question": "<b>Describe my stress.</b> Look at the number you tapped. In 2 sentences: WHAT exactly is causing it today (a task, a subject, a person, a worry, tiredness, something at home) and WHERE do I feel it in my body? If my stress is 1 or 2, what is keeping it low?",
+     "lines": 3,
+     "req": 15
+    },
+    {
+     "type": "question_open",
+     "number": 8,
+     "question": "<b>Honesty check.</b> Yesterday&rsquo;s EI card asked for a thought &rarr; feeling &rarr; action chain. Did you write a real one from your own week, or a made-up one? Be honest.",
+     "lines": 3,
+     "req": 8
+    },
+    {
+     "type": "question_open",
+     "number": 9,
+     "question": "<b>Gratitude.</b> THREE complete sentences, each with a reason (&ldquo;I am grateful for ___ because ___&rdquo;).",
+     "lines": 4,
+     "req": 18
+    },
+    {
+     "type": "passage",
+     "content": "<b>Sankofa</b>: In 1939 Marian Anderson was refused a concert hall in Washington because she was Black. Instead she sang outdoors at the Lincoln Memorial, and about 75,000 people came."
+    },
+    {
+     "type": "question_open",
+     "number": 10,
+     "question": "Sankofa: when were you told &ldquo;no&rdquo; and found another way? (1 or 2 complete sentences)",
+     "lines": 3,
+     "req": 8
+    }
+   ]
+  },
+  {
+   "number": 1,
+   "subject": "Writing: outline first, then the essay",
+   "timer": "35 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Outline first, then write.</b> Step 1: your <b>main idea sentence</b> (it picks a side or answers the question). Step 2: an <b>outline</b> &mdash; ONE sentence for each paragraph: (1) introduction with your main idea, (2) body 1: your first reason with an example, (3) body 2: your second reason with an example, (4) closing: the so-what (a result, a lesson, or the other side answered). Step 3: turn each outline sentence into a paragraph of 3&ndash;5 sentences. Read every sentence aloud."
+    },
+    {
+     "type": "passage",
+     "content": "<div class=\"mq\">&ldquo;If there is no struggle, there is no progress.&rdquo;<br><small>&mdash; Frederick Douglass, West India Emancipation speech, 1857</small></div>"
+    },
+    {
+     "type": "passage",
+     "content": "<b>Prompt.</b> Sometimes a person causes harm by accident, not on purpose. <b>Should people be punished for accidents?</b> Pick a side. Give two reasons, each with an example (from life, the news you know, or a book)."
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "<b>Step 1 &mdash; main idea sentence.</b>",
+     "lines": 2,
+     "req": 8
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "<b>Step 2 &mdash; outline.</b> Write FOUR sentences, one per line: intro, body 1, body 2, closing.",
+     "lines": 6,
+     "req": 35
+    },
+    {
+     "type": "question_open",
+     "number": 3,
+     "question": "<b>Step 3 &mdash; the essay.</b> Turn each outline sentence into a paragraph.",
+     "lines": 14,
+     "req": 120
+    },
+    {
+     "type": "question_open",
+     "number": 4,
+     "question": "Add the missing comma (your own sentence): &ldquo;Because Obierika knows how to use his strengths he is stronger than Okonkwo.&rdquo;",
+     "lines": 2,
+     "req": 4
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "Fix the capitals (your own sentence): &ldquo;i think the way we treat each other can change. i can start today.&rdquo;",
+     "lines": 2,
+     "req": 4
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "subject": "Math: inequalities",
+   "timer": "30 min",
+   "content": [
+    {
+     "type": "passage",
+     "content": "<div class=\"mq\">&ldquo;Like what you do and then you will do your best.&rdquo;<br><small>&mdash; Katherine Johnson, NASA interview</small></div>"
+    },
+    {
+     "type": "rule",
+     "content": "<b>No-calculator warm-up.</b>"
+    },
+    {
+     "type": "question_num",
+     "number": 1,
+     "question": "12 &times; 12 = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 2,
+     "question": "Three quarters of 20 = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 3,
+     "question": "1000 &minus; 368 = ?",
+     "unit": ""
+    },
+    {
+     "type": "rule",
+     "content": "<b>Method card: INEQUALITIES.</b><br>&bull; Symbols: &gt; more than, &lt; less than, &ge; <b>at least</b> (this much or more), &le; <b>at most</b> (this much or less).<br>&bull; Solve exactly like an equation: undo + and &minus;, then &times; and &divide;, doing the same to both sides.<br>&bull; <b>The one new rule:</b> if you multiply or divide both sides by a NEGATIVE number, <b>flip the sign</b>. &minus;2x &gt; 10 &rarr; x &lt; &minus;5.<br>&bull; Number line: a <b>closed dot</b> means the number is included (&ge; or &le;); an <b>open dot</b> means it is not (&gt; or &lt;)."
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "Solve: x + 7 &gt; 12",
+     "choices": [
+      "A) x &gt; 5",
+      "B) x &lt; 5",
+      "C) x &gt; 19",
+      "D) x = 5"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "Solve: 3x &le; 18",
+     "choices": [
+      "A) x &le; 6",
+      "B) x &ge; 6",
+      "C) x &le; 15",
+      "D) x &le; 54"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "Solve: &minus;2x &gt; 10",
+     "choices": [
+      "A) x &gt; &minus;5",
+      "B) x &lt; &minus;5",
+      "C) x &gt; 5",
+      "D) x &lt; 5"
+     ],
+     "hints": [
+      "Divide both sides by &minus;2. Dividing by a negative flips the sign."
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 7,
+     "question": "Solve: 4x &minus; 3 &ge; 13",
+     "choices": [
+      "A) x &ge; 2.5",
+      "B) x &le; 4",
+      "C) x &ge; 4",
+      "D) x &ge; 16"
+     ],
+     "hints": [
+      "Add 3 to both sides: 4x &ge; 16. Then divide by 4 (positive, so no flip)."
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 8,
+     "question": "&ldquo;You must be at least 18 to vote.&rdquo; With a = age:",
+     "choices": [
+      "A) a &gt; 18",
+      "B) a &le; 18",
+      "C) a &ge; 18",
+      "D) a &lt; 18"
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 9,
+     "question": "A taxi costs QAR 5 plus QAR 2 per km. You have QAR 25. What is the greatest number of km you can ride?",
+     "unit": "km",
+     "hints": [
+      "5 + 2k &le; 25. Subtract 5, then divide by 2."
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 10,
+     "question": "What is the SMALLEST whole number that makes 2x + 1 &gt; 15 true?",
+     "unit": "",
+     "hints": [
+      "2x + 1 &gt; 15 &rarr; 2x &gt; 14 &rarr; x &gt; 7. Smallest whole number MORE than 7?"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 11,
+     "question": "On a number line, a closed dot at 3 with an arrow pointing right means:",
+     "choices": [
+      "A) x &gt; 3",
+      "B) x &le; 3",
+      "C) x &ge; 3",
+      "D) x &lt; 3"
+     ]
+    },
+    {
+     "type": "rule",
+     "content": "<b>Daily retest</b> (the three mistakes from last week)."
+    },
+    {
+     "type": "question_num",
+     "number": 12,
+     "question": "Born 16 December 1985. How old on 16 December 2026 (her birthday is TODAY)? (Write &ldquo;birthday: yes/no&rdquo; in your working first.)",
+     "unit": "years",
+     "hints": [
+      "2026 &minus; 1985 = 41. The birthday is today, so it HAS happened: keep 41."
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 13,
+     "question": "9 &divide; 12 = ? (Small number on top &rarr; the answer is LESS than 1. Do NOT &times; 100.)",
+     "unit": "",
+     "hints": [
+      "9 is smaller than 12: the answer is less than 1. 9.00 &divide; 12."
+     ],
+     "hvideo": {
+      "title": "Dividing a decimal by a whole number",
+      "url": "https://www.khanacademy.org/math/6th-engage-ny/engage-6th-module-2/6th-module-2-topic-c/v/dividing-a-decimal-by-a-whole-number"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 14,
+     "question": "A floor is 9 m by 6 m. Tiles cost QAR 15 per square metre. Cost to tile the whole floor? (AREA, not perimeter.)",
+     "unit": "",
+     "hints": [
+      "AREA = 9 &times; 6, then &times; 15."
+     ],
+     "hvideo": {
+      "title": "Perimeter & area",
+      "url": "https://www.khanacademy.org/math/geometry/area-and-perimeter"
+     }
+    },
+    {
+     "type": "question_open",
+     "number": 15,
+     "question": "<b>Show your steps</b> for Question 6, and say why the sign flipped.",
+     "lines": 3,
+     "req": 10
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "brk": true,
+   "subject": "Break &mdash; stand up and go outside (10 min)",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Required break. This is part of the work, not time off.</b> Stand up and leave the screen for 10 minutes. Step outside or to an open window for fresh air, drink a glass of water, and move your body &mdash; stretch, walk, or shake out your arms. Do NOT skip it and do NOT cut it short. You will think more clearly after. Come back when the 10 minutes are up."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "subject": "Science: forces and motion",
+   "timer": "25 min",
+   "content": [
+    {
+     "type": "passage",
+     "content": "<div class=\"mq\">&ldquo;I&rsquo;d rather regret the risks that didn&rsquo;t work out than the chances I didn&rsquo;t take at all.&rdquo;<br><small>&mdash; Simone Biles, 2016</small></div>"
+    },
+    {
+     "type": "passage",
+     "content": "<b>Reading.</b> A <b>force</b> is a push or a pull, measured in newtons (N). Isaac Newton described three laws of motion. <b>First law (inertia):</b> an object stays still, or keeps moving at the same speed in a straight line, unless a force acts on it. <b>Second law:</b> force = mass &times; acceleration (F = m &times; a); a heavier object needs more force to speed it up by the same amount. <b>Third law:</b> for every action there is an equal and opposite reaction; when you push on something, it pushes back on you. <b>Friction</b> is a force that slows moving things down; <b>gravity</b> pulls objects toward Earth."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "A bus stops suddenly and passengers lurch forward. Which law explains this?",
+     "choices": [
+      "A) The first law (inertia)",
+      "B) The second law",
+      "C) The third law",
+      "D) The law of gravity only"
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 2,
+     "question": "A 5 kg box is pushed so it accelerates at 3 m/s&sup2;. What force is needed? (F = m &times; a)",
+     "unit": "N"
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "A swimmer pushes the water backward and moves forward. Which law?",
+     "choices": [
+      "A) The third law",
+      "B) The first law",
+      "C) The second law",
+      "D) Friction"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "Which force makes a rolling ball slow down on grass?",
+     "choices": [
+      "A) Friction",
+      "B) Gravity pulling it up",
+      "C) Inertia",
+      "D) Magnetism"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "The same force pushes an empty cart and a full cart. Which speeds up more?",
+     "choices": [
+      "A) The full cart, because it has more mass",
+      "B) Both the same",
+      "C) The empty cart, because it has less mass",
+      "D) Neither moves"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "<b>Short answer (required).</b> Use Newton&rsquo;s third law to explain, in 2 complete sentences, how walking pushes you forward.",
+     "lines": 4,
+     "req": 20
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "subject": "Reading: <i>Things Fall Apart</i> Ch 13 + <i>Song of Solomon</i>",
+   "timer": "30 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Before you read Chapter 13: a heads-up.</b> At a funeral, Okonkwo&rsquo;s gun goes off by accident and a young man dies. Okonkwo must leave his village. This is a hard chapter. If it brings up feelings or memories, stop and go talk to your dad or another trusted adult <b>in person</b>."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "Did I read <i>Things Fall Apart</i> Chapter 13?",
+     "choices": [
+      "A) Yes, all of it",
+      "B) Part of it",
+      "C) Not yet: I am reading it now",
+      "D) I do not have the book"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "Okonkwo&rsquo;s best friend Obierika helps carry out the punishment, then wonders why a man should suffer so much for an accident. <b>Was the punishment fair? Give your reasons.</b>",
+     "lines": 4,
+     "req": 25
+    },
+    {
+     "type": "question_open",
+     "number": 3,
+     "question": "Back in Chapter 7, an elder warned Okonkwo not to take part in Ikemefuna&rsquo;s death. <b>Do you see a connection between that warning and what happens in Chapter 13?</b> Explain your thinking.",
+     "lines": 4,
+     "req": 20
+    },
+    {
+     "type": "question_open",
+     "number": 4,
+     "question": "In <i>Song of Solomon</i>, Macon Dead, Milkman&rsquo;s father, believes owning things is what makes a man free and respected. <b>Do you agree or disagree?</b> Use your own life or the book.",
+     "lines": 4,
+     "req": 25
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "subject": "Emotional Intelligence: the avoidance loop",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<div class=\"ei\"><b>Emotional Intelligence (EI)</b> is the skill of noticing, naming and managing your own feelings, and reading other people&rsquo;s. Like math, it gets stronger with practice.</div>"
+    },
+    {
+     "type": "passage",
+     "content": "<b>The avoidance loop.</b> When a task feels hard, skipping it gives instant relief. But the task is still there, the next one feels even harder, and the worry grows. That loop is how &ldquo;None&rdquo; answers and skipped breaks happen: not because you can&rsquo;t, but because avoiding feels good for a minute.<br><b>Break the loop with the 2-minute start:</b> tell yourself you will do the task for just 2 minutes, write ONE sentence or ONE step, then decide. Most of the time, starting is the hardest part, and you keep going."
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "Which task do you avoid most in school (be specific), what do you feel right before you avoid it, and what will your 2-minute start look like next time?",
+     "lines": 4,
+     "req": 25
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "subject": "End-of-day reflection (2 required questions)",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Two required questions, then Finish.</b> Finish will not send until both are answered in your own words. &ldquo;None&rdquo; is not accepted."
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "<b>One thing I learned today</b>, in my own words (1&ndash;2 sentences).",
+     "lines": 3,
+     "req": 10
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "<b>One mistake I made today</b>: which part and question, which step went wrong, and what I will do next time. (If everything was right, name the question that was hardest and the step that almost went wrong.)",
+     "lines": 3,
+     "req": 15
+    },
+    {
+     "type": "question_scale",
+     "number": 3,
+     "question": "How stressed do I feel now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 4,
+     "question": "How hard did I try today?",
+     "low": "barely",
+     "high": "my best"
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "I would like a trusted adult to check in with me today.",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    }
+   ]
+  }
+ ]
+}

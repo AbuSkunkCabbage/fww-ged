@@ -1,0 +1,628 @@
+{
+ "meta": {
+  "date_display": "Sunday, December 13, 2026",
+  "week": 37,
+  "day_name": "Week 37, Day 1 &mdash; Sunday",
+  "version": 1,
+  "done_code": "FWW-F4AA"
+ },
+ "cover": {
+  "woman_name": "Simone Biles",
+  "woman_dates": "born 1997",
+  "woman_country": "USA (Ohio, Texas)",
+  "woman_bio": "One of the greatest gymnasts in history, with more world and Olympic medals than any other gymnast. At the Tokyo Olympics (held in 2021) she withdrew from several events to protect her mental health and safety, then returned to win three gold medals at the 2024 Paris Olympics.",
+  "quote": "I&rsquo;d rather regret the risks that didn&rsquo;t work out than the chances I didn&rsquo;t take at all.",
+  "quote_source": "Simone Biles, 2016",
+  "pomodoro_overview": [
+   "Journal check-in (10 min)",
+   "P1 Writing: outline first, then the essay (35 min)",
+   "P2 Math: ratios and proportions (30 min)",
+   "P3 Break &mdash; stand up and go outside (10 min) (10 min)",
+   "P4 Language Arts check-up (not graded): <i>Things Fall Apart</i> Ch 1&ndash;10 (35 min)",
+   "P5 Reading: meet Toni Morrison, and tonight&rsquo;s reading (20 min)",
+   "P8 Emotional Intelligence: name it to tame it (10 min)",
+   "P9 End-of-day reflection (2 required questions) (10 min)"
+  ]
+ },
+ "pomodoros": [
+  {
+   "number": 0,
+   "subject": "Starting reflection and check-in",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    },
+    {
+     "type": "rule",
+     "content": "<b>Sleep check first.</b> How many hours did you sleep last night? <b>If it was fewer than 5</b>, stop now: stand up, walk to your dad or another trusted adult in person, and tell them before you start today. A rested mind does better work. This is a rule, not a suggestion."
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "<b>Starting reflection.</b> What do I want to get done today, and how am I feeling as I start? (at least 5 words)",
+     "lines": 2,
+     "req": 5
+    },
+    {
+     "type": "question_scale",
+     "number": 2,
+     "question": "How stressed do I feel right now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 3,
+     "question": "How is my energy right now?",
+     "low": "very low",
+     "high": "very high"
+    },
+    {
+     "type": "question_scale",
+     "number": 4,
+     "question": "How well can I focus right now?",
+     "low": "not at all",
+     "high": "very well"
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "Hours I slept last night (a number):",
+     "lines": 1,
+     "req": 1
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "Have I eaten and had water?",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 7,
+     "question": "<b>Describe my stress.</b> Look at the number you tapped. In 2 sentences: WHAT exactly is causing it today (a task, a subject, a person, a worry, tiredness, something at home) and WHERE do I feel it in my body? If my stress is 1 or 2, what is keeping it low?",
+     "lines": 3,
+     "req": 15
+    },
+    {
+     "type": "question_open",
+     "number": 8,
+     "question": "<b>Honesty check.</b> Last week the end-of-day questions were answered &ldquo;None&rdquo; on four days. What was really going on at the end of those days?",
+     "lines": 3,
+     "req": 8
+    },
+    {
+     "type": "question_open",
+     "number": 9,
+     "question": "<b>Gratitude.</b> THREE complete sentences, each with a reason (&ldquo;I am grateful for ___ because ___&rdquo;).",
+     "lines": 4,
+     "req": 18
+    },
+    {
+     "type": "passage",
+     "content": "<b>Sankofa</b>: Simone Biles stepped back from the 2021 Olympics to protect her health, then came back three years later and won gold again."
+    },
+    {
+     "type": "question_open",
+     "number": 10,
+     "question": "Sankofa: what is something you stepped back from and came back to stronger? (1 or 2 complete sentences)",
+     "lines": 3,
+     "req": 8
+    }
+   ]
+  },
+  {
+   "number": 1,
+   "subject": "Writing: outline first, then the essay",
+   "timer": "35 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Outline first, then write.</b> Step 1: your <b>main idea sentence</b> (it picks a side or answers the question). Step 2: an <b>outline</b> &mdash; ONE sentence for each paragraph: (1) introduction with your main idea, (2) body 1: your first reason with an example, (3) body 2: your second reason with an example, (4) closing: the so-what (a result, a lesson, or the other side answered). Step 3: turn each outline sentence into a paragraph of 3&ndash;5 sentences. Read every sentence aloud."
+    },
+    {
+     "type": "passage",
+     "content": "<div class=\"mq\">&ldquo;If you find a book you really want to read but it hasn&rsquo;t been written yet, then you must write it.&rdquo;<br><small>&mdash; Toni Morrison, Ohio Arts Council meeting, 1981</small></div>"
+    },
+    {
+     "type": "passage",
+     "content": "<b>Prompt.</b> Okonkwo learned from his father&rsquo;s mistakes, but he did not always learn from his own. <b>Is it better to learn from your own mistakes or from other people&rsquo;s mistakes?</b> Pick a side. Use one example from <i>Things Fall Apart</i> and one from your own life."
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "<b>Step 1 &mdash; main idea sentence.</b>",
+     "lines": 2,
+     "req": 8
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "<b>Step 2 &mdash; outline.</b> Write FOUR sentences, one per line: intro, body 1, body 2, closing.",
+     "lines": 6,
+     "req": 35
+    },
+    {
+     "type": "question_open",
+     "number": 3,
+     "question": "<b>Step 3 &mdash; the essay.</b> Turn each outline sentence into a paragraph.",
+     "lines": 14,
+     "req": 120
+    },
+    {
+     "type": "question_open",
+     "number": 4,
+     "question": "Fix this sentence from your own work (fragment + capital): &ldquo;She writes that everyone &lsquo;pants for deliverance&rsquo;, Which means we are all waiting on freedom to come.&rdquo;",
+     "lines": 2,
+     "req": 4
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "Rewrite this circular closing so it adds something new: &ldquo;That is why fear of weakness is a strength.&rdquo;",
+     "lines": 2,
+     "req": 4
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "subject": "Math: ratios and proportions",
+   "timer": "30 min",
+   "content": [
+    {
+     "type": "passage",
+     "content": "<div class=\"mq\">&ldquo;Like what you do and then you will do your best.&rdquo;<br><small>&mdash; Katherine Johnson, NASA interview</small></div>"
+    },
+    {
+     "type": "rule",
+     "content": "<b>No-calculator warm-up</b> (GED Math Part 1 has no calculator). Work these in your head or on paper."
+    },
+    {
+     "type": "question_num",
+     "number": 1,
+     "question": "7 &times; 8 = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 2,
+     "question": "144 &divide; 12 = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 3,
+     "question": "0.5 &times; 36 = ?",
+     "unit": ""
+    },
+    {
+     "type": "video",
+     "title": "Dividing a decimal by a whole number",
+     "min": "2:06",
+     "url": "https://www.khanacademy.org/math/6th-engage-ny/engage-6th-module-2/6th-module-2-topic-c/v/dividing-a-decimal-by-a-whole-number",
+     "when": "Watch before you start"
+    },
+    {
+     "type": "question_open",
+     "number": 4,
+     "question": "<b>Video check.</b> Write ONE step the video showed, in your own words.",
+     "lines": 2,
+     "req": 6
+    },
+    {
+     "type": "rule",
+     "content": "<b>Method card: RATIOS AND PROPORTIONS.</b><br>&bull; A <b>ratio</b> compares two amounts: 12 girls to 18 boys = 12:18. Simplify by dividing BOTH by the same number: 12:18 = 2:3.<br>&bull; A <b>proportion</b> says two ratios are equal: 3/4 = x/12.<br>&bull; Solve by <b>cross-multiplying</b>: 3 &times; 12 = 4 &times; x &rarr; 36 = 4x &rarr; x = 9.<br>&bull; Always label: write the ratio in words first (cups : people)."
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "A class has 12 girls and 18 boys. The ratio of girls to boys in simplest form is:",
+     "choices": [
+      "A) 3:2",
+      "B) 12:30",
+      "C) 2:3",
+      "D) 6:18"
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 6,
+     "question": "A recipe uses 3 cups of rice for 4 people. How many cups for 12 people?",
+     "unit": "cups",
+     "hints": [
+      "Write the ratio in words: 3 cups : 4 people = x cups : 12 people. 12 is 3 times 4."
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 7,
+     "question": "On a map, 1 cm = 5 km. Two towns are 7.5 cm apart on the map. Real distance?",
+     "unit": "km",
+     "hints": [
+      "Every 1 cm is 5 km. Multiply 7.5 by 5."
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 8,
+     "question": "Solve: x/8 = 15/24. x = ?",
+     "unit": "",
+     "hints": [
+      "Cross-multiply: x &times; 24 = 8 &times; 15."
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 9,
+     "question": "The ratio of boys to girls in a club is 2:5. There are 35 students. How many girls?",
+     "unit": "",
+     "hints": [
+      "2 + 5 = 7 parts. 35 &divide; 7 = 5 students per part. Girls = 5 parts."
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 10,
+     "question": "6 bottles of water cost QAR 15. What is the price of ONE bottle?",
+     "unit": "QAR",
+     "hints": [
+      "Price for one = total &divide; number of bottles."
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 11,
+     "question": "Solve: 4/x = 10/25. x = ?",
+     "unit": "",
+     "hints": [
+      "Cross-multiply: 4 &times; 25 = 10 &times; x."
+     ]
+    },
+    {
+     "type": "rule",
+     "content": "<b>Daily retest</b> (the three mistakes from last week)."
+    },
+    {
+     "type": "question_num",
+     "number": 12,
+     "question": "Born 11 March 2001. How old on 13 December 2026? (Write &ldquo;birthday: yes/no&rdquo; in your working first.)",
+     "unit": "years",
+     "hints": [
+      "2026 &minus; 2001. Birthday 11 March: has it happened by 13 December? Yes &rarr; do NOT subtract 1."
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 13,
+     "question": "5 &divide; 16 = ? (Small number on top &rarr; the answer is LESS than 1. Do NOT &times; 100.)",
+     "unit": "",
+     "hints": [
+      "5 is smaller than 16, so the answer is less than 1: 0.something. Divide 5.0000 by 16."
+     ],
+     "hvideo": {
+      "title": "Dividing a decimal by a whole number",
+      "url": "https://www.khanacademy.org/math/6th-engage-ny/engage-6th-module-2/6th-module-2-topic-c/v/dividing-a-decimal-by-a-whole-number"
+     }
+    },
+    {
+     "type": "question_num",
+     "number": 14,
+     "question": "A floor is 6 m by 5 m. Tiles cost QAR 40 per square metre. Cost to tile the whole floor? (AREA, not perimeter.)",
+     "unit": "",
+     "hints": [
+      "Tiles cover the floor: AREA = 6 &times; 5. Then &times; 40."
+     ],
+     "hvideo": {
+      "title": "Perimeter & area",
+      "url": "https://www.khanacademy.org/math/geometry/area-and-perimeter"
+     }
+    },
+    {
+     "type": "question_open",
+     "number": 15,
+     "question": "<b>Show your steps</b> for Question 9 (the club): write each step on its own line.",
+     "lines": 4,
+     "req": 8
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "brk": true,
+   "subject": "Break &mdash; stand up and go outside (10 min)",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Required break. This is part of the work, not time off.</b> Stand up and leave the screen for 10 minutes. Step outside or to an open window for fresh air, drink a glass of water, and move your body &mdash; stretch, walk, or shake out your arms. Do NOT skip it and do NOT cut it short. You will think more clearly after. Come back when the 10 minutes are up."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "subject": "Language Arts check-up (not graded): <i>Things Fall Apart</i> Ch 1&ndash;10",
+   "timer": "35 min",
+   "content": [
+    {
+     "type": "passage",
+     "content": "<div class=\"mq\">&ldquo;Literacy means liberation.&rdquo;<br><small>&mdash; Septima P. Clark, <i>Freedomways</i>, 1964</small></div>"
+    },
+    {
+     "type": "rule",
+     "content": "<b>Language arts check-up.</b> This shows us which GED reading and grammar skills are strong and which need work. Read each short passage (written for this check-up, not copied from the book) and answer."
+    },
+    {
+     "type": "passage",
+     "content": "<b>Passage A.</b> Ikemefuna lived in Okonkwo&rsquo;s house for three years and came to call him father. When the elders decided the boy must die, the oldest man in the village, Ezeudu, warned Okonkwo not to take part, because the boy called him father. Okonkwo went with the men anyway. When the moment came, he struck the blow himself. For days afterwards he could not eat or sleep."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "What is the main idea of Passage A?",
+     "choices": [
+      "A) Ikemefuna enjoyed living in Umuofia",
+      "B) Ezeudu was the oldest man in the village",
+      "C) Okonkwo was a good farmer",
+      "D) Okonkwo takes part in the boy&rsquo;s death despite a warning, and it troubles him deeply"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 2,
+     "question": "Why did Ezeudu warn Okonkwo? (inference)",
+     "choices": [
+      "A) Taking part in killing a boy who called him father was a grave wrong",
+      "B) He wanted Okonkwo to stay home and farm",
+      "C) He was afraid of the boy",
+      "D) He wanted to lead the men himself"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "&ldquo;For days afterwards he could not eat or sleep&rdquo; suggests Okonkwo felt:",
+     "choices": [
+      "A) Proud and happy",
+      "B) Bored",
+      "C) Angry at Ezeudu",
+      "D) Guilt and grief he would not show"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "Who tells the story of <i>Things Fall Apart</i>?",
+     "choices": [
+      "A) Okonkwo, using &ldquo;I&rdquo;",
+      "B) Nwoye, using &ldquo;I&rdquo;",
+      "C) A narrator outside the story who knows many characters&rsquo; thoughts (third person)",
+      "D) A British officer"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "Why does Achebe fill the book with proverbs, festivals, trials and village meetings? (author&rsquo;s purpose)",
+     "choices": [
+      "A) To fill up pages",
+      "B) To show the village had no rules",
+      "C) To show Igbo society had its own laws, art and wisdom",
+      "D) To make the book funny"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "Which sentence best states a THEME of Chapters 1&ndash;10?",
+     "choices": [
+      "A) Yams are an important crop",
+      "B) Wrestling is a popular sport",
+      "C) Villages hold meetings",
+      "D) Fear of looking weak can lead a person to hurt the people he loves"
+     ]
+    },
+    {
+     "type": "passage",
+     "content": "<b>Passage B.</b> The egwugwu entered the village ground, and the crowd fell <u>silent</u>. Their voices were <u>guttural</u> and strange, and even the bravest men stepped back."
+    },
+    {
+     "type": "question_mc",
+     "number": 7,
+     "question": "In Passage B, &ldquo;guttural&rdquo; most likely means:",
+     "choices": [
+      "A) Soft and sweet",
+      "B) Very fast",
+      "C) Written down",
+      "D) Deep and harsh, from the throat"
+     ]
+    },
+    {
+     "type": "rule",
+     "content": "<b>Grammar check.</b> Choose the correct sentence."
+    },
+    {
+     "type": "question_mc",
+     "number": 8,
+     "question": "Subject&ndash;verb agreement:",
+     "choices": [
+      "A) The women of the village were preparing the feast.",
+      "B) The women of the village was preparing the feast.",
+      "C) The women of the village is preparing the feast.",
+      "D) The women of the village has prepared the feast yesterday."
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 9,
+     "question": "Pronouns:",
+     "choices": [
+      "A) Obierika and he walked to the market.",
+      "B) Obierika and him walked to the market.",
+      "C) Him and Obierika walked to the market.",
+      "D) Obierika and himself walked to the market."
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 10,
+     "question": "Apostrophes:",
+     "choices": [
+      "A) The elders&rsquo; decision was final.",
+      "B) The elder&rsquo;s&rsquo; decision was final.",
+      "C) The elders decision&rsquo;s was final.",
+      "D) The elders&rsquo;s decision was final."
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 11,
+     "question": "There / their / they&rsquo;re:",
+     "choices": [
+      "A) They&rsquo;re going to their farms over there.",
+      "B) Their going to there farms over they&rsquo;re.",
+      "C) There going to their farms over they&rsquo;re.",
+      "D) They&rsquo;re going to there farms over their."
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 12,
+     "question": "Which is a COMPLETE, correct sentence?",
+     "choices": [
+      "A) Because the rains came early, the yams were lost.",
+      "B) Because the rains came early.",
+      "C) The rains came early, the yams were lost.",
+      "D) Which washed the yams away."
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 13,
+     "question": "<b>In your own words</b> (not the book&rsquo;s): what lesson do you think Achebe wants readers to take from Chapters 1&ndash;10? Give one reason.",
+     "lines": 4,
+     "req": 25
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "subject": "Reading: meet Toni Morrison, and tonight&rsquo;s reading",
+   "timer": "20 min",
+   "content": [
+    {
+     "type": "passage",
+     "content": "<b>Toni Morrison</b> (1931&ndash;2019) grew up in Lorain, Ohio, and became one of the most important American writers. In 1993 she won the Nobel Prize in Literature. <i>Song of Solomon</i> (1977) follows a young man nicknamed &ldquo;Milkman&rdquo; as he grows up in a Michigan city and later goes searching for the truth about his family&rsquo;s past. <b>A note:</b> this is an adult novel. Some scenes include sex and violence. If anything you read upsets you, stop and talk to your dad or another trusted adult in person."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "Book check: do I have <i>Song of Solomon</i>?",
+     "choices": [
+      "A) Yes, a paper copy",
+      "B) Yes, an e-book",
+      "C) Not yet",
+      "D) I am not sure"
+     ]
+    },
+    {
+     "type": "rule",
+     "content": "<b>Reading plan this week.</b> Every day: ONE chapter of <i>Things Fall Apart</i> (Ch 11 tonight, then 12, 13, 14&ndash;15) <b>and</b> about 10 pages of <i>Song of Solomon</i> Chapter 1. The questions each day ask what YOU think, so read with your own mind switched on."
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "Morrison said that if the book you want to read doesn&rsquo;t exist, you must write it. <b>Describe a book you wish existed</b>: who is it about, where is it set, and why would it matter to you?",
+     "lines": 4,
+     "req": 25
+    },
+    {
+     "type": "question_open",
+     "number": 3,
+     "question": "<i>Things Fall Apart</i> is about a man whose world is breaking apart. <i>Song of Solomon</i> is about a young man searching for who he is. <b>Predict</b> one thing the two books might have in common, and say why.",
+     "lines": 3,
+     "req": 20
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "subject": "Emotional Intelligence: name it to tame it",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<div class=\"ei\"><b>Emotional Intelligence (EI)</b> is the skill of noticing, naming and managing your own feelings, and reading other people&rsquo;s. Like math, it gets stronger with practice.</div>"
+    },
+    {
+     "type": "passage",
+     "content": "<b>Name it to tame it.</b> &ldquo;Stressed&rdquo; is a big, blurry word. When you name a feeling more exactly, you can see what to do about it. Try these:<br>&bull; <b>Overwhelmed</b> = too many things at once &rarr; make a list, do the smallest first.<br>&bull; <b>Anxious</b> = worried about something that hasn&rsquo;t happened yet &rarr; ask: what can I do about it today?<br>&bull; <b>Frustrated</b> = blocked; something isn&rsquo;t working &rarr; change the method or ask for help.<br>&bull; <b>Discouraged</b> = I tried and it didn&rsquo;t work &rarr; look at what DID work.<br>&bull; <b>Tired</b> = body needs rest, water or food &rarr; that is a body problem, not a school problem.<br>&bull; <b>Bored</b> = the task feels pointless &rarr; connect it to your goal.<br>Two feelings can be true at once. Naming them is a skill, and it gets faster with practice."
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "Think of one moment from last week when you would have said &ldquo;stressed.&rdquo; Which TWO words from the list fit better, what triggered the feeling, and what could you have done about it?",
+     "lines": 4,
+     "req": 20
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "subject": "End-of-day reflection (2 required questions)",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Two required questions, then Finish.</b> Finish will not send until both are answered in your own words. &ldquo;None&rdquo; is not accepted."
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "<b>One thing I learned today</b>, in my own words (1&ndash;2 sentences). (For example, something about ratios, a grammar rule, or a feeling word.)",
+     "lines": 3,
+     "req": 10
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "<b>One mistake I made today</b>: which part and question, which step went wrong, and what I will do next time. (If everything was right, name the question that was hardest and the step that almost went wrong.)",
+     "lines": 3,
+     "req": 15
+    },
+    {
+     "type": "question_scale",
+     "number": 3,
+     "question": "How stressed do I feel now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 4,
+     "question": "How hard did I try today?",
+     "low": "barely",
+     "high": "my best"
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "I would like a trusted adult to check in with me today.",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    }
+   ]
+  }
+ ]
+}

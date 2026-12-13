@@ -1,0 +1,832 @@
+{
+ "meta": {
+  "date_display": "Saturday, December 19, 2026",
+  "week": 37,
+  "day_name": "Week 37 &mdash; Saturday Test",
+  "version": 1,
+  "done_code": "FWW-51A1"
+ },
+ "cover": {
+  "woman_name": "Dr. Shirley Ann Jackson",
+  "woman_dates": "born 1946",
+  "woman_country": "USA (Washington, D.C.)",
+  "woman_bio": "A physicist who in 1973 became the first African American woman to earn a PhD from MIT. She later chaired the U.S. Nuclear Regulatory Commission and served for more than 20 years as president of Rensselaer Polytechnic Institute, the first African American woman to lead a top research university.",
+  "quote": "I was the first African-American woman to get a Ph.D. from MIT.",
+  "quote_source": "Dr. Shirley Ann Jackson, NPR interview",
+  "pomodoro_overview": [
+   "Journal check-in (10 min)",
+   "P1 Writing: Extended Response (45 min, outline first) (45 min)",
+   "P2 Math Part 1 &mdash; NO calculator (like the real GED) (15 min)",
+   "P3 Math Part 2 &mdash; calculator allowed (aim for 100 minutes) (100 min)",
+   "P4 Break &mdash; stand up and go outside (10 min) (10 min)",
+   "P5 Science (aim for 40 minutes) (40 min)",
+   "P6 Social Studies (aim for 30 minutes) (30 min)",
+   "P7 Reading and language (aim for 30 minutes) (30 min)",
+   "P8 Emotional Intelligence: calm under test pressure (10 min)",
+   "P9 End-of-day reflection (2 required questions) (10 min)"
+  ]
+ },
+ "pomodoros": [
+  {
+   "number": 0,
+   "subject": "Starting reflection and check-in",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    },
+    {
+     "type": "rule",
+     "content": "<b>Sleep check first.</b> How many hours did you sleep last night? <b>If it was fewer than 5</b>, stop now: stand up, walk to your dad or another trusted adult in person, and tell them before you start today. A rested mind does better work. This is a rule, not a suggestion."
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "<b>Starting reflection.</b> What do I want to get done today, and how am I feeling as I start? (at least 5 words)",
+     "lines": 2,
+     "req": 5
+    },
+    {
+     "type": "question_scale",
+     "number": 2,
+     "question": "How stressed do I feel right now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 3,
+     "question": "How is my energy right now?",
+     "low": "very low",
+     "high": "very high"
+    },
+    {
+     "type": "question_scale",
+     "number": 4,
+     "question": "How well can I focus right now?",
+     "low": "not at all",
+     "high": "very well"
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "Hours I slept last night (a number):",
+     "lines": 1,
+     "req": 1
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "Have I eaten and had water?",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 7,
+     "question": "<b>Describe my stress.</b> Look at the number you tapped. In 2 sentences: WHAT exactly is causing it today (a task, a subject, a person, a worry, tiredness, something at home) and WHERE do I feel it in my body? If my stress is 1 or 2, what is keeping it low?",
+     "lines": 3,
+     "req": 15
+    },
+    {
+     "type": "question_open",
+     "number": 8,
+     "question": "<b>Honesty check.</b> This week, which EI card was most useful to you, and when did you use it?",
+     "lines": 3,
+     "req": 8
+    },
+    {
+     "type": "question_open",
+     "number": 9,
+     "question": "<b>Gratitude.</b> THREE complete sentences, each with a reason (&ldquo;I am grateful for ___ because ___&rdquo;).",
+     "lines": 4,
+     "req": 18
+    },
+    {
+     "type": "passage",
+     "content": "<b>Sankofa</b>: Shirley Ann Jackson collected bees and studied them in her backyard as a girl. Years later she became the first African American woman to earn a PhD from MIT."
+    },
+    {
+     "type": "question_open",
+     "number": 10,
+     "question": "Sankofa: what were you curious about as a child, and is that curiosity still with you? (1 or 2 complete sentences)",
+     "lines": 3,
+     "req": 8
+    }
+   ]
+  },
+  {
+   "number": 1,
+   "subject": "Writing: Extended Response (45 min, outline first)",
+   "timer": "45 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Test conditions. 45 minutes:</b> 5 to read and outline, 33 to write, 7 to read aloud and fix. Outline first: main idea sentence, then one sentence per paragraph, then write. Use at least ONE number from EACH passage and answer the other side once."
+    },
+    {
+     "type": "passage",
+     "content": "<b>Practice passages (invented for this exercise; the numbers are NOT from real studies).</b> Should every high-school student do 40 hours of community service before graduating?<br><br><b>Passage A.</b> In a district that required 40 hours of service, 72% of graduates said it helped them choose a career, and local charities reported 15,000 extra volunteer hours in one year.<br><br><b>Passage B.</b> Students with jobs or family duties said the hours were hard to fit in; 1 in 4 students in one survey said they had no free time on weekdays. Organising placements cost the district QAR 95,000."
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "<b>Outline.</b> Main idea sentence, then ONE sentence for each paragraph (intro, body 1, body 2, closing). Name the number you will use from A and from B.",
+     "lines": 6,
+     "req": 40
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "<b>Write your essay here.</b>",
+     "lines": 20,
+     "req": 200
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "Did I use a number from EACH passage?",
+     "choices": [
+      "A) Yes",
+      "B) Only one passage",
+      "C) No numbers",
+      "D) I ran out of time"
+     ]
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "subject": "Math Part 1 &mdash; NO calculator (like the real GED)",
+   "timer": "15 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Part 1: no calculator.</b> On the real GED, the first 5 math questions do not allow a calculator. Work on paper."
+    },
+    {
+     "type": "question_num",
+     "number": 1,
+     "question": "6 &times; 9 = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 2,
+     "question": "Three quarters of 32 = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 3,
+     "question": "0.2 &times; 45 = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 4,
+     "question": "1000 &minus; 237 = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 5,
+     "question": "12 &times; 15 = ?",
+     "unit": ""
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "subject": "Math Part 2 &mdash; calculator allowed (aim for 100 minutes)",
+   "timer": "100 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Test conditions.</b> No help button, no videos, no looking things up. Write your working on paper."
+    },
+    {
+     "type": "rule",
+     "content": "<b>Calculator.</b> On the GED you will use an on-screen TI-30XS. Today you may use the GED.com practice calculator below (it opens a new tab; that is allowed) or a calculator on paper. Come straight back after each calculation."
+    },
+    {
+     "type": "video",
+     "title": "GED on-screen calculator (TI-30XS) practice",
+     "min": "any",
+     "url": "https://ged.com/practice-test/en/calculator/",
+     "when": "Calculator practice (opens GED.com)"
+    },
+    {
+     "type": "question_num",
+     "number": 1,
+     "question": "4 pens cost QAR 18. How much do 10 pens cost?",
+     "unit": "QAR"
+    },
+    {
+     "type": "question_num",
+     "number": 2,
+     "question": "Solve: x/15 = 8/12. x = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 3,
+     "question": "50 marbles are red and blue in the ratio 3:7. How many are blue?",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 4,
+     "question": "A train goes 240 km in 3 hours. Speed?",
+     "unit": "km/h"
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "Simplify: 7x &minus; 2 + 3x + 9",
+     "choices": [
+      "A) 10x + 7",
+      "B) 10x &minus; 11",
+      "C) 4x + 7",
+      "D) 17x"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "4(3y &minus; 2) =",
+     "choices": [
+      "A) 12y &minus; 2",
+      "B) 7y &minus; 8",
+      "C) 12y &minus; 8",
+      "D) 12y + 8"
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 7,
+     "question": "Find the value of 2(x + 5) &minus; 3x when x = 4.",
+     "unit": ""
+    },
+    {
+     "type": "question_mc",
+     "number": 8,
+     "question": "Solve: 5x &minus; 4 &gt; 21",
+     "choices": [
+      "A) x &lt; 5",
+      "B) x &gt; 5",
+      "C) x &gt; 3.4",
+      "D) x &gt; 25"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 9,
+     "question": "Solve: &minus;3x &le; 12",
+     "choices": [
+      "A) x &le; &minus;4",
+      "B) x &ge; &minus;4",
+      "C) x &ge; 4",
+      "D) x &le; 4"
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 10,
+     "question": "A gym charges QAR 50 to join plus QAR 30 per month. You can spend at most QAR 290. What is the greatest number of months?",
+     "unit": "months"
+    },
+    {
+     "type": "question_num",
+     "number": 11,
+     "question": "A price rises from 160 to 200. Percent increase?",
+     "unit": "%"
+    },
+    {
+     "type": "question_num",
+     "number": 12,
+     "question": "A price falls from 90 to 72. Percent decrease?",
+     "unit": "%"
+    },
+    {
+     "type": "question_num",
+     "number": 13,
+     "question": "7/16 as a percent.",
+     "unit": "%"
+    },
+    {
+     "type": "question_num",
+     "number": 14,
+     "question": "3 &divide; 16 = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 15,
+     "question": "23 &divide; 8 = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 16,
+     "question": "Born 5 October 1990. How old on 19 December 2026?",
+     "unit": "years"
+    },
+    {
+     "type": "question_num",
+     "number": 17,
+     "question": "Born 25 December 1980. How old on 19 December 2026?",
+     "unit": "years"
+    },
+    {
+     "type": "question_num",
+     "number": 18,
+     "question": "Triangle: base 18 m, height 7 m. Area?",
+     "unit": "m&sup2;"
+    },
+    {
+     "type": "question_num",
+     "number": 19,
+     "question": "A floor is 7.5 m by 4 m. Tiles cost QAR 28 per square metre. Cost to tile it?",
+     "unit": "QAR"
+    },
+    {
+     "type": "question_num",
+     "number": 20,
+     "question": "The same room needs a wooden strip all around the edge at QAR 12 per metre. Cost?",
+     "unit": "QAR"
+    },
+    {
+     "type": "question_num",
+     "number": 21,
+     "question": "Range of 34, 9, 27, 41, 16.",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 22,
+     "question": "Mean of 14, 22, 9, 17, 18.",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 23,
+     "question": "Median of 5, 12, 8, 3, 10, 7.",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 24,
+     "question": "Solve: 3(x &minus; 2) = 2x + 5. x = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 25,
+     "question": "Solve: 7x + 4 = 3x + 28. x = ?",
+     "unit": ""
+    },
+    {
+     "type": "question_num",
+     "number": 26,
+     "question": "How many hours to drive 150 km at 60 km/h?",
+     "unit": "hours"
+    },
+    {
+     "type": "question_num",
+     "number": 27,
+     "question": "QAR 600 earns 5% simple interest per year. Interest after 2 years?",
+     "unit": "QAR"
+    },
+    {
+     "type": "question_num",
+     "number": 28,
+     "question": "On a map, 1 cm = 20 km. Two cities are 3.5 cm apart. Real distance?",
+     "unit": "km"
+    },
+    {
+     "type": "question_mc",
+     "number": 29,
+     "question": "&ldquo;Five more than three times a number&rdquo; is:",
+     "choices": [
+      "A) 5n + 3",
+      "B) 3(n + 5)",
+      "C) 3n + 5",
+      "D) 3 + 5n"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 30,
+     "question": "&ldquo;At most 12&rdquo; means:",
+     "choices": [
+      "A) x &lt; 12",
+      "B) x &ge; 12",
+      "C) x &le; 12",
+      "D) x &gt; 12"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 31,
+     "question": "<b>Show your steps</b> for Question 19 AND Question 20 (area for the tiles, perimeter for the strip).",
+     "lines": 5,
+     "req": 12
+    },
+    {
+     "type": "question_open",
+     "number": 32,
+     "question": "Type the question numbers you skipped or guessed, or write &ldquo;I answered all of them&rdquo;.",
+     "lines": 1,
+     "req": 2
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "brk": true,
+   "subject": "Break &mdash; stand up and go outside (10 min)",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Required break. This is part of the work, not time off.</b> Stand up and leave the screen for 10 minutes. Step outside or to an open window for fresh air, drink a glass of water, and move your body &mdash; stretch, walk, or shake out your arms. Do NOT skip it and do NOT cut it short. You will think more clearly after. Come back when the 10 minutes are up."
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "subject": "Science (aim for 40 minutes)",
+   "timer": "40 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Test conditions.</b> No help button, no videos, no looking things up. Write your working on paper."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "Which part of a cell holds its DNA?",
+     "choices": [
+      "A) The nucleus",
+      "B) The cell wall",
+      "C) The membrane",
+      "D) The chloroplast"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 2,
+     "question": "Which do plant cells have but animal cells do not?",
+     "choices": [
+      "A) A nucleus",
+      "B) Chloroplasts",
+      "C) Mitochondria",
+      "D) A membrane"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "Mitochondria:",
+     "choices": [
+      "A) Make food from light",
+      "B) Hold the DNA",
+      "C) Release energy from food",
+      "D) Protect the plant cell"
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 4,
+     "question": "A 12 kg cart accelerates at 2 m/s&sup2;. Force? (F = m &times; a)",
+     "unit": "N"
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "A rocket pushes gas down and moves up. Which law?",
+     "choices": [
+      "A) Newton&rsquo;s first law",
+      "B) Friction",
+      "C) Photosynthesis",
+      "D) Newton&rsquo;s third law"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "Which is a CHEMICAL change?",
+     "choices": [
+      "A) Ice melting",
+      "B) Tearing paper",
+      "C) Salt dissolving",
+      "D) Bread toasting until brown"
+     ]
+    },
+    {
+     "type": "passage",
+     "content": "A student tests whether the type of soil changes how tall bean plants grow. She uses sand, clay and garden soil, with the same seeds, water and sunlight, and measures the height after 3 weeks."
+    },
+    {
+     "type": "question_mc",
+     "number": 7,
+     "question": "The independent variable is:",
+     "choices": [
+      "A) The plant height",
+      "B) The water",
+      "C) The type of soil",
+      "D) The sunlight"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 8,
+     "question": "The dependent variable is:",
+     "choices": [
+      "A) The plant height",
+      "B) The type of soil",
+      "C) The seeds",
+      "D) The 3 weeks"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 9,
+     "question": "<b>Short answer (required).</b> In 2&ndash;3 complete sentences: name ONE controlled variable in the bean test and explain why it must stay the same.",
+     "lines": 4,
+     "req": 25
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "subject": "Social Studies (aim for 30 minutes)",
+   "timer": "30 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Test conditions.</b> No help button, no videos, no looking things up. Write your working on paper."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "Which branch of the U.S. government makes laws?",
+     "choices": [
+      "A) Congress (legislative)",
+      "B) The President (executive)",
+      "C) The Supreme Court (judicial)",
+      "D) The states only"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 2,
+     "question": "The first ten amendments to the U.S. Constitution are called:",
+     "choices": [
+      "A) The Preamble",
+      "B) The Declaration of Independence",
+      "C) The Bill of Rights",
+      "D) The Articles"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "Which right is protected by the First Amendment?",
+     "choices": [
+      "A) The right to a job",
+      "B) The right to free housing",
+      "C) Freedom of the press",
+      "D) The right to vote at 16"
+     ]
+    },
+    {
+     "type": "question_num",
+     "number": 4,
+     "question": "In what year was the Bill of Rights added to the Constitution?",
+     "unit": ""
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "When demand for a product rises but supply stays the same, its price usually:",
+     "choices": [
+      "A) Goes up",
+      "B) Goes down",
+      "C) Stays the same",
+      "D) Becomes zero"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 6,
+     "question": "You spend your evening watching videos instead of studying. The opportunity cost is:",
+     "choices": [
+      "A) The videos",
+      "B) The studying you gave up",
+      "C) The electricity",
+      "D) Nothing"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 7,
+     "question": "At the Berlin Conference (1884&ndash;85), who decided how Africa would be divided?",
+     "choices": [
+      "A) African kings",
+      "B) European governments, with no African rulers invited",
+      "C) The United States",
+      "D) The United Nations"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 8,
+     "question": "<b>Short answer (required).</b> In 2&ndash;3 complete sentences: why does a democracy need checks and balances between its branches? Give one example.",
+     "lines": 4,
+     "req": 25
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "subject": "Reading and language (aim for 30 minutes)",
+   "timer": "30 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Test conditions.</b> Answer from your own reading and thinking."
+    },
+    {
+     "type": "question_mc",
+     "number": 1,
+     "question": "In Chapter 11, where does the priestess Chielo carry Ezinma at night?",
+     "choices": [
+      "A) To the market",
+      "B) To Mbanta",
+      "C) To the Oracle&rsquo;s cave in the hills",
+      "D) To the river to wash"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 2,
+     "question": "What happens at Ezeudu&rsquo;s funeral in Chapter 13?",
+     "choices": [
+      "A) Okonkwo wins a wrestling match",
+      "B) Ezinma falls ill",
+      "C) The white men arrive",
+      "D) Okonkwo&rsquo;s gun goes off by accident and kills a young man"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 3,
+     "question": "Why does Okonkwo go to Mbanta?",
+     "choices": [
+      "A) He is exiled for seven years and goes to his mother&rsquo;s homeland",
+      "B) He is looking for a wife",
+      "C) He wants to trade yams",
+      "D) He is visiting Obierika"
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 4,
+     "question": "What news does Obierika bring in Chapter 15?",
+     "choices": [
+      "A) The village of Abame was destroyed after killing a white man",
+      "B) Okonkwo&rsquo;s exile is over",
+      "C) Nwoye has become a priest",
+      "D) The yams were stolen"
+     ]
+    },
+    {
+     "type": "question_open",
+     "number": 5,
+     "question": "<b>Own thinking (required).</b> Okonkwo has lost his home, his place, and his plans. If you could give him ONE piece of advice in exile, what would it be, and why?",
+     "lines": 4,
+     "req": 25
+    },
+    {
+     "type": "question_open",
+     "number": 6,
+     "question": "<b>Own thinking (required).</b> From what you have read of <i>Song of Solomon</i>, which character would you most like to talk to, and what would you ask them?",
+     "lines": 3,
+     "req": 20
+    },
+    {
+     "type": "question_mc",
+     "number": 7,
+     "question": "Choose the correct sentence:",
+     "choices": [
+      "A) Each of the students have a book.",
+      "B) Each of the students are having books.",
+      "C) Each of the students has a book.",
+      "D) Each of the student has books."
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 8,
+     "question": "Choose the correct sentence:",
+     "choices": [
+      "A) The villages elders met, they made a decision.",
+      "B) The village&rsquo;s elders met, and they made a decision.",
+      "C) The village&rsquo;s elders met and, they made a decision.",
+      "D) The villages&rsquo; elder&rsquo;s met, and they made a decision."
+     ]
+    },
+    {
+     "type": "question_mc",
+     "number": 9,
+     "question": "Choose the correct sentence:",
+     "choices": [
+      "A) It&rsquo;s roots grow deep, so its hard to pull up.",
+      "B) Its roots grow deep, so its hard to pull up.",
+      "C) It&rsquo;s roots grow deep, so it&rsquo;s hard to pull up.",
+      "D) Its roots grow deep, so it&rsquo;s hard to pull up."
+     ]
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "subject": "Emotional Intelligence: calm under test pressure",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<div class=\"ei\"><b>Emotional Intelligence (EI)</b> is the skill of noticing, naming and managing your own feelings, and reading other people&rsquo;s. Like math, it gets stronger with practice.</div>"
+    },
+    {
+     "type": "passage",
+     "content": "<b>Self-talk under pressure.</b> On a test, your brain may say &ldquo;I can&rsquo;t do this.&rdquo; Notice it, name it (&ldquo;that&rsquo;s worry talking&rdquo;), then replace it with a coach&rsquo;s voice: &ldquo;Skip it, mark it, come back.&rdquo; <b>Box breathing:</b> breathe in for 4, hold for 4, out for 4, hold for 4, four times."
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "Did you use any calming skill during today&rsquo;s test? Describe one moment when you felt pressure, what you told yourself, and what you will tell yourself next time.",
+     "lines": 4,
+     "req": 25
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "subject": "End-of-day reflection (2 required questions)",
+   "timer": "10 min",
+   "content": [
+    {
+     "type": "rule",
+     "content": "<b>Two required questions, then Finish.</b> Finish will not send until both are answered in your own words. &ldquo;None&rdquo; is not accepted."
+    },
+    {
+     "type": "question_open",
+     "number": 1,
+     "question": "<b>One thing I learned today</b>, in my own words (1&ndash;2 sentences).",
+     "lines": 3,
+     "req": 10
+    },
+    {
+     "type": "question_open",
+     "number": 2,
+     "question": "<b>One mistake I made today</b>: which part and question, which step went wrong, and what I will do next time. (If everything was right, name the question that was hardest and the step that almost went wrong.)",
+     "lines": 3,
+     "req": 15
+    },
+    {
+     "type": "question_scale",
+     "number": 3,
+     "question": "How stressed do I feel now?",
+     "low": "calm",
+     "high": "very stressed"
+    },
+    {
+     "type": "question_scale",
+     "number": 4,
+     "question": "How hard did I try today?",
+     "low": "barely",
+     "high": "my best"
+    },
+    {
+     "type": "question_mc",
+     "number": 5,
+     "question": "I would like a trusted adult to check in with me today.",
+     "choices": [
+      "A) Yes",
+      "B) No"
+     ]
+    },
+    {
+     "type": "rule",
+     "content": "<b>IF YOU NEED HELP, OR YOU WANT AN ADULT TO CHECK IN WITH YOU: STOP. STAND UP AND GO FIND YOUR DAD OR ANOTHER TRUSTED ADULT IN PERSON, RIGHT NOW.</b><br><b>Do not just tap &ldquo;Yes&rdquo; and keep working. This page cannot call anyone for you. Walk to them and say: &ldquo;I need you to check in with me.&rdquo;</b>"
+    }
+   ]
+  }
+ ]
+}
